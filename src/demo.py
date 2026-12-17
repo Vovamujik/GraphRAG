@@ -6,8 +6,9 @@ import time
 
 import numpy as np
 from catboost import CatBoostClassifier
-from flask import Flask, request, jsonify
+from flask import Flask, jsonify, request
 
+import generation
 from dense import Encoder
 from experiment import TOP
 from history import Feedback
@@ -39,11 +40,11 @@ class Search:
         nodes, edges, tags = {}, [], {}
         for a in map(int, order):
             did = f"d{a}"
-            nodes[did] = dict(id=did, label=g.docs[a]["title"], type="article")
+            nodes[did] = {"id": did, "label": g.docs[a]["title"], "type": "article"}
 
-            def link(key, label, kind, rel):
-                nodes[key] = dict(id=key, label=str(label), type=kind)
-                edges.append(dict(source=did, target=key, label=rel))
+            def link(key, label, kind, rel, did=did):
+                nodes[key] = {"id": key, "label": str(label), "type": kind}
+                edges.append({"source": did, "target": key, "label": rel})
 
             link("s:" + g.source[a], g.source[a], "source", "published_by")
             link("t:" + g.date[a], g.date[a], "date", "published_on")
@@ -70,8 +71,8 @@ class Search:
         spec = self.spec["gate"]
         prob = null_score(spec, gate)
         reject = prob >= spec["threshold"]
-        if mode == "final":
-            scores = sig["final"]
+        if mode in ("final", "dense"):
+            scores = sig[mode]
         else:
             cand = np.argsort(-sig["metadata"], kind="stable")[:TOP]
             features = np.column_stack([sig[c] for c in self.spec["columns"]]).astype(
@@ -91,30 +92,30 @@ class Search:
 
         def row(a, score):
             d = self.engine.docs[a]
-            return dict(
-                id=int(a),
-                title=d["title"],
-                url=d["url"],
-                source=d["source"],
-                date=d["published_at"][:10],
-                score=float(score[a]),
-                snippet=self.engine.texts[sel[a, 0]],
-                entities=tags.get(a, []),
-            )
+            return {
+                "id": int(a),
+                "title": d["title"],
+                "url": d["url"],
+                "source": d["source"],
+                "date": d["published_at"][:10],
+                "score": float(score[a]),
+                "snippet": self.engine.texts[sel[a, 0]],
+                "entities": tags.get(a, []),
+            }
 
-        return dict(
-            query=query,
-            mode=mode,
-            abstain=reject,
-            null_score=prob,
-            threshold=spec["threshold"],
-            context=text,
-            tokens=self.packer.tokens(text),
-            results=[row(a, scores) for a in order],
-            baseline=[row(a, sig["bm"]) for a in base],
-            graph=graph,
-            elapsed_ms=round((time.perf_counter() - start) * 1000, 2),
-        )
+        return {
+            "query": query,
+            "mode": mode,
+            "abstain": reject,
+            "null_score": prob,
+            "threshold": spec["threshold"],
+            "context": text,
+            "tokens": self.packer.tokens(text),
+            "results": [row(a, scores) for a in order],
+            "baseline": [row(a, sig["bm"]) for a in base],
+            "graph": graph,
+            "elapsed_ms": round((time.perf_counter() - start) * 1000, 2),
+        }
 
 
 def make_app():
@@ -130,12 +131,13 @@ def make_app():
     def info():
         g = json.loads((INDEX / "graph_meta.json").read_text())
         return jsonify(
-            stats=dict(
-                articles=g["article"],
-                entities=g["entity"],
-                passages=g["passage"],
-                edges=g["edges"],
-            ),
+            generation=generation.available(),
+            stats={
+                "articles": g["article"],
+                "entities": g["entity"],
+                "passages": g["passage"],
+                "edges": g["edges"],
+            },
             examples=json.loads((ROOT / "web/examples.json").read_text()),
         )
 
@@ -157,7 +159,21 @@ def make_app():
             return jsonify(
                 error="Проверьте режим, число статей и длину вопроса (до 1500 символов)."
             ), 400
-        return jsonify(search.query(q, k, mode))
+        generate = body.get("generate", False)
+        if type(generate) is not bool:
+            return jsonify(error="generate должен быть логическим значением."), 400
+        result = search.query(q, k, mode)
+        if generate:
+            try:
+                if not result["abstain"] and not generation.available():
+                    raise RuntimeError("Missing local weights or llama-cpp-python")
+                result["generation"] = generation.answer(result)
+            except (ImportError, RuntimeError, OSError, ValueError):
+                app.logger.exception("Local generation unavailable")
+                result["generation_error"] = (
+                    "Ответ недоступен. Проверьте установку Qwen или уменьшите топ."
+                )
+        return jsonify(result)
 
     return app
 

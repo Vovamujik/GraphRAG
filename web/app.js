@@ -62,7 +62,8 @@ function syncQuestion() {
 async function init() {
   $("error").hidden = true;
   try {
-    const {stats, examples} = await request("/api/info");
+    const {stats, examples, generation} = await request("/api/info");
+    $("llm-option").hidden = !generation;
     const labels = {articles: "Статей", passages: "Фрагментов", entities: "Сущностей", edges: "Связей"};
     for (const [key, name] of Object.entries(labels)) {
       const row = element("div");
@@ -105,13 +106,14 @@ async function search() {
   pending?.abort();
   const controller = new AbortController();
   pending = controller;
-  $("status").textContent = "Ищу статьи…";
+  const generate = $("generate").checked;
+  $("status").textContent = generate ? "Ищу статьи и готовлю ответ…" : "Ищу статьи…";
   $("error").hidden = true;
   $("go").disabled = true;
   try {
     const data = await request("/api/search", {
       method: "POST",
-      body: JSON.stringify({query, k, mode}),
+      body: JSON.stringify({query, k, mode, generate}),
       headers: {"Content-Type": "application/json"},
       signal: controller.signal
     });
@@ -147,6 +149,14 @@ function renderOutcome() {
   $("score").textContent = score;
   $("score").title = String(null_score);
   $("threshold").textContent = number(threshold, 4);
+  const g = response.generation;
+  $("generation").hidden = !g && !response.generation_error;
+  $("generation").querySelector("h2").textContent = abstain ? "Генерация пропущена" : "Ответ Qwen";
+  $("generated-text").textContent = response.generation_error || g?.text || "";
+  $("usage").textContent = g
+    ? `Вход ${g.prompt_tokens} · Выход ${g.completion_tokens} · Всего ${g.total_tokens} ток. · ${number(g.elapsed_ms)} мс`
+    : "";
+  if (g?.status === "length") $("usage").textContent += " · Достигнут лимит";
   $("tokens").textContent = number(tokens);
   $("time").textContent = number(elapsed_ms, 1);
   const bar = document.querySelector(".bar");
@@ -355,6 +365,7 @@ function highlight(id) {
   $("focus-label").textContent = info;
 }
 
+$("generate").onchange = () => { if ($("query").value.trim()) search(); };
 $("search").onsubmit = e => { e.preventDefault(); search(); };
 $("query").oninput = syncQuestion;
 $("query").onkeydown = e => {

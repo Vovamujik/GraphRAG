@@ -1,6 +1,7 @@
 """Install missing BGE weights and vectors from the versioned release."""
 
 import hashlib
+import os
 import shutil
 import subprocess
 import tempfile
@@ -22,29 +23,33 @@ def main():
     missing = [name for name in FILES if not (ROOT / name).is_file()]
     if not missing:
         return
-    if not shutil.which("gh"):
-        raise SystemExit(
-            f"Скачайте {ARCHIVE} со страницы https://github.com/{REPO}/releases/tag/{VERSION} "
-            "или установите GitHub CLI и выполните gh auth login."
-        )
     with tempfile.TemporaryDirectory(dir=ROOT / "index") as tmp:
         archive = Path(tmp) / ARCHIVE
         print("Загрузка весов и векторов из GitHub Releases…", flush=True)
-        subprocess.run(
-            [
-                "gh",
-                "release",
-                "download",
-                VERSION,
-                "--repo",
-                REPO,
-                "--pattern",
-                ARCHIVE,
-                "--output",
-                str(archive),
-            ],
-            check=True,
-        )
+        local = os.environ.get("GRAPHRAG_ARCHIVE")
+        if local:
+            archive = Path(local)
+        elif shutil.which("gh"):
+            subprocess.run(
+                [
+                    "gh",
+                    "release",
+                    "download",
+                    VERSION,
+                    "--repo",
+                    REPO,
+                    "--pattern",
+                    ARCHIVE,
+                    "--output",
+                    str(archive),
+                ],
+                check=True,
+            )
+        else:
+            url = f"https://github.com/{REPO}/releases/download/{VERSION}/{ARCHIVE}"
+            subprocess.run(
+                ["curl", "-fL", "--retry", "2", url, "-o", str(archive)], check=True
+            )
         with zipfile.ZipFile(archive) as z:
             for name in missing:
                 part = Path(tmp) / Path(name).name
