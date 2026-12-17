@@ -1,0 +1,18 @@
+[
+  {
+    "type": "comparison_query",
+    "query": "Does the TechCrunch article suggest that Sam Altman is involved in a new venture, while the Fortune article discusses the roles of Matt Huang and Gary Wang in the context of venture capital and FTX, without indicating any new venture involvement for them?"
+  },
+  {
+    "type": "temporal_query",
+    "query": "After Jerome Powell's aggressive interest rate hikes mentioned by 'Fortune' on October 6th, 2023, did 'Business Line' report on October 14th, 2023, suggest that central bankers' stance on interest rates was consistent or inconsistent with Powell's approach as reported by 'Fortune'?"
+  },
+  {
+    "type": "inference_query",
+    "query": "Which organization, known as the generative AI poster child for creating ChatGPT and mentioned in both TechCrunch articles, was founded in late 2015 and is set to release GPT-4 with vision alongside the launch of GPT-4 Turbo API?"
+  },
+  {
+    "type": "null_query",
+    "query": "Considering the information from an article in The New York Times and another in The Wall Street Journal about Stephen G. Wozniak, what single letter represents the first initial of the university that Wozniak attended, which was also mentioned as the place where he delivered a keynote speech on innovation and technology in the second article?"
+  }
+]

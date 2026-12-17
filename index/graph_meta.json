@@ -1,0 +1,12 @@
+{
+  "article": 609,
+  "publisher": 49,
+  "day": 61,
+  "passage": 59086,
+  "entity": 20226,
+  "mention": 69389,
+  "edges": 129693,
+  "raw_mentions": 71081,
+  "spacy_tokens": 1264582,
+  "llm_tokens": 0
+}

@@ -1,0 +1,241 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=20mm,top=21mm,bottom=20mm,headheight=22pt,headsep=6mm,footskip=10mm]{geometry}
+\usepackage{fontspec,polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+\IfFontExistsTF{PT Sans}{\setmainfont{PT Sans}\setsansfont{PT Sans}}{\setmainfont{DejaVu Sans}\setsansfont{DejaVu Sans}}
+\IfFontExistsTF{PT Serif}{\newfontfamily\display{PT Serif}}{\newfontfamily\display{DejaVu Serif}}
+\IfFontExistsTF{PT Mono}{\setmonofont{PT Mono}[Scale=.86]}{\setmonofont{DejaVu Sans Mono}[Scale=.82]}
+\usepackage[table]{xcolor}
+\usepackage{booktabs,tabularx,fancyhdr,tikz,amsmath,ragged2e,enumitem}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[pdfencoding=auto]{hyperref}
+\definecolor{Ink}{HTML}{142C42}
+\definecolor{Sea}{HTML}{006C61}
+\definecolor{Mist}{HTML}{E3F3EB}
+\definecolor{Blue}{HTML}{4979A1}
+\definecolor{Amber}{HTML}{BD5F23}
+\definecolor{Muted}{HTML}{475F71}
+\definecolor{Stone}{HTML}{92A5B0}
+\definecolor{Grid}{HTML}{D6E0E2}
+\hypersetup{colorlinks=true,urlcolor=Sea,linkcolor=Sea,pdftitle={GraphRAG на MultiHopRAG. Качество поиска и цена контекста},pdfauthor={Владимир Баранов}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\bfseries\color{Sea}ПРАКТИЧЕСКАЯ РАБОТА\quad /\quad GRAPHRAG}
+\fancyhead[R]{\small\color{Muted}MultiHopRAG\quad 609 статей}
+\fancyfoot[L]{\small\color{Muted}Владимир Баранов\quad /\quad Декабрь 2026}
+\fancyfoot[R]{\small\bfseries\color{Sea}\thepage\quad /\quad 6}
+\renewcommand{\headrulewidth}{.35pt}\renewcommand{\headrule}{\hbox to\headwidth{\color{Grid}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.23}\setlength{\tabcolsep}{4pt}
+\arrayrulecolor{Grid}
+\newcommand{\titleline}[2]{{\color{Sea}\small\bfseries #1}\par\vspace{2pt}{\display\fontsize{25}{29}\selectfont\bfseries #2\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{6pt}{\color{Ink}\fontsize{15}{17}\selectfont\bfseries #1\par}\nobreak}
+\newcommand{\note}[1]{\par{\small\color{Muted}#1\par}}
+\newcommand{\lead}[1]{{\fontsize{13}{16}\selectfont #1\par}}
+\newcommand{\key}[1]{{\color{Sea}\bfseries #1}}
+\newcommand{\metric}[2]{\begin{minipage}[t]{.316\linewidth}{\display\bfseries\color{Sea}\fontsize{24}{27}\selectfont#1\par}\vspace{1mm}{\small\color{Muted}#2}\end{minipage}}
+\newcommand{\strip}[1]{\par\vspace{2pt}\begingroup\setlength{\fboxsep}{9pt}\colorbox{Mist}{\parbox{\dimexpr\linewidth-2\fboxsep}{\RaggedRight #1}}\endgroup\par}
+\newcommand{\ruleline}{\par{\color{Grid}\rule{\linewidth}{.6pt}}\par}
+\newcommand{\smallcap}[1]{\textcolor{Sea}{\small\bfseries #1}}
+\setlist[enumerate]{leftmargin=6mm,topsep=2pt,itemsep=3pt,parsep=0pt,label=\textcolor{Sea}{\bfseries\arabic*.}}
+\makeatletter\newcommand{\rows}[1]{\@@input #1.tex }\makeatother
+\begin{document}
+\color{Ink}\RaggedRight\raggedbottom
+\titleline{01\quad РЕЗУЛЬТАТ}{GraphRAG без генеративной LLM}
+\lead{Поиск по 609 новостным статьям. Сравнение качества и объёма контекста на 2\,556 вопросах MultiHopRAG.}
+\ruleline
+\metric{88,79\%}{Recall@5 у GraphRAG\\без истории запросов}\hfill
+\metric{95,48\%}{Recall@5 с историей\\обучающих вопросов}\hfill
+\metric{0}{токенов генеративной LLM\\на индекс и поиск}
+\ruleline
+
+\vspace{5pt}\sub{Какие статьи попали в первую пятёрку}
+Контрольная часть содержит 512 вопросов. В 452 случаях есть подтверждающие статьи, ещё 60 вопросов проверяют отказ. Таблица показывает качество ранжирования до отказа. Все значения приведены в процентах, включая MRR, умноженный на 100.
+
+\par\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\textbf{Поиск} & \textbf{Recall@5} & \textbf{Recall@10} & \textbf{All@5} & \textbf{Hit@5} & \textbf{MRR@10}\\
+\midrule
+\rows{main_rows}
+\bottomrule
+\end{tabular*}
+\note{Первые пять строк используют заданные вручную правила. В двух последних строках CatBoost обучен на других группах вопросов. В варианте с историей доступны ещё и связи обучающих запросов с URL.}
+
+\sub{Почему важно найти все статьи}
+BM25 нашёл хотя бы одну нужную статью в 98,67\% случаев. Полный набор оказался в пятёрке лишь для 47,35\% вопросов. У GraphRAG эта доля выросла до \key{71,68\%}, а с историей до \key{88,27\%}. Именно полный набор нужен, когда вывод опирается на несколько источников.
+
+\strip{\textbf{Как выбрать режим.} Основной результат — GraphRAG без истории. Его преимущество над BM25 по Recall@5 составляет 13,75 п.\,п. Для повторяющихся тем выгодно включить историю. На новых темах её преимущество требует отдельной проверки.}
+
+\sub{Стоимость поиска и контекста}
+У всех методов расход генеративной LLM равен нулю. Локальный BGE обрабатывает в среднем 70,73 WordPiece на контрольный вопрос. Для GraphRAG с четырьмя фразами на статью объём текста для возможного ответа составляет 668 токенов вместо 10\,708 для полных статей.
+\vspace{4pt}
+\note{Датасет \href{https://huggingface.co/datasets/yixuantt/MultiHopRAG}{yixuantt/MultiHopRAG}, ревизия \texttt{71ac0d0b}. Измерены поиск, отбор контекста и отказ. Качество сгенерированных ответов в оценку не входит.}
+\newpage
+\titleline{02\quad ГРАНИЦА ПАРЕТО}{Сколько текста оставить}
+Все 70 конфигураций обходятся без генеративной LLM. Поэтому по горизонтали отложен \textbf{размер подготовленного контекста} в токенах \texttt{cl100k\_base}, в среднем по 512 вопросам. Шкала логарифмическая. Подписи показывают токены и полноту в процентах.
+
+\smallcap{А\quad ПОЛНОТА ПО СТАТЬЯМ ПОСЛЕ ОТБОРА, \%}\par
+\centering\input{recall.tex}\par\RaggedRight
+\smallcap{Б\quad ДОЛЯ ТОЧНЫХ ЦИТАТ В КОНТЕКСТЕ, \%}\par
+\centering\input{fact_recall.tex}\par\RaggedRight
+\note{\textcolor{Sea}{\textbf{Пустые круги}} — граница Парето. Выше и левее выгоднее. Все точки на границе используют историю. Остальные режимы отмечены цветом. \textcolor{Amber}{\textbf{Оранжевый}} — BM25 и BGE, \textcolor{Ink}{\textbf{тёмный}} — GraphRAG, \textcolor{Blue}{\textbf{синий}} — с историей, серый — гибрид и граф с фиксированными весами.}
+\vspace{3pt}
+\par\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\textbf{Топ-5 после отказа} & \textbf{Фраз} & \textbf{Токенов} & \textbf{Статьи, \%} & \textbf{Цитаты, \%} & \textbf{Hit цитат, \%}\\
+\midrule
+\rows{budget_rows}
+\bottomrule
+\end{tabular*}
+\note{Число фраз указано на статью. Hit цитат означает, что осталась хотя бы одна точная цитата. В варианте с порогом 0,10 сохраняются минимум две статьи, затем только статьи с оценкой от 0,10.}
+
+\textbf{Практический компромисс.} Четыре фразы вместо полных статей в режиме с историей сокращают объём с 10\,556 до 670 токенов. Полнота по статьям остаётся 94,52\%, но полнота по цитатам падает до 58,94\%. При бюджете около 850 токенов восемь фраз с порогом 0,10 дают 67,90\% точных цитат.
+\newpage
+\titleline{03\quad ИНДЕКС}{Как устроен граф}
+\lead{Статьи связаны с датами, изданиями и фрагментами текста. Если два фрагмента упоминают одну сущность, через неё можно перейти от одной публикации к другой.}
+
+\sub{Три статьи связаны через OpenAI}
+\note{Фрагмент графа для вопроса с индексом\,708. Числа у рёбер показывают количество упоминаний OpenAI в статье. На схеме шаг через фрагменты свёрнут.}
+\vspace{3pt}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small,
+ doc/.style={draw=Blue!60,fill=Blue!6,rounded corners=3pt,minimum width=5.1cm,minimum height=1.02cm,align=center},
+ pub/.style={rounded corners=3pt,fill=Ink,text=white,minimum width=2.65cm,minimum height=.85cm},
+ edge/.style={draw=Stone,line width=.9pt},
+ tag/.style={fill=white,text=Muted,inner sep=2pt,font=\footnotesize}]
+\node[pub] (tc) at (1.45,3.35) {TechCrunch};
+\node[pub] (age) at (1.45,.65) {The Age};
+\node[doc] (a) at (7.4,4.0) {\textbf{d48}\quad 28.09.2023\\GPT-4 с поддержкой изображений};
+\node[doc] (b) at (7.4,2.32) {\textbf{d54}\quad 21.11.2023\\Создатель ChatGPT};
+\node[doc] (c) at (7.4,.65) {\textbf{d27}\quad 09.12.2023\\Основание компании в 2015 году};
+\node[circle,fill=Sea,text=white,minimum size=2cm,font=\large\bfseries] (e) at (14.2,2.32) {OpenAI};
+\draw[edge] (tc.east)--(a.west) (tc.east)--(b.west) (age.east)--(c.west);
+\draw[edge,Sea] (a.east)--node[tag]{116}(e.150) (b.east)--node[tag]{18}(e.west) (c.east)--node[tag]{23}(e.210);
+\end{tikzpicture}
+\end{center}
+\vspace{-2pt}
+\par\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlr@{}}
+\toprule
+\textbf{Узлы} & \textbf{Число} & \textbf{Рёбра} & \textbf{Число}\\
+\midrule
+Статьи & 609 & Статья — издание & 609\\
+Издания и даты & 49 + 61 & Статья — дата & 609\\
+Фрагменты & 59\,086 & Статья — фрагмент & 59\,086\\
+Сущности & 20\,226 & Фрагмент — сущность & 69\,389\\
+\midrule
+\textbf{Всего} & \textbf{80\,031} & \textbf{Всего} & \textbf{129\,693}\\
+\bottomrule
+\end{tabular*}
+
+\sub{Построение и хранение}
+\begin{enumerate}
+\item Текст разделён на предложения и строки. Для каждого фрагмента сохранены статья и смещение. Модель spaCy \texttt{en\_core\_web\_sm} выделила 71\,081 упоминание. Варианты регистра и пунктуации объединены. Совпадающие имена могут относиться к разным объектам.
+\item Таблицы SQLite — \texttt{article}, \texttt{publisher}, \texttt{day}, \texttt{passage}, \texttt{entity}, \texttt{mention}. В представлении \texttt{edges} собраны все четыре типа рёбер. Файл графа занимает 12,0 МиБ. Векторы хранятся отдельно в NumPy.
+\item При поиске граф загружается в разреженные матрицы. Из 12 начальных статей вес переходит к соседям через общие сущности и через лучший фрагмент. Частые сущности получают меньший вес по IDF. Возврат в исходную статью исключён.
+\end{enumerate}
+\note{Идея графа из статей, фрагментов и сущностей близка к \href{https://arxiv.org/abs/2510.10114}{LinearRAG}. Для этого корпуса добавлены явные издания и даты. Граф строится только по \texttt{corpus.json}.}
+\newpage
+\titleline{04\quad СРАВНЕНИЕ КОМПОНЕНТОВ}{Где граф помогает поиску}
+\lead{Максимальный выигрыш на вопросах с выводом даёт история запросов. Из связей самого графа особенно полезны издания и даты, которые авторы часто называют в вопросе.}
+
+\sub{Recall@5 на контрольной части, \%}
+\par\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\textbf{Тип} & \textbf{N} & \textbf{BM25} & \textbf{Дата, СМИ} & \textbf{GraphRAG} & \textbf{+ история}\\
+\midrule
+\rows{type_rows}
+\bottomrule
+\end{tabular*}
+\note{В обоих вариантах CatBoost сравнивает те же 80 кандидатов с одинаковыми настройками. GraphRAG получает дополнительные признаки связей по сущностям и переноса веса.}
+
+\sub{Контроль и проверка на всех вопросах}
+\par\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Контроль, 452 вопроса}} & \multicolumn{2}{c}{\textbf{5 частей, 2\,255}}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+\textbf{Метод} & \textbf{R@5} & \textbf{R@10} & \textbf{All@5} & \textbf{R@5} & \textbf{R@10}\\
+\midrule
+\rows{compare_rows}
+\bottomrule
+\end{tabular*}
+\note{R означает Recall в процентах. В первых двух строках нет обучения. Начиная с третьей строки использован CatBoost. ¹ К текстовым признакам добавлены издание и дата, без переходов через сущности. Строка «Граф без BGE» оценивает ранжирование без векторного энкодера.}
+
+\sub{Что меняется при отключении компонентов}
+\textbf{Издание и дата.} Для поиска с фиксированными весами их добавление к гибриду даёт +7,39 п.\,п. Recall@5. Затем безусловное усиление соседей по сущностям снижает результат на 1,94 п.\,п. Общая тема может привести к другой публикации о том же событии.
+
+\textbf{Сущности.} В обучаемом варианте они прибавляют 4,47 п.\,п. на вопросах с выводом. При сравнении и хронологии показатель падает. Суммарная разница с моделью на метаданных равна −0,04 п.\,п., 95\%-й интервал от −1,34 до +1,32 п.\,п.
+
+\textbf{Векторы.} На контроле граф без BGE сопоставим по Recall@5. Гибрид выигрывает по Recall@10 и MRR@10. На всех пяти частях его средний прирост Recall@5 составил 0,68 п.\,п. При дефиците вычислительных ресурсов можно оставить лексический поиск по графу.
+\strip{\textbf{Относительно BM25} основной GraphRAG даёт +13,75 п.\,п. Recall@5. Парный бутстрэп по группам одинаковых URL, 5\,000 повторов, даёт 95\%-й интервал от +10,21 до +17,47 п.\,п.}
+\newpage
+\titleline{05\quad МЕТОДИКА}{Как проверяли результат}
+\sub{Разделение вопросов}
+Из 2\,556 вопросов 816 требуют вывода, 856 — сравнения, 583 — анализа времени. У 301 вопроса нет ответа. В 168 вопросах один URL подтверждает несколько фактов. Датасет опубликован одной выборкой. Для эксперимента использованы пять стратифицированных частей с начальным значением 31415.
+
+Все вопросы с одинаковым непустым набором URL входят в одну часть. Вопросы без ответа разделены по отдельности. Часть 0 оставлена для контроля, часть 1 использована для выбора настроек. Итоговый ранжировщик обучен на частях 1–4. В дополнительной проверке каждая часть по очереди становится контрольной.
+
+\sub{Алгоритмы и обучение}
+\textbf{BM25} ранжирует полные статьи с заголовком, датой и изданием. Использованы стемминг, $k_1=1{,}3$ и $b=0{,}65$. \textbf{BGE} сравнивает запрос с 11\,181 фрагментом по косинусу и выбирает максимум для статьи. Окно содержит 160 WordPiece, перекрытие — 32. В начало добавлены метаданные.
+
+\textbf{Гибрид} объединяет лексическую оценку и BGE с весами 0,72 и 0,28. При ранжировании GraphRAG учитываются также совпадения пар слов, покрытия отдельных частей вопроса, издания, даты и переходы по графу. CatBoost использует 200 деревьев глубины 6. Входом служат числовые признаки пары «вопрос — статья». Тип вопроса, эталонный ответ и цитата в поиск не передаются.
+
+\textbf{История} добавляет TF-IDF по словам и парам слов, голоса 40 ближайших обучающих вопросов и гребневую регрессию для связи вопроса с URL. Для обучающих строк эти признаки рассчитываются на других частях внутри обучения. В контрольной части 929 из 1\,228 ссылок на факты повторяют пару «URL и цитата» из обучения. Результат с историей отражает работу на знакомом корпусе.
+
+\sub{Два уровня оценки}
+Пусть $G$ — множество уникальных URL ответа, $D_k$ — первые $k$ статей. Recall@k равен $|G\cap D_k|/|G|$. Hit@k требует хотя бы одного совпадения, All@k — всех. MRR@10 усредняет обратный ранг первого совпадения, при промахе ставится ноль. Каждый вопрос с ответом имеет одинаковый вес.
+
+\textbf{Проверка цитат} следует правилу \href{https://github.com/yixuantt/MultiHop-RAG/blob/main/retrieval_evaluate.py}{скрипта авторов}. Пробелы и переводы строк удаляются, затем ищется точная подстрока. Для четырёх фраз на статью у GraphRAG до отказа Hit@4 по цитатам равен 83,63\%, Hit@10 — 86,50\%, MRR@10 — 0,7371. Этим объясняется разница с оценкой по URL.
+
+\sub{Что происходит с новыми для обучения статьями}
+Учитываем каждую пару «контрольный вопрос и нужный URL» один раз. В этой диагностике у каждой ссылки одинаковый вес. В основной метрике одинаковый вес имеет каждый вопрос.
+\par\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\textbf{URL в обучающей разметке} & \textbf{Статей} & \textbf{Ссылок} & \textbf{GraphRAG} & \textbf{+ история}\\
+\midrule
+Встречался & 173 & 1\,064 & 85,62\% & 95,30\%\\
+Не встречался & 64 & 134 & 96,27\% & 94,78\%\\
+\bottomrule
+\end{tabular*}
+\note{Указана доля ссылок, найденных в пятёрке. На 134 ссылках без предшествующей разметки история не дала выигрыша. Эта подвыборка мала и может отличаться по сложности.}
+\note{В эксперименте единица выдачи — статья или извлечение из неё. Сравнение со значениями из \href{https://arxiv.org/abs/2401.15391}{статьи Tang и Yang} требует совпадения разбиения, длины фрагментов и единицы выдачи.}
+\newpage
+\titleline{06\quad ПРОВЕРКА НА ЗАЩИТЕ}{Отказ и расход токенов}
+\sub{Когда подтверждений недостаточно}
+Модель логистической регрессии получает силу совпадений, покрытие слов, изданий и дат. Порог 0,24 выбран по F1 на валидации. После ранжирования система может вернуть пустой контекст. В демо остаются видны отклонённые кандидаты.
+
+\par\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\textbf{Выборка} & \textbf{Верных отказов} & \textbf{Ложных} & \textbf{Precision} & \textbf{Recall} & \textbf{F1}\\
+\midrule
+Контроль & 58 из 60 & 5 & 92,06\% & 96,67\% & 94,31\%\\
+Все пять частей & 288 из 301 & 12 & 96,00\% & 95,68\% & 95,84\%\\
+\bottomrule
+\end{tabular*}
+
+Из-за пяти ошибочных отказов Recall@5 основного GraphRAG снижается с 88,79 до 87,79\%. При четырёх фразах на статью отказ уменьшает средний объём с 756 до 668 токенов. Проверку возможности ответа стоит повторить на реальных вопросах, поскольку здесь вопросы без ответа часто ссылаются на отсутствующие издания.
+
+\sub{Какие вычисления потребовались}
+\begin{tabularx}{\linewidth}{@{}Xrl@{}}
+\toprule
+\textbf{Этап} & \textbf{Объём} & \textbf{Единица}\\
+\midrule
+Распознавание сущностей, spaCy & 1\,264\,582 & токенов spaCy\\
+BGE, окна статей & 2\,085\,727 & WordPiece\\
+BGE, отдельные предложения & 1\,530\,956 & WordPiece\\
+BGE, один вопрос на контроле & 70,73 & WordPiece в среднем\\
+\rowcolor{Mist}\textbf{Генеративная LLM} & \textbf{0} & \textbf{индекс и запросы}\\
+\bottomrule
+\end{tabularx}
+\note{\href{https://huggingface.co/BAAI/bge-small-en-v1.5}{BGE-small-en-v1.5} — локальный энкодер. На RTX 3080 Ti в режиме FP16 кодирование 59\,086 предложений заняло 4,79 с без загрузки модели и токенизации. В расчёте контекста учтены ID, издание, дата и текст, без инструкции, вопроса и генерации.}
+
+\sub{Четыре примера из контрольной части}
+\textbf{Сравнение, индекс\,42.} TechCrunch сообщает о планах Альтмана. Fortune описывает роли Хуанга и Вана в процессе FTX. GraphRAG нашёл d415 и d31 на местах 1 и 2. BM25 упустил d415 в пятёрке.
+
+\textbf{Хронология, индекс\,1081.} d112 от 6 октября и d111 от 14 октября сопоставляют повышение ставок и их сохранение на высоком уровне. Оба источника заняли первые два места.
+
+\textbf{Вывод, индекс\,708.} Статьи d48, d54 и d27 связывают GPT-4, ChatGPT и основание компании в 2015 году через OpenAI.
+
+\textbf{Отказ, индекс\,106.} Для вопроса об университете Возняка оценка отказа составила 0,9994. Контекст пуст. Примеры выбраны для демонстрации, общие метрики включают ошибки.
+\end{document}

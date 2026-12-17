@@ -1,0 +1,14 @@
+.cache/
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+.DS_Store
+report/*.aux
+report/*.out
+report/*.log
+index/bge_pt/
+index/bge/model.onnx
+index/dense_docs.npy
+index/dense_sentences.npy

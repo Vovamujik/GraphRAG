@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>GraphRAG — поиск по MultiHopRAG</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/web/style.css">
+  <script defer src="/web/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell masthead">
+      <h1>
+        <svg viewBox="0 0 42 38" width="38" height="36" fill="none" aria-hidden="true">
+          <path d="M7 7 35 18 7 30V7Z" stroke="currentColor" stroke-width="2.6"/>
+          <circle cx="7" cy="7" r="6" fill="currentColor"/>
+          <circle cx="7" cy="30" r="6" fill="currentColor"/>
+          <circle cx="35" cy="18" r="6" fill="currentColor"/>
+        </svg>
+        GraphRAG
+      </h1>
+      <span class="dataset">MultiHopRAG</span>
+      <dl id="stats" aria-label="Индекс корпуса"></dl>
+    </div>
+  </header>
+
+  <main class="shell">
+    <form id="search">
+      <div class="toolbar">
+        <label for="query">Вопрос</label>
+        <div id="examples" role="group" aria-label="Запустить пример"></div>
+      </div>
+      <div class="composer">
+        <textarea id="query" rows="2" lang="en" aria-label="Вопрос на английском" spellcheck="false"
+          placeholder="Введите вопрос на английском или выберите пример" required></textarea>
+        <div class="actions">
+          <label for="k">Топ</label>
+          <select id="k" aria-label="Сколько статей показать">
+            <option>3</option>
+            <option selected>5</option>
+            <option>10</option>
+          </select>
+          <button type="submit" id="go">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="10.5" cy="10.5" r="6.8"/>
+                <path d="m15.6 15.6 5.2 5.2"/>
+              </g>
+            </svg>
+            Найти
+          </button>
+        </div>
+      </div>
+      <div class="mode-row">
+        <div id="mode" role="radiogroup" aria-label="Ранжирование статей" aria-describedby="mode-hint">
+          <label><input type="radio" name="mode" value="rank" checked><span>GraphRAG</span></label>
+          <label><input type="radio" name="mode" value="feedback"><span>+ история</span></label>
+          <label><input type="radio" name="mode" value="final"><span>Без обучения ранжированию</span></label>
+        </div>
+        <p id="mode-hint" class="hint" aria-live="polite"></p>
+      </div>
+    </form>
+    <div id="status" role="status" aria-live="polite">Подключаю индекс…</div>
+    <div id="error" role="alert" hidden></div>
+
+    <section id="answer" aria-label="Результаты поиска" hidden>
+      <p id="previous" hidden></p>
+      <div id="outcome">
+        <div>
+          <h2 id="decision" aria-live="polite"></h2>
+          <span id="detail"></span>
+        </div>
+        <div class="confidence">
+          <span>Оценка отказа <b id="score"></b></span>
+          <span>Порог <b id="threshold"></b></span>
+          <div class="bar" aria-hidden="true"><div></div></div>
+        </div>
+        <dl>
+          <div><dt>Токенов контекста</dt><dd id="tokens"></dd></div>
+          <div><dt>Поиск, мс</dt><dd id="time"></dd></div>
+        </dl>
+      </div>
+
+      <div class="workspace">
+        <section id="network" aria-label="Граф связей">
+          <div class="section-head">
+            <h2>Подграф выдачи</h2>
+            <button type="button" id="expand" hidden></button>
+          </div>
+          <div class="legend">
+            <span><i class="source"></i>Издание</span>
+            <span><i class="date"></i>Дата</span>
+            <span><i class="article"></i>Статья</span>
+            <span><i class="entity"></i>Сущность</span>
+          </div>
+          <div id="canvas">
+            <svg id="edges" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+            <div id="nodes" role="group" aria-label="Выберите узел, чтобы подсветить связи"></div>
+          </div>
+          <div class="inspector">
+            <div id="focus-label"></div>
+            <button id="clear" type="button" hidden>Сбросить</button>
+          </div>
+        </section>
+
+        <section class="reader" aria-label="Документы и контекст">
+          <div class="tabs" role="group" aria-label="Вариант выдачи">
+            <button id="hybrid" type="button" aria-pressed="true">GraphRAG</button>
+            <button id="bm25" type="button" aria-pressed="false">BM25</button>
+            <button id="context" type="button" aria-pressed="false">Контекст</button>
+          </div>
+          <div id="list"></div>
+        </section>
+      </div>
+    </section>
+    <footer>Примеры взяты из контрольной части MultiHopRAG. Вопросы с одинаковым непустым набором URL остались
+      в одной группе при разделении на обучение и контроль. Генеративная LLM не вызывается.
+      Размер контекста измерен в токенах cl100k_base.</footer>
+  </main>
+</body>
+</html>
