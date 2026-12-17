@@ -62,7 +62,8 @@ function syncQuestion() {
 async function init() {
   $("error").hidden = true;
   try {
-    const {stats, examples, generation} = await request("/api/info");
+    const {stats, examples, generation, gateway} = await request("/api/info");
+    $("gateway-option").hidden = !gateway;
     $("llm-option").hidden = !generation;
     const labels = {articles: "Статей", passages: "Фрагментов", entities: "Сущностей", edges: "Связей"};
     for (const [key, name] of Object.entries(labels)) {
@@ -94,7 +95,7 @@ async function init() {
   }
 }
 
-async function search() {
+async function search(provider = "local") {
   const query = $("query").value.trim();
   if (!query) {
     $("query").setCustomValidity("Введите вопрос.");
@@ -106,19 +107,20 @@ async function search() {
   pending?.abort();
   const controller = new AbortController();
   pending = controller;
-  const generate = $("generate").checked;
+  const generate = provider === "gateway" || $("generate").checked;
   $("status").textContent = generate ? "Ищу статьи и готовлю ответ…" : "Ищу статьи…";
   $("error").hidden = true;
+  $("bonsai").disabled = true;
   $("go").disabled = true;
   try {
     const data = await request("/api/search", {
       method: "POST",
-      body: JSON.stringify({query, k, mode, generate}),
+      body: JSON.stringify({query, k, mode, generate, provider}),
       headers: {"Content-Type": "application/json"},
       signal: controller.signal
     });
     if (pending !== controller) return;
-    response = {...data, k, mode};
+    response = {...data, k, mode, provider};
     pinned = null;
     showAll = false;
     $("status").textContent = "";
@@ -128,10 +130,11 @@ async function search() {
     renderGraph();
     renderList("hybrid");
   } catch (error) {
-    if (error.name !== "AbortError") showError("Поиск не выполнен. " + error.message, search);
+    if (error.name !== "AbortError") showError("Поиск не выполнен. " + error.message, () => search());
   } finally {
     if (pending === controller) {
       pending = null;
+      $("bonsai").disabled = false;
       $("go").disabled = false;
     }
   }
@@ -151,7 +154,7 @@ function renderOutcome() {
   $("threshold").textContent = number(threshold, 4);
   const g = response.generation;
   $("generation").hidden = !g && !response.generation_error;
-  $("generation").querySelector("h2").textContent = abstain ? "Генерация пропущена" : "Ответ Qwen";
+  $("generation").querySelector("h2").textContent = abstain ? "Генерация пропущена" : response.provider === "gateway" ? "Ответ bonsai2-27b" : "Ответ Qwen";
   $("generated-text").textContent = response.generation_error || g?.text || "";
   $("usage").textContent = g
     ? `Вход ${g.prompt_tokens} · Выход ${g.completion_tokens} · Всего ${g.total_tokens} ток. · ${number(g.elapsed_ms)} мс`
@@ -365,6 +368,7 @@ function highlight(id) {
   $("focus-label").textContent = info;
 }
 
+$("bonsai").onclick = () => search("gateway");
 $("generate").onchange = () => { if ($("query").value.trim()) search(); };
 $("search").onsubmit = e => { e.preventDefault(); search(); };
 $("query").oninput = syncQuestion;

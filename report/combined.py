@@ -52,6 +52,132 @@ def fmt(v):
     return f"{v:.1f}".replace(".", ",")
 
 
+cols = [42, 212, 287, 362, 441, 550]
+
+
+def table(y, values, bold=False):
+    for i, (x, v) in enumerate(zip(cols, values, strict=True)):
+        line(y, v, 9.5, x, ink, bold, i > 0)
+
+
+paired = root / "results/bonsai.json"
+if paired.exists():
+    data = json.loads(paired.read_text())
+    answers = data["answers"]
+    assert data["model"] == "bonsai2-27b"
+    assert set(answers) == {str(r["qid"]) for r in sample}
+    line(791, "MULTIHOPRAG     /     УЧЕБНЫЙ ШЛЮЗ", 10, color=sea, bold=True)
+    line(751, "Bonsai и Qwen на одних вопросах", 23, bold=True)
+    line(
+        720,
+        "Каждая модель получила одинаковые по составу статьи для каждого метода.",
+        11,
+    )
+    line(701, "Для 8 вопросов без подтверждений фильтр остановил генерацию.", 11)
+    rule(681)
+    line(650, "Точные совпадения и расход на вопрос", 15, bold=True)
+    table(
+        619, ["Поиск и модель", "Вызовы", "Вход", "Выход", "Сумма", "Совпадения"], True
+    )
+    rule(609)
+    stats = []
+    for label, field in [("BGE", "dense_generation"), ("GraphRAG", "generation")]:
+        for model in ("Qwen", "Bonsai"):
+            gs = [
+                (answers[str(r["qid"])] if model == "Bonsai" else r)[field]
+                for r in sample
+            ]
+            assert all(
+                (g["status"] == "skipped") == r["reject"]
+                for r, g in zip(sample, gs, strict=True)
+            )
+            matches = [
+                norm(
+                    "Insufficient information."
+                    if g["status"] == "skipped"
+                    else g["text"]
+                )
+                == norm(questions[r["qid"]]["answer"])
+                for r, g in zip(sample, gs, strict=True)
+            ]
+            y = 589 - len(stats) * 26
+            if model == "Bonsai":
+                c.setFillColor(HexColor(mist))
+                c.rect(38, y - 7, 519, 24, fill=1, stroke=0)
+            totals = [
+                fmt(mean(x[k] for x in gs))
+                for k in ("prompt_tokens", "completion_tokens", "total_tokens")
+            ]
+            table(
+                y,
+                [
+                    label + " / " + model,
+                    str(sum(g["status"] != "skipped" for g in gs)),
+                    *totals,
+                    f"{sum(matches)} / 64",
+                ],
+                model == "Bonsai",
+            )
+            stats.append(matches)
+    line(
+        478,
+        "Данные usage включают инструкцию, вопрос, контекст и короткий ответ. Для отказов расход нулевой.",
+        9,
+        color=gray,
+    )
+    line(
+        461,
+        "Токенизаторы различаются. Эти значения отражают объём работы каждой модели, без пересчёта в рубли.",
+        9,
+        color=gray,
+    )
+    rule(438)
+    line(408, "GraphRAG по типам вопросов", 15, bold=True)
+    line(384, "Число совпадений с эталоном после нормализации", 10, color=gray)
+    for j, (typ, label) in enumerate(
+        [
+            ("comparison_query", "Сравнение"),
+            ("temporal_query", "Хронология"),
+            ("inference_query", "Вывод"),
+            ("null_query", "Отказ"),
+        ]
+    ):
+        indices = [i for i, r in enumerate(sample) if r["type"] == typ]
+        y = 351 - 44 * j
+        line(y - 5, label, 10, bold=True)
+        for z, (name, color) in enumerate([("Qwen", "#7294AD"), ("Bonsai", sea)]):
+            hits = sum(stats[2 + z][i] for i in indices)
+            line(y - 15 * z, name, 9, 157, color)
+            c.setFillColor(HexColor(color))
+            c.rect(205, y - 15 * z, 270 * hits / len(indices), 8, fill=1, stroke=0)
+            line(y - 15 * z, f"{hits} / {len(indices)}", 9, 550, ink, True, True)
+    rule(181)
+    wins = sum(b and not a for a, b in zip(stats[2], stats[3], strict=True))
+    losses = sum(a and not b for a, b in zip(stats[2], stats[3], strict=True))
+    line(153, "Что изменилось при замене модели", 13, color=sea, bold=True)
+    line(
+        130,
+        f"С GraphRAG только Bonsai совпала с эталоном в {wins} случаях, только Qwen — в {losses}.",
+        10,
+    )
+    line(
+        111,
+        "Учитываем точные ответы и отказы. Перефразировки могут засчитываться как ошибки.",
+        10,
+    )
+    line(
+        92,
+        "Эта подвыборка не заменяет оценку поиска на всех 512 контрольных вопросах.",
+        10,
+    )
+    line(
+        49,
+        "bonsai2-27b   /   Qwen2.5-0.5B-Instruct     •     results/bonsai.json   /   results/audit.json",
+        9,
+        color=gray,
+    )
+    c.showPage()
+
 line(791, "MULTIHOPRAG     /     КОНТРОЛЬНЫЙ ПРОГОН", 10, color=sea, bold=True)
 line(751, "GraphRAG и локальная генерация", 24, bold=True)
 line(724, "На 512 вопросах порядок первых пяти статей и решения фильтра совпали", 11)
@@ -99,14 +225,6 @@ line(
     10,
     color=gray,
 )
-cols = [42, 212, 287, 362, 441, 550]
-
-
-def table(y, values, bold=False):
-    for i, (x, v) in enumerate(zip(cols, values, strict=True)):
-        line(y, v, 9.5, x, ink, bold, i > 0)
-
-
 table(340, ["Метод", "Вызовы", "Вход", "Выход", "Сумма", "Совпадения"], True)
 rule(329)
 for j, (name, key) in enumerate(

@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import sys
 import time
 
 import numpy as np
@@ -9,8 +10,10 @@ from catboost import CatBoostClassifier
 from flask import Flask, jsonify, request
 
 import generation
+from credentials import ask_key
 from dense import Encoder
 from experiment import TOP
+from gateway import MODEL, Gateway, GatewayError
 from history import Feedback
 from learning import null_score
 from packing import Packer
@@ -118,7 +121,7 @@ class Search:
         }
 
 
-def make_app():
+def make_app(gateway=None):
     app = Flask(__name__, static_folder=str(ROOT / "web"), static_url_path="/web")
     app.config["MAX_CONTENT_LENGTH"] = 16384
     search = Search()
@@ -132,6 +135,7 @@ def make_app():
         g = json.loads((INDEX / "graph_meta.json").read_text())
         return jsonify(
             generation=generation.available(),
+            gateway=MODEL if gateway else None,
             stats={
                 "articles": g["article"],
                 "entities": g["entity"],
@@ -162,12 +166,25 @@ def make_app():
         generate = body.get("generate", False)
         if type(generate) is not bool:
             return jsonify(error="generate должен быть логическим значением."), 400
+        provider = body.get("provider", "local")
+        if provider not in ("local", "gateway"):
+            return jsonify(error="Неизвестный режим генерации."), 400
+        if generate and provider == "gateway" and gateway is None:
+            return jsonify(error="Запустите start_bonsai.command."), 400
         result = search.query(q, k, mode)
         if generate:
             try:
-                if not result["abstain"] and not generation.available():
+                if (
+                    provider == "local"
+                    and not result["abstain"]
+                    and not generation.available()
+                ):
                     raise RuntimeError("Missing local weights or llama-cpp-python")
-                result["generation"] = generation.answer(result)
+                result["generation"] = generation.answer(
+                    result, gateway if provider == "gateway" else None
+                )
+            except GatewayError as exc:
+                result["generation_error"] = str(exc)
             except (ImportError, RuntimeError, OSError, ValueError):
                 app.logger.exception("Local generation unavailable")
                 result["generation_error"] = (
@@ -181,5 +198,15 @@ def make_app():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--port", default=8765, type=int)
+    parser.add_argument("--gateway", action="store_true")
     args = parser.parse_args()
-    make_app().run(host="127.0.0.1", port=args.port, threaded=False)
+    gateway = None
+    if args.gateway:
+        if not sys.stdin.isatty():
+            parser.error("Для скрытого ввода ключа запустите команду в терминале.")
+        key = ask_key("Запуск демо · запросы по кнопке")
+        if not key:
+            parser.error("Пустой ключ.")
+        gateway = Gateway(key)
+        del key
+    make_app(gateway).run(host="127.0.0.1", port=args.port, threaded=False)

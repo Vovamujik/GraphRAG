@@ -1,4 +1,4 @@
-"""Optional local answer generation, downstream of retrieval and rejection."""
+"""Optional answer generation, downstream of retrieval and rejection."""
 
 import time
 from functools import lru_cache
@@ -23,7 +23,7 @@ def model():
     )
 
 
-def answer(result):
+def answer(result, gateway=None):
     if result["abstain"] or not result["context"].strip():
         return {
             "text": "Недостаточно данных",
@@ -35,7 +35,6 @@ def answer(result):
         }
 
     start = time.perf_counter()
-    llm = model()
     messages = [
         {
             "role": "system",
@@ -56,9 +55,12 @@ def answer(result):
             ).replace("<|", "< |"),
         },
     ]
-    response = llm.create_chat_completion(
-        messages=messages, temperature=0, max_tokens=OUTPUT
-    )
+    if gateway is not None:
+        response = gateway.complete(messages, OUTPUT)
+    else:
+        response = model().create_chat_completion(
+            messages=messages, temperature=0, max_tokens=OUTPUT
+        )
     choice = response["choices"][0]
     return dict(
         text=choice["message"]["content"].strip(),

@@ -3,7 +3,11 @@ set -eu
 cd "$(dirname "$0")"
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=1
-url="http://127.0.0.1:8765"
+port=8765
+if [[ "${1:-}" == "--gateway" ]]; then
+    port=8766
+fi
+url="http://127.0.0.1:$port"
 if curl --noproxy '*' -fsS --max-time 2 "$url/api/info" 2>/dev/null | grep -q '"articles":609'; then
     open "$url"
     exit 0
@@ -35,4 +39,4 @@ echo "Загружаю граф. Адрес $url. Для остановки на
         sleep 1
     done
 ) &
-exec "$py" -B src/demo.py
+exec "$py" -B src/demo.py --port "$port" "$@"
