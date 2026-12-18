@@ -36,14 +36,14 @@ names = {
     "dense": "BGE, векторы",
     "bm": "BM25",
     "hybrid": "Лексика + BGE",
-    "metadata": "Гибрид + издание и дата",
+    "metadata": "Лексика + BGE + метаданные",
     "final": "Граф с фикс. весами",
     "sparse_graph": "Граф без BGE",
     "flat_rank": "Без явных связей",
     "meta_rank": "Только издание и дата¹",
     "sparse_rank": "Граф без BGE",
-    "rank": "GraphRAG",
-    "feedback": "GraphRAG + история",
+    "rank": "Гибрид",
+    "feedback": "Гибрид + история",
 }
 lines = []
 for key in ["dense", "bm", "hybrid", "metadata", "final", "rank", "feedback"]:
@@ -93,7 +93,7 @@ lines = []
 for m, depth, cut, name in [
     ("dense", "4", "0", "BGE"),
     ("bm", "4", "0", "BM25"),
-    ("rank", "4", "0", "GraphRAG"),
+    ("rank", "4", "0", names["rank"]),
     ("feedback", "4", "0.1", "С историей, порог 0,10"),
     ("feedback", "4", "0", "С историей"),
     ("feedback", "8", "0", "С историей"),
@@ -109,7 +109,7 @@ for m, depth, cut, name in [
         row(
             [name, depth if depth != "full" else "вся", num(r["tokens"])]
             + [pct(r[key]) for key in ["recall", "fact_recall", "fact_hit"]],
-            name == "GraphRAG",
+            m == "rank",
         )
     )
 save("budget_rows.tex", lines)

@@ -13,4 +13,4 @@ if ! .venv/bin/python -c 'import reportlab, pypdf, matplotlib' 2>/dev/null; then
     uv pip install -r requirements-report.txt
 fi
 .venv/bin/python report/combined.py
-echo "Готово. Откройте GraphRAG-full.pdf."
+echo "Готово. Откройте multihop-search-full.pdf."

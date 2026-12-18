@@ -66,7 +66,7 @@ if paired.exists():
     answers = data["answers"]
     assert data["model"] == "bonsai2-27b"
     assert set(answers) == {str(r["qid"]) for r in sample}
-    line(791, "MULTIHOPRAG     /     УЧЕБНЫЙ ШЛЮЗ", 10, color=sea, bold=True)
+    line(791, "MultiHop Search     /     УЧЕБНЫЙ ШЛЮЗ", 10, color=sea, bold=True)
     line(751, "Bonsai и Qwen на одних вопросах", 23, bold=True)
     line(
         720,
@@ -81,7 +81,7 @@ if paired.exists():
     )
     rule(609)
     stats = []
-    for label, field in [("BGE", "dense_generation"), ("GraphRAG", "generation")]:
+    for label, field in [("BGE", "dense_generation"), ("Гибрид", "generation")]:
         for model in ("Qwen", "Bonsai"):
             gs = [
                 (answers[str(r["qid"])] if model == "Bonsai" else r)[field]
@@ -132,7 +132,7 @@ if paired.exists():
         color=gray,
     )
     rule(438)
-    line(408, "GraphRAG по типам вопросов", 15, bold=True)
+    line(408, "Гибридный поиск по типам вопросов", 15, bold=True)
     line(384, "Число совпадений с эталоном после нормализации", 10, color=gray)
     for j, (typ, label) in enumerate(
         [
@@ -157,7 +157,7 @@ if paired.exists():
     line(153, "Что изменилось при замене модели", 13, color=sea, bold=True)
     line(
         130,
-        f"С GraphRAG только Bonsai совпала с эталоном в {wins} случаях, только Qwen — в {losses}.",
+        f"При гибридном поиске только Bonsai совпала с эталоном в {wins} случаях, только Qwen — в {losses}.",
         10,
     )
     line(
@@ -178,8 +178,8 @@ if paired.exists():
     )
     c.showPage()
 
-line(791, "MULTIHOPRAG     /     КОНТРОЛЬНЫЙ ПРОГОН", 10, color=sea, bold=True)
-line(751, "GraphRAG и локальная генерация", 24, bold=True)
+line(791, "MultiHop Search     /     КОНТРОЛЬНЫЙ ПРОГОН", 10, color=sea, bold=True)
+line(751, "MultiHop Search и локальная Qwen", 24, bold=True)
 line(724, "На 512 вопросах порядок первых пяти статей и решения фильтра совпали", 11)
 line(707, "с сохранёнными предсказаниями. Вопросы кодировались заново.", 11)
 rule(686)
@@ -190,7 +190,7 @@ for i, (name, value) in enumerate(
         ("Векторы BGE", 69.17),
         ("BM25", 75.04),
         ("Издание и дата¹", 88.83),
-        ("GraphRAG", 88.79),
+        ("Гибрид", 88.79),
         ("С историей", 95.48),
     ]
 ):
@@ -228,7 +228,7 @@ line(
 table(340, ["Метод", "Вызовы", "Вход", "Выход", "Сумма", "Совпадения"], True)
 rule(329)
 for j, (name, key) in enumerate(
-    [("BGE", "dense_generation"), ("GraphRAG", "generation")]
+    [("BGE", "dense_generation"), ("Гибрид", "generation")]
 ):
     g = [r[key] for r in sample]
     counts = [
@@ -300,6 +300,11 @@ c.save()
 buf.seek(0)
 writer = PdfWriter()
 writer.append(buf)
-writer.append(root / "GraphRAG.pdf")
-writer.add_metadata({"/Title": "GraphRAG на MultiHopRAG. Поиск и генерация"})
-writer.write(root / "GraphRAG-full.pdf")
+writer.append(root / "multihop-search.pdf")
+writer.add_metadata(
+    {
+        "/Title": "MultiHop Search. Поиск и генерация на MultiHopRAG",
+        "/Author": "Владимир Баранов",
+    }
+)
+writer.write(root / "multihop-search-full.pdf")

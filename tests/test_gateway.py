@@ -1,10 +1,31 @@
 import json
-from unittest.mock import patch
+import ssl
+from unittest.mock import ANY, patch
 
 import pytest
 
 from demo import make_app
-from gateway import Gateway, GatewayError
+from gateway import Gateway, GatewayError, tls_context
+
+
+def test_macos_empty_trust_store(monkeypatch):
+    monkeypatch.setattr("gateway.sys.platform", "darwin")
+    monkeypatch.delenv("SSL_CERT_FILE", raising=False)
+    monkeypatch.delenv("SSL_CERT_DIR", raising=False)
+    with (
+        patch("gateway.ssl.create_default_context") as factory,
+        patch("gateway.Path.is_file", return_value=True),
+    ):
+        context = factory.return_value
+        context.cert_store_stats.return_value = {"x509_ca": 0}
+        tls_context()
+        context.load_verify_locations.assert_called_once_with(
+            cafile="/etc/ssl/cert.pem"
+        )
+        context.reset_mock()
+        monkeypatch.setenv("SSL_CERT_FILE", "/custom.pem")
+        tls_context()
+        context.load_verify_locations.assert_not_called()
 
 
 @pytest.fixture(scope="module")
@@ -40,7 +61,11 @@ def test_opt_in_and_rejection(client):
         assert b"dummy-credential" not in raw.data
         result = raw.get_json()
         assert result["generation"]["total_tokens"] == 302
-        connection.assert_called_once_with("ftii.llm.actcognitive.org", timeout=60)
+        connection.assert_called_once_with(
+            "ftii.llm.actcognitive.org", timeout=60, context=ANY
+        )
+        context = connection.call_args.kwargs["context"]
+        assert context.check_hostname and context.verify_mode == ssl.CERT_REQUIRED
         call = connection.return_value.request.call_args
         assert call.args == ("POST", "/v1/chat/completions")
         assert call.kwargs["headers"]["Authorization"] == "Bearer dummy-credential"

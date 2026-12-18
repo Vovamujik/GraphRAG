@@ -1,9 +1,13 @@
 """Single-process client for the course gateway. Never follows redirects."""
 
 import json
+import os
+import ssl
+import sys
 import time
 from collections import deque
 from http.client import HTTPException, HTTPSConnection
+from pathlib import Path
 from threading import Lock
 
 HOST = "ftii.llm.actcognitive.org"
@@ -14,9 +18,24 @@ class GatewayError(Exception):
     pass
 
 
+def tls_context():
+    context = ssl.create_default_context()
+    # On macOS, python.org builds can ship with an empty OpenSSL trust store.
+    if (
+        sys.platform == "darwin"
+        and not context.cert_store_stats()["x509_ca"]
+        and "SSL_CERT_FILE" not in os.environ
+        and "SSL_CERT_DIR" not in os.environ
+        and Path("/etc/ssl/cert.pem").is_file()
+    ):
+        context.load_verify_locations(cafile="/etc/ssl/cert.pem")
+    return context
+
+
 class Gateway:
     def __init__(self, key):
         self._key = key
+        self._tls = tls_context()
         self._lock = Lock()
         self._calls = deque()
 
@@ -43,7 +62,7 @@ class Gateway:
                     "max_tokens": max_tokens,
                 }
             )
-            conn = HTTPSConnection(HOST, timeout=60)
+            conn = HTTPSConnection(HOST, timeout=60, context=self._tls)
             try:
                 conn.request(
                     "POST",

@@ -13,7 +13,7 @@ def ask_key(action):
             pass
         else:
             window = tk.Tk()
-            window.title("GraphRAG · bonsai2-27b")
+            window.title("MultiHop Search · bonsai2-27b")
             window.attributes("-topmost", True)
             frame = ttk.Frame(window, padding=22)
             frame.pack()

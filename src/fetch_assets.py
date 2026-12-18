@@ -9,9 +9,9 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = "Vovamujik/GraphRAG"
+REPO = "Vovamujik/multihop-search"
 VERSION = "v1.0.0"
-ARCHIVE = "GraphRAG-project.zip"
+ARCHIVE = "multihop-search-project.zip"
 FILES = {
     "index/bge/model.onnx": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35",
     "index/dense_docs.npy": "6cad35589464ef6033152b7ba0624eb2d923a8fae7e671c46dd4ec87967aa3fa",
@@ -26,7 +26,7 @@ def main():
     with tempfile.TemporaryDirectory(dir=ROOT / "index") as tmp:
         archive = Path(tmp) / ARCHIVE
         print("Загрузка весов и векторов из GitHub Releases…", flush=True)
-        local = os.environ.get("GRAPHRAG_ARCHIVE")
+        local = os.environ.get("MULTIHOP_ARCHIVE")
         if local:
             archive = Path(local)
         elif shutil.which("gh"):
@@ -53,7 +53,15 @@ def main():
         with zipfile.ZipFile(archive) as z:
             for name in missing:
                 part = Path(tmp) / Path(name).name
-                with z.open("GraphRAG/" + name) as src, part.open("wb") as target:
+                # Accept archives with a renamed top-level directory.
+                members = [
+                    p for p in z.namelist() if p == name or p.endswith("/" + name)
+                ]
+                if len(members) != 1:
+                    raise ValueError(
+                        f"Expected exactly one copy of {name} in the archive"
+                    )
+                with z.open(members[0]) as src, part.open("wb") as target:
                     shutil.copyfileobj(src, target)
                 with part.open("rb") as f:
                     if hashlib.file_digest(f, "sha256").hexdigest() != FILES[name]:

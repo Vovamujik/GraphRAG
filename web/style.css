@@ -25,6 +25,8 @@ button, select, textarea { font: inherit; color: inherit; border: 0; background:
 button, select { font-weight: 600 }
 button:hover, a { color: var(--blue) }
 button:disabled, button:disabled:hover { cursor: progress; opacity: .7 }
+#search[aria-busy=true] :disabled { cursor: progress }
+#search[aria-busy=true] textarea { color: var(--ink); -webkit-text-fill-color: currentColor; opacity: 1 }
 button, summary, select { touch-action: manipulation }
 :focus-visible { outline: 3px solid #6c90ff; outline-offset: 3px }
 .shell { width: min(1512px, 94%); margin: 0 auto }
@@ -75,7 +77,7 @@ select { padding: 4px; background: white; color: var(--ink) }
   display: grid; align-items: center; padding: 6px 13px; font-size: 15px; line-height: 1.25;
   text-align: center; font-weight: 600; color: #43516c; border-radius: 6px;
 }
-#mode input:hover + span { color: var(--blue) }
+#mode input:enabled:hover + span { color: var(--blue) }
 #mode input:checked + span { color: var(--blue); background: white; box-shadow: 0 1px 3px #1c294326 }
 #mode input:focus-visible + span { outline: 3px solid #6c90ff; outline-offset: 2px }
 #status, #error, #previous { padding: 12px 0; overflow-wrap: anywhere }
@@ -98,6 +100,7 @@ select { padding: 4px; background: white; color: var(--ink) }
   background: white;
   border: 1px solid var(--rule);
   border-radius: 14px;
+  overflow: hidden;
 }
 #network, .reader { min-width: 0; display: flex; flex-direction: column }
 #network { border-right: 1px solid var(--rule); padding: 0 24px }
@@ -163,6 +166,7 @@ summary:hover .headline { color: var(--blue) }
 .snippet p { margin-bottom: 8px }
 .snippet a { font-weight: 600; font-size: 15px }
 .copy { padding: 18px 20px }
+.baseline .copy { padding-block: 13px; border-bottom: 1px solid var(--rule); background: var(--paper) }
 .copy button { color: var(--blue); font-size: 15px }
 .copy p { margin-top: 12px; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.55 }
 footer { margin: 18px 0 26px; max-width: 110ch }
@@ -238,12 +242,24 @@ footer { margin: 18px 0 26px; max-width: 110ch }
   h1 { font-size: 23px }
   .dataset { font-size: 14px }
 }
-#llm-option { display: block; width: fit-content; cursor: pointer; color: var(--blue); font-size: 14px; margin-top: 12px }
-#generate { accent-color: var(--blue); vertical-align: middle }
-#generation { background: white; border: 1px solid var(--rule); border-left: 4px solid var(--entity); margin-bottom: 18px; padding: 15px 20px; border-radius: 12px }
-#generation .section-head { flex-wrap: wrap; gap: 8px }
-#generation small, #usage { color: var(--quiet); font-size: 13px }
-#generated-text { margin: 8px 0; overflow-wrap: anywhere }
-#gateway-option { margin-top: 14px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; color: var(--quiet) }
+@media (max-width: 370px) {
+  h1 { font-size: 20px; gap: 6px }
+  h1 svg { width: 30px }
+  .dataset { font-size: 13px; padding-left: 8px }
+}
+#llm-option { display: flex; align-items: center; gap: 8px; width: fit-content; cursor: pointer; color: var(--blue); font-size: 15px; margin-top: 12px }
+#generate { accent-color: var(--blue); width: 16px; height: 16px; margin: 0 }
+#generation { background: white; border: 1px solid var(--rule); margin-bottom: 16px; padding: 14px 20px; border-radius: 12px }
+#generation .section-head { min-height: 0; gap: 6px 16px }
+#generation small, #usage, #gateway-option small { color: var(--quiet); font-size: 14px }
+#generated-text { margin-top: 7px; overflow-wrap: anywhere; font-size: 18px }
+#generation small { display: block; margin-top: 7px }
+#gateway-option { margin-top: 12px; display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap }
+#gateway-option small { flex: 1 1 380px }
 #bonsai { background: var(--entity); color: white; padding: 8px 15px; border-radius: 9px }
 #bonsai:hover { background: #006451 }
+@media (max-width: 530px) {
+  #generation, .copy { padding: 12px }
+  #llm-option { font-size: 14px }
+  #bonsai { width: 100%; padding-block: 11px }
+}

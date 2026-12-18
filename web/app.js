@@ -35,10 +35,14 @@ async function request(path, options) {
 
 function showError(message, retry) {
   $("status").textContent = "";
-  const button = element("button", "Повторить");
-  button.onclick = retry;
-  $("error").replaceChildren(message, button);
+  $("error").replaceChildren(message);
+  if (retry) {
+    const button = element("button", "Повторить");
+    button.onclick = retry;
+    $("error").append(button);
+  }
   $("error").hidden = false;
+  syncQuestion();
 }
 
 function syncQuestion() {
@@ -51,7 +55,8 @@ function syncQuestion() {
   }
   const mode = $("search").elements.mode.value;
   $("mode-hint").textContent = modeHints[mode];
-  const changed = response && (response.query !== field.value.trim() || response.k !== Number($("k").value) || response.mode !== mode);
+  const changed = response && (!$("error").hidden || response.query !== field.value.trim() ||
+    response.k !== Number($("k").value) || response.mode !== mode);
   $("previous").hidden = !changed;
   if (changed) {
     const name = $("mode").querySelector('input[value="' + response.mode + '"] + span').textContent;
@@ -95,7 +100,14 @@ async function init() {
   }
 }
 
+// Aborting fetch cannot cancel an inference request already sent by the server.
+function lockGeneration(locked) {
+  $("search").setAttribute("aria-busy", locked);
+  for (const field of $("search").elements) field.disabled = locked;
+}
+
 async function search(provider = "local") {
+  if ($("search").getAttribute("aria-busy") === "true") return;
   const query = $("query").value.trim();
   if (!query) {
     $("query").setCustomValidity("Введите вопрос.");
@@ -107,8 +119,10 @@ async function search(provider = "local") {
   pending?.abort();
   const controller = new AbortController();
   pending = controller;
-  const generate = provider === "gateway" || $("generate").checked;
-  $("status").textContent = generate ? "Ищу статьи и готовлю ответ…" : "Ищу статьи…";
+  const generate = provider === "gateway" || (!$("llm-option").hidden && $("generate").checked);
+  if (generate) lockGeneration(true);
+  const model = provider === "gateway" ? "bonsai2-27b" : "Qwen";
+  $("status").textContent = generate ? "Ищу статьи и готовлю ответ с " + model + "…" : "Ищу статьи…";
   $("error").hidden = true;
   $("bonsai").disabled = true;
   $("go").disabled = true;
@@ -130,10 +144,17 @@ async function search(provider = "local") {
     renderGraph();
     renderList("hybrid");
   } catch (error) {
-    if (error.name !== "AbortError") showError("Поиск не выполнен. " + error.message, () => search());
+    if (error.name === "AbortError") return;
+    if (provider === "gateway") {
+      showError("Не удалось получить результат. " + error.message +
+        " Шлюз мог уже принять запрос. Для повтора нажмите «Ответить с bonsai2-27b».");
+    } else {
+      showError("Поиск не выполнен. " + error.message, () => search());
+    }
   } finally {
     if (pending === controller) {
       pending = null;
+      if (generate) lockGeneration(false);
       $("bonsai").disabled = false;
       $("go").disabled = false;
     }
@@ -143,9 +164,9 @@ async function search(provider = "local") {
 function renderOutcome() {
   const {abstain, null_score, threshold, tokens, elapsed_ms} = response;
   $("outcome").classList.toggle("reject", abstain);
-  $("decision").textContent = abstain ? "Недостаточно данных" : "Контекст собран";
+  $("decision").textContent = abstain ? "Недостаточно данных" : "Контекст гибрида собран";
   $("detail").textContent = "Обученный фильтр отказов общий для всех режимов.";
-  $("network").querySelector("h2").textContent = abstain ? "Кандидаты до отказа" : "Подграф выдачи";
+  $("network").querySelector("h2").textContent = abstain ? "Кандидаты гибрида до отказа" : "Граф гибридной выдачи";
   let score = number(null_score, 4);
   if (null_score > 0 && null_score < 0.0001) score = "< 0,0001";
   if (null_score < 1 && null_score > 0.9999) score = "> 0,9999";
@@ -154,10 +175,13 @@ function renderOutcome() {
   $("threshold").textContent = number(threshold, 4);
   const g = response.generation;
   $("generation").hidden = !g && !response.generation_error;
-  $("generation").querySelector("h2").textContent = abstain ? "Генерация пропущена" : response.provider === "gateway" ? "Ответ bonsai2-27b" : "Ответ Qwen";
+  const model = response.provider === "gateway" ? "bonsai2-27b" : "Qwen";
+  $("generation").querySelector("h2").textContent = g?.status === "skipped"
+    ? "Генерация пропущена" : (response.generation_error ? "Ошибка вызова " : "Ответ ") + model;
+  $("generation").querySelector("small").hidden = !g || g.status === "skipped";
   $("generated-text").textContent = response.generation_error || g?.text || "";
   $("usage").textContent = g
-    ? `Вход ${g.prompt_tokens} · Выход ${g.completion_tokens} · Всего ${g.total_tokens} ток. · ${number(g.elapsed_ms)} мс`
+    ? `Вход ${g.prompt_tokens} · Выход ${g.completion_tokens} · Всего ${g.total_tokens} ток. · ${number(g.elapsed_ms)} мс`
     : "";
   if (g?.status === "length") $("usage").textContent += " · Достигнут лимит";
   $("tokens").textContent = number(tokens);
@@ -206,7 +230,7 @@ function renderList(tab) {
   const docs = tab === "hybrid" ? response.results : response.baseline;
   if (!docs.length) list.append(element("p", "Подходящих статей нет.", "copy"));
   if (tab === "bm25") {
-    list.append(element("p", "Порядок BM25. На графе сохраняются номера GraphRAG.", "copy hint"));
+    list.append(element("p", "Здесь показана выдача BM25 для сравнения. Граф, контекст, ответ и расход токенов относятся к гибридному поиску.", "copy hint"));
   }
   docs.forEach((doc, index) => {
     const row = element("details");
@@ -221,7 +245,7 @@ function renderList(tab) {
     if (doc.snippet) body.append(element("p", doc.snippet));
     const tags = doc.entities || [];
     if (tags.length) body.append(element("p", tags.join(", "), "hint"));
-    body.append(element("p", "Оценка " + (tab === "hybrid" ? "GraphRAG " : "BM25 ") + number(doc.score, 4), "hint"));
+    body.append(element("p", (tab === "hybrid" ? "Оценка гибрида " : "Оценка BM25 ") + number(doc.score, 4), "hint"));
     if (/^https?:\/\//i.test(doc.url)) {
       const link = element("a", "Открыть публикацию");
       link.href = doc.url;
@@ -248,7 +272,7 @@ function renderList(tab) {
 }
 
 // Sort the outer columns by the average rank of each node's neighbours.
-// Document numbers always denote the same GraphRAG result, even in the BM25 pane.
+// The graph always uses hybrid ranks, even in the BM25 pane.
 function renderGraph() {
   const {graph, results} = response;
   const rank = new Map(results.map((doc, i) => ["d" + doc.id, i + 1]));
@@ -358,13 +382,13 @@ function highlight(id) {
     row.classList.toggle("match", !!active && related.has(row.dataset.node));
   }
   $("clear").hidden = !pinned;
-  let info = "Выберите узел, чтобы подсветить связи. Номера статей соответствуют GraphRAG.";
+  let info = "Номер статьи — её место в гибридной выдаче. Выберите узел, чтобы подсветить связи.";
   if (active) {
     const title = active.type === "article" ? response.results.find(doc => "d" + doc.id === id)?.title : active.label;
     const total = active.adjacent.length;
     const relation = {entity: "статей с упоминанием", date: "публикаций за день", source: "публикаций издания", article: "связей"};
     info = (title || active.label) + ". В подграфе " + relation[active.type] + " — " + total;
-  } else if (id && selectedTab === "bm25") info = "Этой статьи нет в подграфе GraphRAG.";
+  } else if (id && selectedTab === "bm25") info = "Этой статьи нет в гибридной выдаче.";
   $("focus-label").textContent = info;
 }
 
