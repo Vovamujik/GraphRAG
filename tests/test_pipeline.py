@@ -1,8 +1,8 @@
 """Regression checks against the shipped index and held-out predictions."""
 
-from collections import Counter
 import json
 import sqlite3
+from collections import Counter
 
 import numpy as np
 import pytest
@@ -132,3 +132,54 @@ def test_live_matches_control_predictions(client, dataset, mode):
             )
             assert result["tokens"] == Packer.tokens(result["context"])
             assert (result["tokens"] == 0) == result["abstain"]
+
+
+def test_rejection_skips_generation(client, monkeypatch):
+    import generation
+
+    monkeypatch.setattr(
+        generation, "model", lambda: pytest.fail("Unexpected model call")
+    )
+    examples = client.get("/api/info").get_json()["examples"]
+    query = next(x["query"] for x in examples if x["type"] == "null_query")
+    data = client.post(
+        "/api/search", json={"query": query, "generate": True}
+    ).get_json()
+    assert data["abstain"] and data["generation"]["total_tokens"] == 0
+    assert data["generation"]["status"] == "skipped"
+
+
+def test_optional_generation(client, monkeypatch):
+    import generation
+
+    class Stub:
+        def create_chat_completion(self, messages, **kwargs):
+            assert data["context"] in messages[-1]["content"]
+            assert query in messages[-1]["content"]
+            return {
+                "choices": [
+                    {"message": {"content": "Answer [d1]"}, "finish_reason": "stop"}
+                ],
+                "usage": {
+                    "prompt_tokens": 81,
+                    "completion_tokens": 5,
+                    "total_tokens": 86,
+                },
+            }
+
+    query = client.get("/api/info").get_json()["examples"][0]["query"]
+    payload = {"query": query, "generate": True}
+    monkeypatch.setattr(generation, "available", lambda: False)
+    data = client.post("/api/search", json=payload).get_json()
+    assert data["results"] and "generation_error" in data
+    monkeypatch.setattr(generation, "available", lambda: True)
+    monkeypatch.setattr(generation, "model", Stub)
+    result = client.post("/api/search", json=payload).get_json()
+    assert result["generation"]["total_tokens"] == 86
+    assert result["results"] == data["results"]
+    assert (
+        client.post(
+            "/api/search", json={"query": query, "generate": "false"}
+        ).status_code
+        == 400
+    )

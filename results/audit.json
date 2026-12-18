@@ -1,0 +1,8642 @@
+[
+  {
+    "qid": 3,
+    "type": "comparison_query",
+    "ids": [
+      75,
+      76,
+      456,
+      48,
+      161
+    ],
+    "reject": false,
+    "context_tokens": 677,
+    "matches": true
+  },
+  {
+    "qid": 6,
+    "type": "comparison_query",
+    "ids": [
+      401,
+      540,
+      405,
+      402,
+      551
+    ],
+    "reject": false,
+    "context_tokens": 719,
+    "matches": true
+  },
+  {
+    "qid": 23,
+    "type": "temporal_query",
+    "ids": [
+      360,
+      18,
+      36,
+      159,
+      523
+    ],
+    "reject": false,
+    "context_tokens": 712,
+    "matches": true
+  },
+  {
+    "qid": 34,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      237,
+      15,
+      42,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 693,
+    "matches": true
+  },
+  {
+    "qid": 36,
+    "type": "comparison_query",
+    "ids": [
+      71,
+      72,
+      202,
+      432,
+      207
+    ],
+    "reject": false,
+    "context_tokens": 858,
+    "matches": true
+  },
+  {
+    "qid": 37,
+    "type": "comparison_query",
+    "ids": [
+      160,
+      161,
+      268,
+      365,
+      528
+    ],
+    "reject": false,
+    "context_tokens": 799,
+    "matches": true
+  },
+  {
+    "qid": 39,
+    "type": "null_query",
+    "ids": [
+      49,
+      536,
+      485,
+      33,
+      338
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 40,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      248,
+      15,
+      237,
+      42
+    ],
+    "reject": false,
+    "context_tokens": 836,
+    "matches": true
+  },
+  {
+    "qid": 42,
+    "type": "comparison_query",
+    "ids": [
+      415,
+      31,
+      11,
+      9,
+      332
+    ],
+    "reject": false,
+    "context_tokens": 717,
+    "matches": true
+  },
+  {
+    "qid": 51,
+    "type": "comparison_query",
+    "ids": [
+      95,
+      94,
+      597,
+      46,
+      502
+    ],
+    "reject": false,
+    "context_tokens": 667,
+    "matches": true
+  },
+  {
+    "qid": 56,
+    "type": "inference_query",
+    "ids": [
+      146,
+      197,
+      145,
+      314,
+      114
+    ],
+    "reject": false,
+    "context_tokens": 675,
+    "matches": true
+  },
+  {
+    "qid": 60,
+    "type": "inference_query",
+    "ids": [
+      105,
+      41,
+      534,
+      535,
+      88
+    ],
+    "reject": false,
+    "context_tokens": 620,
+    "matches": true
+  },
+  {
+    "qid": 62,
+    "type": "comparison_query",
+    "ids": [
+      7,
+      290,
+      40,
+      202,
+      119
+    ],
+    "reject": false,
+    "context_tokens": 430,
+    "matches": true
+  },
+  {
+    "qid": 74,
+    "type": "inference_query",
+    "ids": [
+      543,
+      152,
+      541,
+      92,
+      542
+    ],
+    "reject": false,
+    "context_tokens": 704,
+    "matches": true
+  },
+  {
+    "qid": 76,
+    "type": "comparison_query",
+    "ids": [
+      320,
+      211,
+      576,
+      520,
+      381
+    ],
+    "reject": false,
+    "context_tokens": 589,
+    "matches": true
+  },
+  {
+    "qid": 81,
+    "type": "temporal_query",
+    "ids": [
+      72,
+      71,
+      202,
+      432,
+      207
+    ],
+    "reject": false,
+    "context_tokens": 542,
+    "matches": true
+  },
+  {
+    "qid": 85,
+    "type": "comparison_query",
+    "ids": [
+      27,
+      332,
+      333,
+      11,
+      54
+    ],
+    "reject": false,
+    "context_tokens": 872,
+    "matches": true
+  },
+  {
+    "qid": 98,
+    "type": "comparison_query",
+    "ids": [
+      60,
+      62,
+      61,
+      264,
+      368
+    ],
+    "reject": false,
+    "context_tokens": 472,
+    "matches": true
+  },
+  {
+    "qid": 100,
+    "type": "comparison_query",
+    "ids": [
+      471,
+      470,
+      557,
+      31,
+      75
+    ],
+    "reject": false,
+    "context_tokens": 604,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 762,
+      "completion_tokens": 1,
+      "total_tokens": 763,
+      "elapsed_ms": 583
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 958,
+      "completion_tokens": 1,
+      "total_tokens": 959,
+      "elapsed_ms": 365
+    },
+    "dense_ids": [
+      470,
+      471,
+      557,
+      86,
+      298
+    ]
+  },
+  {
+    "qid": 106,
+    "type": "null_query",
+    "ids": [
+      536,
+      49,
+      162,
+      48,
+      47
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true,
+    "generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_ids": [
+      136,
+      262,
+      234,
+      243,
+      582
+    ]
+  },
+  {
+    "qid": 107,
+    "type": "inference_query",
+    "ids": [
+      33,
+      14,
+      127,
+      237,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 716,
+    "matches": true
+  },
+  {
+    "qid": 126,
+    "type": "inference_query",
+    "ids": [
+      295,
+      45,
+      21,
+      46,
+      559
+    ],
+    "reject": false,
+    "context_tokens": 712,
+    "matches": true,
+    "generation": {
+      "text": "Taylor Swift",
+      "status": "stop",
+      "prompt_tokens": 877,
+      "completion_tokens": 2,
+      "total_tokens": 879,
+      "elapsed_ms": 357
+    },
+    "dense_generation": {
+      "text": "Taylor Swift",
+      "status": "stop",
+      "prompt_tokens": 802,
+      "completion_tokens": 2,
+      "total_tokens": 804,
+      "elapsed_ms": 322
+    },
+    "dense_ids": [
+      45,
+      59,
+      21,
+      295,
+      559
+    ]
+  },
+  {
+    "qid": 127,
+    "type": "comparison_query",
+    "ids": [
+      309,
+      310,
+      339,
+      467,
+      590
+    ],
+    "reject": false,
+    "context_tokens": 739,
+    "matches": true
+  },
+  {
+    "qid": 131,
+    "type": "inference_query",
+    "ids": [
+      53,
+      86,
+      83,
+      11,
+      582
+    ],
+    "reject": false,
+    "context_tokens": 817,
+    "matches": true
+  },
+  {
+    "qid": 140,
+    "type": "temporal_query",
+    "ids": [
+      197,
+      145,
+      314,
+      143,
+      198
+    ],
+    "reject": false,
+    "context_tokens": 569,
+    "matches": true
+  },
+  {
+    "qid": 144,
+    "type": "comparison_query",
+    "ids": [
+      109,
+      290,
+      129,
+      379,
+      119
+    ],
+    "reject": false,
+    "context_tokens": 527,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 679,
+      "completion_tokens": 1,
+      "total_tokens": 680,
+      "elapsed_ms": 259
+    },
+    "dense_generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 680,
+      "completion_tokens": 2,
+      "total_tokens": 682,
+      "elapsed_ms": 276
+    },
+    "dense_ids": [
+      316,
+      290,
+      379,
+      109,
+      288
+    ]
+  },
+  {
+    "qid": 155,
+    "type": "null_query",
+    "ids": [
+      536,
+      75,
+      375,
+      116,
+      226
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 161,
+    "type": "temporal_query",
+    "ids": [
+      11,
+      9,
+      30,
+      226,
+      293
+    ],
+    "reject": false,
+    "context_tokens": 936,
+    "matches": true
+  },
+  {
+    "qid": 170,
+    "type": "comparison_query",
+    "ids": [
+      340,
+      102,
+      483,
+      356,
+      515
+    ],
+    "reject": false,
+    "context_tokens": 648,
+    "matches": true
+  },
+  {
+    "qid": 176,
+    "type": "comparison_query",
+    "ids": [
+      79,
+      299,
+      355,
+      224,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 599,
+    "matches": true
+  },
+  {
+    "qid": 177,
+    "type": "null_query",
+    "ids": [
+      172,
+      409,
+      180,
+      483,
+      484
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 190,
+    "type": "inference_query",
+    "ids": [
+      72,
+      71,
+      264,
+      202,
+      432
+    ],
+    "reject": false,
+    "context_tokens": 934,
+    "matches": true
+  },
+  {
+    "qid": 197,
+    "type": "null_query",
+    "ids": [
+      256,
+      155,
+      377,
+      468,
+      385
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 199,
+    "type": "comparison_query",
+    "ids": [
+      29,
+      1,
+      74,
+      28,
+      87
+    ],
+    "reject": false,
+    "context_tokens": 687,
+    "matches": true
+  },
+  {
+    "qid": 202,
+    "type": "comparison_query",
+    "ids": [
+      42,
+      33,
+      15,
+      237,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 782,
+    "matches": true
+  },
+  {
+    "qid": 203,
+    "type": "inference_query",
+    "ids": [
+      33,
+      115,
+      75,
+      15,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 722,
+    "matches": true
+  },
+  {
+    "qid": 210,
+    "type": "inference_query",
+    "ids": [
+      31,
+      11,
+      9,
+      175,
+      121
+    ],
+    "reject": false,
+    "context_tokens": 815,
+    "matches": true
+  },
+  {
+    "qid": 211,
+    "type": "comparison_query",
+    "ids": [
+      177,
+      178,
+      255,
+      539,
+      358
+    ],
+    "reject": false,
+    "context_tokens": 669,
+    "matches": true
+  },
+  {
+    "qid": 215,
+    "type": "inference_query",
+    "ids": [
+      33,
+      14,
+      237,
+      15,
+      115
+    ],
+    "reject": false,
+    "context_tokens": 792,
+    "matches": true
+  },
+  {
+    "qid": 230,
+    "type": "temporal_query",
+    "ids": [
+      176,
+      23,
+      22,
+      493,
+      534
+    ],
+    "reject": false,
+    "context_tokens": 771,
+    "matches": true
+  },
+  {
+    "qid": 231,
+    "type": "inference_query",
+    "ids": [
+      10,
+      31,
+      11,
+      30,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 815,
+    "matches": true
+  },
+  {
+    "qid": 238,
+    "type": "comparison_query",
+    "ids": [
+      289,
+      288,
+      57,
+      114,
+      197
+    ],
+    "reject": false,
+    "context_tokens": 670,
+    "matches": true
+  },
+  {
+    "qid": 239,
+    "type": "inference_query",
+    "ids": [
+      226,
+      9,
+      11,
+      53,
+      30
+    ],
+    "reject": false,
+    "context_tokens": 923,
+    "matches": true
+  },
+  {
+    "qid": 243,
+    "type": "comparison_query",
+    "ids": [
+      158,
+      270,
+      569,
+      590,
+      163
+    ],
+    "reject": false,
+    "context_tokens": 505,
+    "matches": true
+  },
+  {
+    "qid": 244,
+    "type": "comparison_query",
+    "ids": [
+      197,
+      146,
+      114,
+      145,
+      314
+    ],
+    "reject": false,
+    "context_tokens": 721,
+    "matches": true
+  },
+  {
+    "qid": 258,
+    "type": "inference_query",
+    "ids": [
+      62,
+      60,
+      368,
+      497,
+      61
+    ],
+    "reject": false,
+    "context_tokens": 534,
+    "matches": true
+  },
+  {
+    "qid": 263,
+    "type": "comparison_query",
+    "ids": [
+      253,
+      252,
+      418,
+      601,
+      111
+    ],
+    "reject": false,
+    "context_tokens": 807,
+    "matches": true
+  },
+  {
+    "qid": 266,
+    "type": "inference_query",
+    "ids": [
+      33,
+      15,
+      42,
+      355,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 757,
+    "matches": true
+  },
+  {
+    "qid": 271,
+    "type": "comparison_query",
+    "ids": [
+      290,
+      109,
+      61,
+      129,
+      119
+    ],
+    "reject": false,
+    "context_tokens": 448,
+    "matches": true
+  },
+  {
+    "qid": 279,
+    "type": "comparison_query",
+    "ids": [
+      88,
+      534,
+      41,
+      546,
+      203
+    ],
+    "reject": false,
+    "context_tokens": 672,
+    "matches": true
+  },
+  {
+    "qid": 280,
+    "type": "comparison_query",
+    "ids": [
+      168,
+      167,
+      492,
+      100,
+      409
+    ],
+    "reject": false,
+    "context_tokens": 768,
+    "matches": true
+  },
+  {
+    "qid": 281,
+    "type": "null_query",
+    "ids": [
+      246,
+      440,
+      133,
+      132,
+      244
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true,
+    "generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_ids": [
+      561,
+      93,
+      246,
+      132,
+      440
+    ]
+  },
+  {
+    "qid": 290,
+    "type": "inference_query",
+    "ids": [
+      10,
+      31,
+      86,
+      175,
+      11
+    ],
+    "reject": false,
+    "context_tokens": 915,
+    "matches": true
+  },
+  {
+    "qid": 294,
+    "type": "comparison_query",
+    "ids": [
+      44,
+      174,
+      45,
+      295,
+      46
+    ],
+    "reject": false,
+    "context_tokens": 728,
+    "matches": true
+  },
+  {
+    "qid": 298,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      175,
+      86,
+      30,
+      83
+    ],
+    "reject": false,
+    "context_tokens": 978,
+    "matches": true
+  },
+  {
+    "qid": 299,
+    "type": "temporal_query",
+    "ids": [
+      176,
+      23,
+      22,
+      538,
+      493
+    ],
+    "reject": false,
+    "context_tokens": 747,
+    "matches": true
+  },
+  {
+    "qid": 305,
+    "type": "inference_query",
+    "ids": [
+      2,
+      521,
+      527,
+      519,
+      520
+    ],
+    "reject": false,
+    "context_tokens": 620,
+    "matches": true
+  },
+  {
+    "qid": 311,
+    "type": "null_query",
+    "ids": [
+      480,
+      406,
+      244,
+      246,
+      240
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 312,
+    "type": "comparison_query",
+    "ids": [
+      72,
+      71,
+      432,
+      207,
+      202
+    ],
+    "reject": false,
+    "context_tokens": 917,
+    "matches": true
+  },
+  {
+    "qid": 314,
+    "type": "temporal_query",
+    "ids": [
+      555,
+      556,
+      325,
+      326,
+      573
+    ],
+    "reject": false,
+    "context_tokens": 664,
+    "matches": true
+  },
+  {
+    "qid": 326,
+    "type": "temporal_query",
+    "ids": [
+      471,
+      470,
+      557,
+      75,
+      207
+    ],
+    "reject": false,
+    "context_tokens": 523,
+    "matches": true
+  },
+  {
+    "qid": 327,
+    "type": "inference_query",
+    "ids": [
+      11,
+      175,
+      53,
+      86,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 788,
+    "matches": true,
+    "generation": {
+      "text": "Gary Wang",
+      "status": "stop",
+      "prompt_tokens": 956,
+      "completion_tokens": 2,
+      "total_tokens": 958,
+      "elapsed_ms": 394
+    },
+    "dense_generation": {
+      "text": "Gary Wang",
+      "status": "stop",
+      "prompt_tokens": 903,
+      "completion_tokens": 2,
+      "total_tokens": 905,
+      "elapsed_ms": 371
+    },
+    "dense_ids": [
+      10,
+      121,
+      53,
+      175,
+      9
+    ]
+  },
+  {
+    "qid": 329,
+    "type": "inference_query",
+    "ids": [
+      176,
+      22,
+      23,
+      493,
+      538
+    ],
+    "reject": false,
+    "context_tokens": 807,
+    "matches": true
+  },
+  {
+    "qid": 330,
+    "type": "comparison_query",
+    "ids": [
+      86,
+      31,
+      11,
+      293,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 886,
+    "matches": true
+  },
+  {
+    "qid": 335,
+    "type": "inference_query",
+    "ids": [
+      108,
+      109,
+      110,
+      101,
+      92
+    ],
+    "reject": false,
+    "context_tokens": 895,
+    "matches": true
+  },
+  {
+    "qid": 344,
+    "type": "comparison_query",
+    "ids": [
+      503,
+      74,
+      29,
+      112,
+      479
+    ],
+    "reject": false,
+    "context_tokens": 783,
+    "matches": true,
+    "generation": {
+      "text": "Yes/No.",
+      "status": "stop",
+      "prompt_tokens": 930,
+      "completion_tokens": 4,
+      "total_tokens": 934,
+      "elapsed_ms": 374
+    },
+    "dense_generation": {
+      "text": "Yes/No",
+      "status": "stop",
+      "prompt_tokens": 886,
+      "completion_tokens": 3,
+      "total_tokens": 889,
+      "elapsed_ms": 219
+    },
+    "dense_ids": [
+      503,
+      74,
+      125,
+      29,
+      112
+    ]
+  },
+  {
+    "qid": 349,
+    "type": "inference_query",
+    "ids": [
+      33,
+      32,
+      248,
+      301,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 794,
+    "matches": true
+  },
+  {
+    "qid": 354,
+    "type": "comparison_query",
+    "ids": [
+      230,
+      229,
+      572,
+      310,
+      538
+    ],
+    "reject": false,
+    "context_tokens": 583,
+    "matches": true
+  },
+  {
+    "qid": 360,
+    "type": "temporal_query",
+    "ids": [
+      52,
+      51,
+      579,
+      255,
+      358
+    ],
+    "reject": false,
+    "context_tokens": 699,
+    "matches": true
+  },
+  {
+    "qid": 369,
+    "type": "null_query",
+    "ids": [
+      584,
+      526,
+      576,
+      600,
+      351
+    ],
+    "reject": false,
+    "context_tokens": 737,
+    "matches": true
+  },
+  {
+    "qid": 371,
+    "type": "inference_query",
+    "ids": [
+      31,
+      53,
+      9,
+      11,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 903,
+    "matches": true
+  },
+  {
+    "qid": 374,
+    "type": "null_query",
+    "ids": [
+      170,
+      136,
+      115,
+      108,
+      539
+    ],
+    "reject": false,
+    "context_tokens": 630,
+    "matches": true
+  },
+  {
+    "qid": 385,
+    "type": "temporal_query",
+    "ids": [
+      35,
+      275,
+      145,
+      544,
+      119
+    ],
+    "reject": false,
+    "context_tokens": 515,
+    "matches": true
+  },
+  {
+    "qid": 387,
+    "type": "inference_query",
+    "ids": [
+      33,
+      170,
+      42,
+      14,
+      355
+    ],
+    "reject": false,
+    "context_tokens": 710,
+    "matches": true
+  },
+  {
+    "qid": 389,
+    "type": "inference_query",
+    "ids": [
+      31,
+      11,
+      9,
+      53,
+      175
+    ],
+    "reject": false,
+    "context_tokens": 827,
+    "matches": true
+  },
+  {
+    "qid": 391,
+    "type": "temporal_query",
+    "ids": [
+      554,
+      359,
+      368,
+      61,
+      497
+    ],
+    "reject": false,
+    "context_tokens": 631,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 816,
+      "completion_tokens": 1,
+      "total_tokens": 817,
+      "elapsed_ms": 315
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 742,
+      "completion_tokens": 1,
+      "total_tokens": 743,
+      "elapsed_ms": 236
+    },
+    "dense_ids": [
+      554,
+      201,
+      368,
+      359,
+      433
+    ]
+  },
+  {
+    "qid": 406,
+    "type": "comparison_query",
+    "ids": [
+      29,
+      28,
+      1,
+      87,
+      74
+    ],
+    "reject": false,
+    "context_tokens": 682,
+    "matches": true
+  },
+  {
+    "qid": 408,
+    "type": "comparison_query",
+    "ids": [
+      31,
+      10,
+      11,
+      30,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 844,
+    "matches": true
+  },
+  {
+    "qid": 415,
+    "type": "inference_query",
+    "ids": [
+      33,
+      237,
+      126,
+      15,
+      248
+    ],
+    "reject": false,
+    "context_tokens": 848,
+    "matches": true
+  },
+  {
+    "qid": 418,
+    "type": "inference_query",
+    "ids": [
+      62,
+      61,
+      368,
+      554,
+      359
+    ],
+    "reject": false,
+    "context_tokens": 495,
+    "matches": true
+  },
+  {
+    "qid": 429,
+    "type": "comparison_query",
+    "ids": [
+      19,
+      36,
+      18,
+      159,
+      360
+    ],
+    "reject": false,
+    "context_tokens": 602,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 763,
+      "completion_tokens": 1,
+      "total_tokens": 764,
+      "elapsed_ms": 305
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 763,
+      "completion_tokens": 1,
+      "total_tokens": 764,
+      "elapsed_ms": 303
+    },
+    "dense_ids": [
+      159,
+      18,
+      360,
+      36,
+      19
+    ]
+  },
+  {
+    "qid": 433,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      31,
+      10,
+      53,
+      30
+    ],
+    "reject": false,
+    "context_tokens": 895,
+    "matches": true
+  },
+  {
+    "qid": 435,
+    "type": "inference_query",
+    "ids": [
+      59,
+      44,
+      45,
+      21,
+      46
+    ],
+    "reject": false,
+    "context_tokens": 686,
+    "matches": true
+  },
+  {
+    "qid": 440,
+    "type": "comparison_query",
+    "ids": [
+      307,
+      260,
+      213,
+      204,
+      49
+    ],
+    "reject": false,
+    "context_tokens": 440,
+    "matches": true
+  },
+  {
+    "qid": 441,
+    "type": "inference_query",
+    "ids": [
+      33,
+      237,
+      15,
+      126,
+      48
+    ],
+    "reject": false,
+    "context_tokens": 712,
+    "matches": true
+  },
+  {
+    "qid": 445,
+    "type": "inference_query",
+    "ids": [
+      133,
+      440,
+      246,
+      176,
+      482
+    ],
+    "reject": false,
+    "context_tokens": 780,
+    "matches": true
+  },
+  {
+    "qid": 446,
+    "type": "temporal_query",
+    "ids": [
+      332,
+      333,
+      415,
+      48,
+      516
+    ],
+    "reject": false,
+    "context_tokens": 698,
+    "matches": true
+  },
+  {
+    "qid": 449,
+    "type": "null_query",
+    "ids": [
+      599,
+      322,
+      248,
+      602,
+      457
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 450,
+    "type": "null_query",
+    "ids": [
+      190,
+      537,
+      514,
+      536,
+      49
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 451,
+    "type": "temporal_query",
+    "ids": [
+      534,
+      88,
+      105,
+      41,
+      535
+    ],
+    "reject": false,
+    "context_tokens": 738,
+    "matches": true,
+    "generation": {
+      "text": "No change",
+      "status": "stop",
+      "prompt_tokens": 918,
+      "completion_tokens": 2,
+      "total_tokens": 920,
+      "elapsed_ms": 367
+    },
+    "dense_generation": {
+      "text": "No change",
+      "status": "stop",
+      "prompt_tokens": 918,
+      "completion_tokens": 2,
+      "total_tokens": 920,
+      "elapsed_ms": 370
+    },
+    "dense_ids": [
+      88,
+      41,
+      535,
+      534,
+      105
+    ]
+  },
+  {
+    "qid": 454,
+    "type": "comparison_query",
+    "ids": [
+      235,
+      213,
+      292,
+      584,
+      428
+    ],
+    "reject": false,
+    "context_tokens": 671,
+    "matches": true
+  },
+  {
+    "qid": 463,
+    "type": "inference_query",
+    "ids": [
+      33,
+      14,
+      237,
+      115,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 762,
+    "matches": true
+  },
+  {
+    "qid": 473,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      237,
+      15,
+      42,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 727,
+    "matches": true
+  },
+  {
+    "qid": 474,
+    "type": "comparison_query",
+    "ids": [
+      86,
+      31,
+      11,
+      10,
+      293
+    ],
+    "reject": false,
+    "context_tokens": 886,
+    "matches": true
+  },
+  {
+    "qid": 475,
+    "type": "comparison_query",
+    "ids": [
+      76,
+      75,
+      456,
+      401,
+      48
+    ],
+    "reject": false,
+    "context_tokens": 721,
+    "matches": true
+  },
+  {
+    "qid": 482,
+    "type": "inference_query",
+    "ids": [
+      33,
+      237,
+      48,
+      126,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 693,
+    "matches": true
+  },
+  {
+    "qid": 484,
+    "type": "inference_query",
+    "ids": [
+      10,
+      11,
+      31,
+      9,
+      30
+    ],
+    "reject": false,
+    "context_tokens": 840,
+    "matches": true
+  },
+  {
+    "qid": 486,
+    "type": "null_query",
+    "ids": [
+      536,
+      375,
+      215,
+      226,
+      49
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true,
+    "generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_ids": [
+      536,
+      581,
+      510,
+      263,
+      75
+    ]
+  },
+  {
+    "qid": 493,
+    "type": "inference_query",
+    "ids": [
+      11,
+      31,
+      83,
+      10,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 853,
+    "matches": true
+  },
+  {
+    "qid": 497,
+    "type": "comparison_query",
+    "ids": [
+      503,
+      111,
+      479,
+      112,
+      321
+    ],
+    "reject": false,
+    "context_tokens": 680,
+    "matches": true
+  },
+  {
+    "qid": 501,
+    "type": "null_query",
+    "ids": [
+      242,
+      345,
+      370,
+      109,
+      81
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 507,
+    "type": "comparison_query",
+    "ids": [
+      158,
+      569,
+      270,
+      309,
+      67
+    ],
+    "reject": false,
+    "context_tokens": 525,
+    "matches": true
+  },
+  {
+    "qid": 514,
+    "type": "null_query",
+    "ids": [
+      213,
+      185,
+      94,
+      327,
+      154
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 518,
+    "type": "comparison_query",
+    "ids": [
+      29,
+      223,
+      377,
+      468,
+      529
+    ],
+    "reject": false,
+    "context_tokens": 776,
+    "matches": true
+  },
+  {
+    "qid": 519,
+    "type": "comparison_query",
+    "ids": [
+      129,
+      41,
+      554,
+      315,
+      204
+    ],
+    "reject": false,
+    "context_tokens": 624,
+    "matches": true
+  },
+  {
+    "qid": 520,
+    "type": "inference_query",
+    "ids": [
+      31,
+      11,
+      121,
+      53,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 825,
+    "matches": true
+  },
+  {
+    "qid": 523,
+    "type": "comparison_query",
+    "ids": [
+      224,
+      119,
+      331,
+      40,
+      79
+    ],
+    "reject": false,
+    "context_tokens": 507,
+    "matches": true
+  },
+  {
+    "qid": 525,
+    "type": "comparison_query",
+    "ids": [
+      31,
+      11,
+      9,
+      30,
+      226
+    ],
+    "reject": false,
+    "context_tokens": 979,
+    "matches": true,
+    "generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 1139,
+      "completion_tokens": 2,
+      "total_tokens": 1141,
+      "elapsed_ms": 449
+    },
+    "dense_generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 1107,
+      "completion_tokens": 2,
+      "total_tokens": 1109,
+      "elapsed_ms": 369
+    },
+    "dense_ids": [
+      31,
+      226,
+      121,
+      175,
+      162
+    ]
+  },
+  {
+    "qid": 528,
+    "type": "null_query",
+    "ids": [
+      213,
+      248,
+      115,
+      33,
+      49
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 532,
+    "type": "comparison_query",
+    "ids": [
+      309,
+      310,
+      339,
+      467,
+      590
+    ],
+    "reject": false,
+    "context_tokens": 740,
+    "matches": true
+  },
+  {
+    "qid": 535,
+    "type": "inference_query",
+    "ids": [
+      10,
+      31,
+      9,
+      11,
+      30
+    ],
+    "reject": false,
+    "context_tokens": 886,
+    "matches": true
+  },
+  {
+    "qid": 536,
+    "type": "null_query",
+    "ids": [
+      11,
+      8,
+      137,
+      334,
+      115
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 541,
+    "type": "inference_query",
+    "ids": [
+      31,
+      11,
+      10,
+      175,
+      121
+    ],
+    "reject": false,
+    "context_tokens": 981,
+    "matches": true
+  },
+  {
+    "qid": 545,
+    "type": "null_query",
+    "ids": [
+      190,
+      49,
+      536,
+      108,
+      48
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 547,
+    "type": "comparison_query",
+    "ids": [
+      10,
+      11,
+      31,
+      30,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 822,
+    "matches": true
+  },
+  {
+    "qid": 548,
+    "type": "inference_query",
+    "ids": [
+      61,
+      62,
+      60,
+      368,
+      359
+    ],
+    "reject": false,
+    "context_tokens": 559,
+    "matches": true
+  },
+  {
+    "qid": 551,
+    "type": "inference_query",
+    "ids": [
+      33,
+      42,
+      170,
+      355,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 829,
+    "matches": true
+  },
+  {
+    "qid": 552,
+    "type": "comparison_query",
+    "ids": [
+      440,
+      246,
+      407,
+      132,
+      482
+    ],
+    "reject": false,
+    "context_tokens": 854,
+    "matches": true
+  },
+  {
+    "qid": 556,
+    "type": "temporal_query",
+    "ids": [
+      134,
+      195,
+      218,
+      298,
+      135
+    ],
+    "reject": false,
+    "context_tokens": 734,
+    "matches": true,
+    "generation": {
+      "text": "Fortune",
+      "status": "stop",
+      "prompt_tokens": 893,
+      "completion_tokens": 2,
+      "total_tokens": 895,
+      "elapsed_ms": 369
+    },
+    "dense_generation": {
+      "text": "Fortune",
+      "status": "stop",
+      "prompt_tokens": 949,
+      "completion_tokens": 2,
+      "total_tokens": 951,
+      "elapsed_ms": 341
+    },
+    "dense_ids": [
+      134,
+      111,
+      218,
+      486,
+      267
+    ]
+  },
+  {
+    "qid": 558,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      248,
+      42,
+      564,
+      525
+    ],
+    "reject": false,
+    "context_tokens": 994,
+    "matches": true
+  },
+  {
+    "qid": 560,
+    "type": "comparison_query",
+    "ids": [
+      157,
+      37,
+      145,
+      316,
+      232
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 561,
+    "type": "comparison_query",
+    "ids": [
+      444,
+      445,
+      129,
+      379,
+      315
+    ],
+    "reject": false,
+    "context_tokens": 1066,
+    "matches": true
+  },
+  {
+    "qid": 562,
+    "type": "comparison_query",
+    "ids": [
+      197,
+      146,
+      114,
+      145,
+      314
+    ],
+    "reject": false,
+    "context_tokens": 721,
+    "matches": true
+  },
+  {
+    "qid": 572,
+    "type": "temporal_query",
+    "ids": [
+      309,
+      310,
+      518,
+      467,
+      339
+    ],
+    "reject": false,
+    "context_tokens": 796,
+    "matches": true
+  },
+  {
+    "qid": 580,
+    "type": "temporal_query",
+    "ids": [
+      48,
+      47,
+      99,
+      333,
+      164
+    ],
+    "reject": false,
+    "context_tokens": 822,
+    "matches": true
+  },
+  {
+    "qid": 587,
+    "type": "null_query",
+    "ids": [
+      222,
+      229,
+      567,
+      104,
+      250
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true,
+    "generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_ids": [
+      222,
+      229,
+      526,
+      287,
+      567
+    ]
+  },
+  {
+    "qid": 596,
+    "type": "comparison_query",
+    "ids": [
+      36,
+      18,
+      159,
+      360,
+      51
+    ],
+    "reject": false,
+    "context_tokens": 658,
+    "matches": true
+  },
+  {
+    "qid": 607,
+    "type": "temporal_query",
+    "ids": [
+      264,
+      201,
+      60,
+      72,
+      497
+    ],
+    "reject": false,
+    "context_tokens": 417,
+    "matches": true
+  },
+  {
+    "qid": 608,
+    "type": "comparison_query",
+    "ids": [
+      307,
+      260,
+      213,
+      204,
+      49
+    ],
+    "reject": false,
+    "context_tokens": 440,
+    "matches": true
+  },
+  {
+    "qid": 612,
+    "type": "null_query",
+    "ids": [
+      132,
+      307,
+      133,
+      409,
+      440
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 615,
+    "type": "inference_query",
+    "ids": [
+      62,
+      368,
+      60,
+      359,
+      554
+    ],
+    "reject": false,
+    "context_tokens": 546,
+    "matches": true
+  },
+  {
+    "qid": 619,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      31,
+      10,
+      30,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 798,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 926,
+      "completion_tokens": 1,
+      "total_tokens": 927,
+      "elapsed_ms": 357
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 947,
+      "completion_tokens": 1,
+      "total_tokens": 948,
+      "elapsed_ms": 350
+    },
+    "dense_ids": [
+      31,
+      11,
+      86,
+      53,
+      175
+    ]
+  },
+  {
+    "qid": 621,
+    "type": "comparison_query",
+    "ids": [
+      39,
+      153,
+      140,
+      24,
+      457
+    ],
+    "reject": false,
+    "context_tokens": 1091,
+    "matches": true
+  },
+  {
+    "qid": 626,
+    "type": "temporal_query",
+    "ids": [
+      534,
+      88,
+      105,
+      41,
+      535
+    ],
+    "reject": false,
+    "context_tokens": 761,
+    "matches": true
+  },
+  {
+    "qid": 628,
+    "type": "comparison_query",
+    "ids": [
+      149,
+      145,
+      37,
+      144,
+      58
+    ],
+    "reject": false,
+    "context_tokens": 609,
+    "matches": true
+  },
+  {
+    "qid": 629,
+    "type": "comparison_query",
+    "ids": [
+      176,
+      22,
+      23,
+      493,
+      538
+    ],
+    "reject": false,
+    "context_tokens": 845,
+    "matches": true
+  },
+  {
+    "qid": 634,
+    "type": "temporal_query",
+    "ids": [
+      10,
+      31,
+      11,
+      30,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 878,
+    "matches": true
+  },
+  {
+    "qid": 657,
+    "type": "inference_query",
+    "ids": [
+      31,
+      175,
+      11,
+      162,
+      468
+    ],
+    "reject": false,
+    "context_tokens": 805,
+    "matches": true
+  },
+  {
+    "qid": 660,
+    "type": "null_query",
+    "ids": [
+      170,
+      14,
+      115,
+      299,
+      355
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 664,
+    "type": "null_query",
+    "ids": [
+      62,
+      497,
+      344,
+      589,
+      368
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 666,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      42,
+      170,
+      299,
+      355
+    ],
+    "reject": false,
+    "context_tokens": 768,
+    "matches": true
+  },
+  {
+    "qid": 668,
+    "type": "inference_query",
+    "ids": [
+      33,
+      54,
+      11,
+      268,
+      415
+    ],
+    "reject": false,
+    "context_tokens": 902,
+    "matches": true
+  },
+  {
+    "qid": 679,
+    "type": "inference_query",
+    "ids": [
+      33,
+      42,
+      248,
+      15,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 908,
+    "matches": true
+  },
+  {
+    "qid": 681,
+    "type": "null_query",
+    "ids": [
+      242,
+      322,
+      52,
+      562,
+      108
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 703,
+    "type": "inference_query",
+    "ids": [
+      540,
+      402,
+      48,
+      116,
+      42
+    ],
+    "reject": false,
+    "context_tokens": 690,
+    "matches": true
+  },
+  {
+    "qid": 705,
+    "type": "temporal_query",
+    "ids": [
+      11,
+      9,
+      30,
+      31,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 922,
+    "matches": true
+  },
+  {
+    "qid": 708,
+    "type": "inference_query",
+    "ids": [
+      48,
+      54,
+      27,
+      47,
+      525
+    ],
+    "reject": false,
+    "context_tokens": 955,
+    "matches": true
+  },
+  {
+    "qid": 710,
+    "type": "inference_query",
+    "ids": [
+      11,
+      237,
+      115,
+      33,
+      14
+    ],
+    "reject": false,
+    "context_tokens": 807,
+    "matches": true
+  },
+  {
+    "qid": 718,
+    "type": "inference_query",
+    "ids": [
+      536,
+      537,
+      49,
+      11,
+      2
+    ],
+    "reject": false,
+    "context_tokens": 798,
+    "matches": true
+  },
+  {
+    "qid": 720,
+    "type": "inference_query",
+    "ids": [
+      516,
+      333,
+      48,
+      278,
+      54
+    ],
+    "reject": false,
+    "context_tokens": 999,
+    "matches": true
+  },
+  {
+    "qid": 724,
+    "type": "comparison_query",
+    "ids": [
+      307,
+      8,
+      531,
+      423,
+      422
+    ],
+    "reject": false,
+    "context_tokens": 660,
+    "matches": true
+  },
+  {
+    "qid": 727,
+    "type": "comparison_query",
+    "ids": [
+      505,
+      506,
+      99,
+      48,
+      313
+    ],
+    "reject": false,
+    "context_tokens": 786,
+    "matches": true
+  },
+  {
+    "qid": 730,
+    "type": "temporal_query",
+    "ids": [
+      554,
+      359,
+      368,
+      61,
+      497
+    ],
+    "reject": false,
+    "context_tokens": 621,
+    "matches": true
+  },
+  {
+    "qid": 736,
+    "type": "temporal_query",
+    "ids": [
+      11,
+      30,
+      83,
+      10,
+      53
+    ],
+    "reject": false,
+    "context_tokens": 898,
+    "matches": true
+  },
+  {
+    "qid": 742,
+    "type": "inference_query",
+    "ids": [
+      333,
+      27,
+      415,
+      332,
+      54
+    ],
+    "reject": false,
+    "context_tokens": 870,
+    "matches": true
+  },
+  {
+    "qid": 744,
+    "type": "temporal_query",
+    "ids": [
+      31,
+      10,
+      11,
+      30,
+      175
+    ],
+    "reject": false,
+    "context_tokens": 934,
+    "matches": true
+  },
+  {
+    "qid": 759,
+    "type": "inference_query",
+    "ids": [
+      33,
+      14,
+      32,
+      237,
+      115
+    ],
+    "reject": false,
+    "context_tokens": 788,
+    "matches": true
+  },
+  {
+    "qid": 766,
+    "type": "comparison_query",
+    "ids": [
+      194,
+      446,
+      245,
+      344,
+      534
+    ],
+    "reject": false,
+    "context_tokens": 645,
+    "matches": true
+  },
+  {
+    "qid": 767,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      32,
+      237,
+      42,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 798,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 988,
+      "completion_tokens": 1,
+      "total_tokens": 989,
+      "elapsed_ms": 397
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 971,
+      "completion_tokens": 1,
+      "total_tokens": 972,
+      "elapsed_ms": 300
+    },
+    "dense_ids": [
+      33,
+      237,
+      15,
+      32,
+      365
+    ]
+  },
+  {
+    "qid": 777,
+    "type": "temporal_query",
+    "ids": [
+      252,
+      162,
+      418,
+      175,
+      253
+    ],
+    "reject": false,
+    "context_tokens": 993,
+    "matches": true
+  },
+  {
+    "qid": 785,
+    "type": "temporal_query",
+    "ids": [
+      405,
+      358,
+      51,
+      33,
+      304
+    ],
+    "reject": false,
+    "context_tokens": 804,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 967,
+      "completion_tokens": 1,
+      "total_tokens": 968,
+      "elapsed_ms": 374
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 1155,
+      "completion_tokens": 1,
+      "total_tokens": 1156,
+      "elapsed_ms": 363
+    },
+    "dense_ids": [
+      405,
+      358,
+      367,
+      248,
+      608
+    ]
+  },
+  {
+    "qid": 787,
+    "type": "comparison_query",
+    "ids": [
+      231,
+      588,
+      249,
+      444,
+      198
+    ],
+    "reject": false,
+    "context_tokens": 608,
+    "matches": true
+  },
+  {
+    "qid": 788,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      42,
+      15,
+      299,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 859,
+    "matches": true
+  },
+  {
+    "qid": 793,
+    "type": "inference_query",
+    "ids": [
+      493,
+      492,
+      407,
+      23,
+      22
+    ],
+    "reject": false,
+    "context_tokens": 869,
+    "matches": true
+  },
+  {
+    "qid": 794,
+    "type": "comparison_query",
+    "ids": [
+      359,
+      61,
+      60,
+      72,
+      264
+    ],
+    "reject": false,
+    "context_tokens": 534,
+    "matches": true
+  },
+  {
+    "qid": 797,
+    "type": "temporal_query",
+    "ids": [
+      9,
+      11,
+      121,
+      30,
+      53
+    ],
+    "reject": false,
+    "context_tokens": 884,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 1036,
+      "completion_tokens": 1,
+      "total_tokens": 1037,
+      "elapsed_ms": 424
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 929,
+      "completion_tokens": 1,
+      "total_tokens": 930,
+      "elapsed_ms": 358
+    },
+    "dense_ids": [
+      121,
+      9,
+      31,
+      175,
+      293
+    ]
+  },
+  {
+    "qid": 798,
+    "type": "inference_query",
+    "ids": [
+      33,
+      42,
+      32,
+      15,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 839,
+    "matches": true
+  },
+  {
+    "qid": 809,
+    "type": "comparison_query",
+    "ids": [
+      198,
+      495,
+      494,
+      408,
+      149
+    ],
+    "reject": false,
+    "context_tokens": 550,
+    "matches": true
+  },
+  {
+    "qid": 813,
+    "type": "temporal_query",
+    "ids": [
+      74,
+      338,
+      581,
+      112,
+      29
+    ],
+    "reject": false,
+    "context_tokens": 584,
+    "matches": true
+  },
+  {
+    "qid": 815,
+    "type": "temporal_query",
+    "ids": [
+      36,
+      18,
+      360,
+      159,
+      422
+    ],
+    "reject": false,
+    "context_tokens": 618,
+    "matches": true
+  },
+  {
+    "qid": 822,
+    "type": "null_query",
+    "ids": [
+      216,
+      456,
+      334,
+      49,
+      514
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 824,
+    "type": "inference_query",
+    "ids": [
+      33,
+      237,
+      15,
+      248,
+      43
+    ],
+    "reject": false,
+    "context_tokens": 746,
+    "matches": true
+  },
+  {
+    "qid": 825,
+    "type": "temporal_query",
+    "ids": [
+      126,
+      334,
+      48,
+      47,
+      248
+    ],
+    "reject": false,
+    "context_tokens": 771,
+    "matches": true
+  },
+  {
+    "qid": 826,
+    "type": "null_query",
+    "ids": [
+      214,
+      486,
+      413,
+      543,
+      298
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 833,
+    "type": "comparison_query",
+    "ids": [
+      288,
+      149,
+      394,
+      553,
+      275
+    ],
+    "reject": false,
+    "context_tokens": 584,
+    "matches": true
+  },
+  {
+    "qid": 840,
+    "type": "comparison_query",
+    "ids": [
+      149,
+      37,
+      145,
+      144,
+      119
+    ],
+    "reject": false,
+    "context_tokens": 565,
+    "matches": true
+  },
+  {
+    "qid": 842,
+    "type": "null_query",
+    "ids": [
+      265,
+      371,
+      445,
+      559,
+      284
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 843,
+    "type": "inference_query",
+    "ids": [
+      334,
+      126,
+      33,
+      237,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 696,
+    "matches": true
+  },
+  {
+    "qid": 851,
+    "type": "comparison_query",
+    "ids": [
+      7,
+      202,
+      290,
+      40,
+      119
+    ],
+    "reject": false,
+    "context_tokens": 396,
+    "matches": true
+  },
+  {
+    "qid": 859,
+    "type": "temporal_query",
+    "ids": [
+      187,
+      571,
+      204,
+      546,
+      129
+    ],
+    "reject": false,
+    "context_tokens": 542,
+    "matches": true
+  },
+  {
+    "qid": 860,
+    "type": "inference_query",
+    "ids": [
+      33,
+      14,
+      48,
+      237,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 716,
+    "matches": true
+  },
+  {
+    "qid": 862,
+    "type": "null_query",
+    "ids": [
+      456,
+      532,
+      85,
+      181,
+      216
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 870,
+    "type": "inference_query",
+    "ids": [
+      47,
+      48,
+      248,
+      161,
+      54
+    ],
+    "reject": false,
+    "context_tokens": 810,
+    "matches": true,
+    "generation": {
+      "text": "ChatGPT",
+      "status": "stop",
+      "prompt_tokens": 976,
+      "completion_tokens": 3,
+      "total_tokens": 979,
+      "elapsed_ms": 386
+    },
+    "dense_generation": {
+      "text": "ChatGPT",
+      "status": "stop",
+      "prompt_tokens": 915,
+      "completion_tokens": 3,
+      "total_tokens": 918,
+      "elapsed_ms": 186
+    },
+    "dense_ids": [
+      47,
+      48,
+      248,
+      99,
+      334
+    ]
+  },
+  {
+    "qid": 871,
+    "type": "temporal_query",
+    "ids": [
+      471,
+      470,
+      557,
+      321,
+      75
+    ],
+    "reject": false,
+    "context_tokens": 661,
+    "matches": true
+  },
+  {
+    "qid": 880,
+    "type": "comparison_query",
+    "ids": [
+      33,
+      32,
+      15,
+      42,
+      141
+    ],
+    "reject": false,
+    "context_tokens": 737,
+    "matches": true
+  },
+  {
+    "qid": 882,
+    "type": "comparison_query",
+    "ids": [
+      235,
+      213,
+      292,
+      428,
+      584
+    ],
+    "reject": false,
+    "context_tokens": 701,
+    "matches": true
+  },
+  {
+    "qid": 885,
+    "type": "inference_query",
+    "ids": [
+      9,
+      11,
+      10,
+      121,
+      305
+    ],
+    "reject": false,
+    "context_tokens": 872,
+    "matches": true
+  },
+  {
+    "qid": 889,
+    "type": "inference_query",
+    "ids": [
+      33,
+      170,
+      15,
+      237,
+      115
+    ],
+    "reject": false,
+    "context_tokens": 912,
+    "matches": true,
+    "generation": {
+      "text": "Google",
+      "status": "stop",
+      "prompt_tokens": 1077,
+      "completion_tokens": 1,
+      "total_tokens": 1078,
+      "elapsed_ms": 540
+    },
+    "dense_generation": {
+      "text": "Meltwater",
+      "status": "stop",
+      "prompt_tokens": 969,
+      "completion_tokens": 3,
+      "total_tokens": 972,
+      "elapsed_ms": 324
+    },
+    "dense_ids": [
+      33,
+      580,
+      170,
+      75,
+      15
+    ]
+  },
+  {
+    "qid": 903,
+    "type": "temporal_query",
+    "ids": [
+      403,
+      574,
+      584,
+      354,
+      308
+    ],
+    "reject": false,
+    "context_tokens": 595,
+    "matches": true
+  },
+  {
+    "qid": 910,
+    "type": "inference_query",
+    "ids": [
+      10,
+      31,
+      30,
+      11,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 800,
+    "matches": true
+  },
+  {
+    "qid": 914,
+    "type": "comparison_query",
+    "ids": [
+      224,
+      119,
+      331,
+      40,
+      79
+    ],
+    "reject": false,
+    "context_tokens": 507,
+    "matches": true
+  },
+  {
+    "qid": 918,
+    "type": "inference_query",
+    "ids": [
+      31,
+      11,
+      30,
+      10,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 869,
+    "matches": true
+  },
+  {
+    "qid": 923,
+    "type": "null_query",
+    "ids": [
+      532,
+      111,
+      246,
+      216,
+      133
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 930,
+    "type": "inference_query",
+    "ids": [
+      33,
+      237,
+      115,
+      14,
+      127
+    ],
+    "reject": false,
+    "context_tokens": 791,
+    "matches": true
+  },
+  {
+    "qid": 931,
+    "type": "temporal_query",
+    "ids": [
+      31,
+      175,
+      162,
+      121,
+      11
+    ],
+    "reject": false,
+    "context_tokens": 854,
+    "matches": true
+  },
+  {
+    "qid": 933,
+    "type": "comparison_query",
+    "ids": [
+      72,
+      71,
+      432,
+      207,
+      202
+    ],
+    "reject": false,
+    "context_tokens": 917,
+    "matches": true
+  },
+  {
+    "qid": 944,
+    "type": "inference_query",
+    "ids": [
+      11,
+      83,
+      121,
+      10,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 797,
+    "matches": true
+  },
+  {
+    "qid": 950,
+    "type": "comparison_query",
+    "ids": [
+      384,
+      385,
+      181,
+      215,
+      2
+    ],
+    "reject": false,
+    "context_tokens": 973,
+    "matches": true
+  },
+  {
+    "qid": 953,
+    "type": "inference_query",
+    "ids": [
+      11,
+      31,
+      121,
+      10,
+      53
+    ],
+    "reject": false,
+    "context_tokens": 978,
+    "matches": true
+  },
+  {
+    "qid": 960,
+    "type": "comparison_query",
+    "ids": [
+      168,
+      167,
+      100,
+      492,
+      409
+    ],
+    "reject": false,
+    "context_tokens": 738,
+    "matches": true
+  },
+  {
+    "qid": 961,
+    "type": "temporal_query",
+    "ids": [
+      140,
+      39,
+      153,
+      25,
+      457
+    ],
+    "reject": false,
+    "context_tokens": 1203,
+    "matches": true
+  },
+  {
+    "qid": 962,
+    "type": "comparison_query",
+    "ids": [
+      53,
+      11,
+      10,
+      162,
+      465
+    ],
+    "reject": false,
+    "context_tokens": 673,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 809,
+      "completion_tokens": 1,
+      "total_tokens": 810,
+      "elapsed_ms": 328
+    },
+    "dense_generation": {
+      "text": "Yes/No. Yes.",
+      "status": "stop",
+      "prompt_tokens": 796,
+      "completion_tokens": 6,
+      "total_tokens": 802,
+      "elapsed_ms": 375
+    },
+    "dense_ids": [
+      465,
+      162,
+      293,
+      53,
+      375
+    ]
+  },
+  {
+    "qid": 964,
+    "type": "comparison_query",
+    "ids": [
+      105,
+      534,
+      41,
+      88,
+      203
+    ],
+    "reject": false,
+    "context_tokens": 777,
+    "matches": true
+  },
+  {
+    "qid": 965,
+    "type": "comparison_query",
+    "ids": [
+      44,
+      174,
+      45,
+      295,
+      46
+    ],
+    "reject": false,
+    "context_tokens": 743,
+    "matches": true
+  },
+  {
+    "qid": 978,
+    "type": "inference_query",
+    "ids": [
+      33,
+      115,
+      170,
+      48,
+      268
+    ],
+    "reject": false,
+    "context_tokens": 845,
+    "matches": true
+  },
+  {
+    "qid": 979,
+    "type": "inference_query",
+    "ids": [
+      23,
+      22,
+      176,
+      493,
+      240
+    ],
+    "reject": false,
+    "context_tokens": 814,
+    "matches": true,
+    "generation": {
+      "text": "Springboks",
+      "status": "stop",
+      "prompt_tokens": 981,
+      "completion_tokens": 3,
+      "total_tokens": 984,
+      "elapsed_ms": 412
+    },
+    "dense_generation": {
+      "text": "All Blacks",
+      "status": "stop",
+      "prompt_tokens": 998,
+      "completion_tokens": 2,
+      "total_tokens": 1000,
+      "elapsed_ms": 399
+    },
+    "dense_ids": [
+      22,
+      176,
+      23,
+      407,
+      493
+    ]
+  },
+  {
+    "qid": 992,
+    "type": "comparison_query",
+    "ids": [
+      243,
+      242,
+      89,
+      330,
+      370
+    ],
+    "reject": false,
+    "context_tokens": 690,
+    "matches": true
+  },
+  {
+    "qid": 995,
+    "type": "inference_query",
+    "ids": [
+      175,
+      86,
+      30,
+      293,
+      83
+    ],
+    "reject": false,
+    "context_tokens": 838,
+    "matches": true
+  },
+  {
+    "qid": 998,
+    "type": "inference_query",
+    "ids": [
+      11,
+      31,
+      175,
+      9,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 826,
+    "matches": true,
+    "generation": {
+      "text": "Sam Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 991,
+      "completion_tokens": 5,
+      "total_tokens": 996,
+      "elapsed_ms": 449
+    },
+    "dense_generation": {
+      "text": "Sam Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 975,
+      "completion_tokens": 5,
+      "total_tokens": 980,
+      "elapsed_ms": 433
+    },
+    "dense_ids": [
+      86,
+      175,
+      31,
+      83,
+      10
+    ]
+  },
+  {
+    "qid": 1005,
+    "type": "temporal_query",
+    "ids": [
+      45,
+      3,
+      295,
+      46,
+      174
+    ],
+    "reject": false,
+    "context_tokens": 732,
+    "matches": true
+  },
+  {
+    "qid": 1008,
+    "type": "inference_query",
+    "ids": [
+      226,
+      11,
+      175,
+      86,
+      375
+    ],
+    "reject": false,
+    "context_tokens": 1042,
+    "matches": true,
+    "generation": {
+      "text": "Gary Wang",
+      "status": "stop",
+      "prompt_tokens": 1224,
+      "completion_tokens": 2,
+      "total_tokens": 1226,
+      "elapsed_ms": 537
+    },
+    "dense_generation": {
+      "text": "Sam Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 1021,
+      "completion_tokens": 5,
+      "total_tokens": 1026,
+      "elapsed_ms": 468
+    },
+    "dense_ids": [
+      333,
+      162,
+      175,
+      375,
+      374
+    ]
+  },
+  {
+    "qid": 1022,
+    "type": "comparison_query",
+    "ids": [
+      36,
+      360,
+      18,
+      159,
+      358
+    ],
+    "reject": false,
+    "context_tokens": 644,
+    "matches": true
+  },
+  {
+    "qid": 1024,
+    "type": "inference_query",
+    "ids": [
+      127,
+      15,
+      33,
+      237,
+      115
+    ],
+    "reject": false,
+    "context_tokens": 781,
+    "matches": true
+  },
+  {
+    "qid": 1040,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      14,
+      237,
+      170,
+      299
+    ],
+    "reject": false,
+    "context_tokens": 811,
+    "matches": true
+  },
+  {
+    "qid": 1042,
+    "type": "inference_query",
+    "ids": [
+      11,
+      31,
+      53,
+      30,
+      27
+    ],
+    "reject": false,
+    "context_tokens": 835,
+    "matches": true
+  },
+  {
+    "qid": 1044,
+    "type": "comparison_query",
+    "ids": [
+      10,
+      31,
+      9,
+      30,
+      53
+    ],
+    "reject": false,
+    "context_tokens": 905,
+    "matches": true
+  },
+  {
+    "qid": 1064,
+    "type": "comparison_query",
+    "ids": [
+      88,
+      534,
+      41,
+      546,
+      203
+    ],
+    "reject": false,
+    "context_tokens": 678,
+    "matches": true
+  },
+  {
+    "qid": 1070,
+    "type": "null_query",
+    "ids": [
+      346,
+      213,
+      292,
+      236,
+      539
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1073,
+    "type": "temporal_query",
+    "ids": [
+      47,
+      48,
+      99,
+      164,
+      333
+    ],
+    "reject": false,
+    "context_tokens": 784,
+    "matches": true
+  },
+  {
+    "qid": 1075,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      121,
+      30,
+      83,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 916,
+    "matches": true
+  },
+  {
+    "qid": 1076,
+    "type": "comparison_query",
+    "ids": [
+      230,
+      229,
+      310,
+      538,
+      573
+    ],
+    "reject": false,
+    "context_tokens": 604,
+    "matches": true
+  },
+  {
+    "qid": 1081,
+    "type": "temporal_query",
+    "ids": [
+      112,
+      111,
+      503,
+      479,
+      321
+    ],
+    "reject": false,
+    "context_tokens": 714,
+    "matches": true
+  },
+  {
+    "qid": 1082,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      31,
+      30,
+      10,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 899,
+    "matches": true
+  },
+  {
+    "qid": 1083,
+    "type": "comparison_query",
+    "ids": [
+      31,
+      11,
+      9,
+      374,
+      30
+    ],
+    "reject": false,
+    "context_tokens": 907,
+    "matches": true
+  },
+  {
+    "qid": 1089,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      32,
+      42,
+      15,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 767,
+    "matches": true
+  },
+  {
+    "qid": 1095,
+    "type": "inference_query",
+    "ids": [
+      11,
+      30,
+      10,
+      53,
+      293
+    ],
+    "reject": false,
+    "context_tokens": 832,
+    "matches": true
+  },
+  {
+    "qid": 1105,
+    "type": "inference_query",
+    "ids": [
+      9,
+      31,
+      121,
+      226,
+      175
+    ],
+    "reject": false,
+    "context_tokens": 761,
+    "matches": true,
+    "generation": {
+      "text": "Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 926,
+      "completion_tokens": 4,
+      "total_tokens": 930,
+      "elapsed_ms": 410
+    },
+    "dense_generation": {
+      "text": "Sam Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 895,
+      "completion_tokens": 5,
+      "total_tokens": 900,
+      "elapsed_ms": 376
+    },
+    "dense_ids": [
+      175,
+      170,
+      10,
+      86,
+      31
+    ]
+  },
+  {
+    "qid": 1115,
+    "type": "inference_query",
+    "ids": [
+      47,
+      48,
+      334,
+      54,
+      365
+    ],
+    "reject": false,
+    "context_tokens": 776,
+    "matches": true,
+    "generation": {
+      "text": "ChatGPT",
+      "status": "stop",
+      "prompt_tokens": 908,
+      "completion_tokens": 3,
+      "total_tokens": 911,
+      "elapsed_ms": 368
+    },
+    "dense_generation": {
+      "text": "ChatGPT",
+      "status": "stop",
+      "prompt_tokens": 981,
+      "completion_tokens": 3,
+      "total_tokens": 984,
+      "elapsed_ms": 409
+    },
+    "dense_ids": [
+      48,
+      47,
+      528,
+      116,
+      99
+    ]
+  },
+  {
+    "qid": 1120,
+    "type": "comparison_query",
+    "ids": [
+      33,
+      170,
+      42,
+      237,
+      355
+    ],
+    "reject": false,
+    "context_tokens": 869,
+    "matches": true
+  },
+  {
+    "qid": 1123,
+    "type": "comparison_query",
+    "ids": [
+      157,
+      37,
+      145,
+      316,
+      232
+    ],
+    "reject": false,
+    "context_tokens": 507,
+    "matches": true
+  },
+  {
+    "qid": 1129,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      10,
+      31,
+      53,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 927,
+    "matches": true
+  },
+  {
+    "qid": 1135,
+    "type": "comparison_query",
+    "ids": [
+      31,
+      10,
+      11,
+      30,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 844,
+    "matches": true
+  },
+  {
+    "qid": 1143,
+    "type": "comparison_query",
+    "ids": [
+      334,
+      115,
+      126,
+      33,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 704,
+    "matches": true
+  },
+  {
+    "qid": 1145,
+    "type": "inference_query",
+    "ids": [
+      33,
+      237,
+      248,
+      126,
+      116
+    ],
+    "reject": false,
+    "context_tokens": 951,
+    "matches": true
+  },
+  {
+    "qid": 1147,
+    "type": "null_query",
+    "ids": [
+      491,
+      241,
+      575,
+      424,
+      607
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1153,
+    "type": "inference_query",
+    "ids": [
+      11,
+      86,
+      9,
+      175,
+      53
+    ],
+    "reject": false,
+    "context_tokens": 935,
+    "matches": true
+  },
+  {
+    "qid": 1165,
+    "type": "temporal_query",
+    "ids": [
+      11,
+      9,
+      30,
+      10,
+      162
+    ],
+    "reject": false,
+    "context_tokens": 811,
+    "matches": true
+  },
+  {
+    "qid": 1170,
+    "type": "comparison_query",
+    "ids": [
+      31,
+      86,
+      293,
+      175,
+      53
+    ],
+    "reject": false,
+    "context_tokens": 929,
+    "matches": true
+  },
+  {
+    "qid": 1178,
+    "type": "comparison_query",
+    "ids": [
+      48,
+      47,
+      525,
+      564,
+      126
+    ],
+    "reject": false,
+    "context_tokens": 893,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 1037,
+      "completion_tokens": 1,
+      "total_tokens": 1038,
+      "elapsed_ms": 422
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 973,
+      "completion_tokens": 1,
+      "total_tokens": 974,
+      "elapsed_ms": 395
+    },
+    "dense_ids": [
+      47,
+      48,
+      126,
+      99,
+      43
+    ]
+  },
+  {
+    "qid": 1180,
+    "type": "comparison_query",
+    "ids": [
+      203,
+      204,
+      88,
+      554,
+      535
+    ],
+    "reject": false,
+    "context_tokens": 476,
+    "matches": true
+  },
+  {
+    "qid": 1183,
+    "type": "inference_query",
+    "ids": [
+      33,
+      237,
+      334,
+      15,
+      365
+    ],
+    "reject": false,
+    "context_tokens": 676,
+    "matches": true
+  },
+  {
+    "qid": 1184,
+    "type": "comparison_query",
+    "ids": [
+      289,
+      288,
+      57,
+      114,
+      197
+    ],
+    "reject": false,
+    "context_tokens": 600,
+    "matches": true
+  },
+  {
+    "qid": 1186,
+    "type": "inference_query",
+    "ids": [
+      11,
+      31,
+      9,
+      86,
+      121
+    ],
+    "reject": false,
+    "context_tokens": 878,
+    "matches": true
+  },
+  {
+    "qid": 1195,
+    "type": "inference_query",
+    "ids": [
+      358,
+      52,
+      283,
+      51,
+      255
+    ],
+    "reject": false,
+    "context_tokens": 813,
+    "matches": true
+  },
+  {
+    "qid": 1196,
+    "type": "null_query",
+    "ids": [
+      216,
+      307,
+      440,
+      482,
+      59
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1199,
+    "type": "null_query",
+    "ids": [
+      94,
+      578,
+      597,
+      413,
+      246
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1204,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      175,
+      30,
+      86,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 999,
+    "matches": true
+  },
+  {
+    "qid": 1206,
+    "type": "null_query",
+    "ids": [
+      322,
+      52,
+      248,
+      48,
+      599
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1213,
+    "type": "temporal_query",
+    "ids": [
+      36,
+      18,
+      360,
+      159,
+      51
+    ],
+    "reject": false,
+    "context_tokens": 677,
+    "matches": true
+  },
+  {
+    "qid": 1215,
+    "type": "comparison_query",
+    "ids": [
+      231,
+      588,
+      249,
+      444,
+      232
+    ],
+    "reject": false,
+    "context_tokens": 572,
+    "matches": true
+  },
+  {
+    "qid": 1217,
+    "type": "temporal_query",
+    "ids": [
+      98,
+      271,
+      380,
+      47,
+      248
+    ],
+    "reject": false,
+    "context_tokens": 1115,
+    "matches": true
+  },
+  {
+    "qid": 1232,
+    "type": "comparison_query",
+    "ids": [
+      320,
+      576,
+      112,
+      520,
+      600
+    ],
+    "reject": false,
+    "context_tokens": 535,
+    "matches": true
+  },
+  {
+    "qid": 1235,
+    "type": "inference_query",
+    "ids": [
+      2,
+      519,
+      1,
+      536,
+      236
+    ],
+    "reject": false,
+    "context_tokens": 738,
+    "matches": true
+  },
+  {
+    "qid": 1256,
+    "type": "temporal_query",
+    "ids": [
+      14,
+      33,
+      355,
+      248,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 967,
+    "matches": true
+  },
+  {
+    "qid": 1257,
+    "type": "null_query",
+    "ids": [
+      410,
+      319,
+      49,
+      138,
+      602
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true,
+    "generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_ids": [
+      111,
+      298,
+      602,
+      74,
+      319
+    ]
+  },
+  {
+    "qid": 1259,
+    "type": "comparison_query",
+    "ids": [
+      320,
+      211,
+      576,
+      520,
+      381
+    ],
+    "reject": false,
+    "context_tokens": 589,
+    "matches": true,
+    "generation": {
+      "text": "Yes/No.",
+      "status": "stop",
+      "prompt_tokens": 755,
+      "completion_tokens": 4,
+      "total_tokens": 759,
+      "elapsed_ms": 306
+    },
+    "dense_generation": {
+      "text": "Yes/No.",
+      "status": "stop",
+      "prompt_tokens": 902,
+      "completion_tokens": 4,
+      "total_tokens": 906,
+      "elapsed_ms": 329
+    },
+    "dense_ids": [
+      320,
+      404,
+      369,
+      222,
+      0
+    ]
+  },
+  {
+    "qid": 1264,
+    "type": "inference_query",
+    "ids": [
+      115,
+      333,
+      31,
+      170,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 865,
+    "matches": true,
+    "generation": {
+      "text": "Sam Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 1014,
+      "completion_tokens": 5,
+      "total_tokens": 1019,
+      "elapsed_ms": 445
+    },
+    "dense_generation": {
+      "text": "Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 1218,
+      "completion_tokens": 4,
+      "total_tokens": 1222,
+      "elapsed_ms": 514
+    },
+    "dense_ids": [
+      31,
+      115,
+      83,
+      175,
+      293
+    ]
+  },
+  {
+    "qid": 1272,
+    "type": "null_query",
+    "ids": [
+      599,
+      503,
+      298,
+      410,
+      218
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1273,
+    "type": "temporal_query",
+    "ids": [
+      311,
+      359,
+      554,
+      61,
+      201
+    ],
+    "reject": false,
+    "context_tokens": 498,
+    "matches": true
+  },
+  {
+    "qid": 1286,
+    "type": "null_query",
+    "ids": [
+      342,
+      605,
+      451,
+      150,
+      244
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1292,
+    "type": "inference_query",
+    "ids": [
+      248,
+      14,
+      301,
+      15,
+      115
+    ],
+    "reject": false,
+    "context_tokens": 886,
+    "matches": true
+  },
+  {
+    "qid": 1297,
+    "type": "comparison_query",
+    "ids": [
+      33,
+      32,
+      15,
+      42,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 797,
+    "matches": true
+  },
+  {
+    "qid": 1299,
+    "type": "inference_query",
+    "ids": [
+      400,
+      277,
+      352,
+      300,
+      166
+    ],
+    "reject": false,
+    "context_tokens": 760,
+    "matches": true
+  },
+  {
+    "qid": 1301,
+    "type": "comparison_query",
+    "ids": [
+      91,
+      26,
+      104,
+      222,
+      43
+    ],
+    "reject": false,
+    "context_tokens": 549,
+    "matches": true
+  },
+  {
+    "qid": 1302,
+    "type": "temporal_query",
+    "ids": [
+      493,
+      492,
+      407,
+      23,
+      168
+    ],
+    "reject": false,
+    "context_tokens": 878,
+    "matches": true
+  },
+  {
+    "qid": 1304,
+    "type": "inference_query",
+    "ids": [
+      11,
+      10,
+      31,
+      9,
+      30
+    ],
+    "reject": false,
+    "context_tokens": 877,
+    "matches": true,
+    "generation": {
+      "text": "Sam Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 1034,
+      "completion_tokens": 5,
+      "total_tokens": 1039,
+      "elapsed_ms": 456
+    },
+    "dense_generation": {
+      "text": "Sam Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 1000,
+      "completion_tokens": 5,
+      "total_tokens": 1005,
+      "elapsed_ms": 442
+    },
+    "dense_ids": [
+      10,
+      31,
+      9,
+      121,
+      175
+    ]
+  },
+  {
+    "qid": 1306,
+    "type": "temporal_query",
+    "ids": [
+      14,
+      33,
+      355,
+      15,
+      248
+    ],
+    "reject": false,
+    "context_tokens": 934,
+    "matches": true
+  },
+  {
+    "qid": 1311,
+    "type": "comparison_query",
+    "ids": [
+      345,
+      156,
+      124,
+      518,
+      508
+    ],
+    "reject": false,
+    "context_tokens": 844,
+    "matches": true
+  },
+  {
+    "qid": 1312,
+    "type": "null_query",
+    "ids": [
+      133,
+      132,
+      440,
+      246,
+      409
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1314,
+    "type": "null_query",
+    "ids": [
+      456,
+      181,
+      243,
+      27,
+      448
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1318,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      42,
+      15,
+      237,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 816,
+    "matches": true
+  },
+  {
+    "qid": 1332,
+    "type": "temporal_query",
+    "ids": [
+      175,
+      31,
+      162,
+      11,
+      53
+    ],
+    "reject": false,
+    "context_tokens": 866,
+    "matches": true
+  },
+  {
+    "qid": 1337,
+    "type": "inference_query",
+    "ids": [
+      62,
+      368,
+      497,
+      60,
+      72
+    ],
+    "reject": false,
+    "context_tokens": 500,
+    "matches": true,
+    "generation": {
+      "text": "DraftKings",
+      "status": "stop",
+      "prompt_tokens": 646,
+      "completion_tokens": 3,
+      "total_tokens": 649,
+      "elapsed_ms": 266
+    },
+    "dense_generation": {
+      "text": "Sportsbook outlets",
+      "status": "stop",
+      "prompt_tokens": 670,
+      "completion_tokens": 3,
+      "total_tokens": 673,
+      "elapsed_ms": 407
+    },
+    "dense_ids": [
+      62,
+      72,
+      497,
+      368,
+      61
+    ]
+  },
+  {
+    "qid": 1339,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      42,
+      15,
+      299,
+      355
+    ],
+    "reject": false,
+    "context_tokens": 781,
+    "matches": true,
+    "generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 958,
+      "completion_tokens": 2,
+      "total_tokens": 960,
+      "elapsed_ms": 397
+    },
+    "dense_generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 938,
+      "completion_tokens": 2,
+      "total_tokens": 940,
+      "elapsed_ms": 183
+    },
+    "dense_ids": [
+      33,
+      42,
+      15,
+      170,
+      355
+    ]
+  },
+  {
+    "qid": 1343,
+    "type": "inference_query",
+    "ids": [
+      33,
+      170,
+      42,
+      355,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 829,
+    "matches": true
+  },
+  {
+    "qid": 1345,
+    "type": "temporal_query",
+    "ids": [
+      19,
+      18,
+      360,
+      36,
+      159
+    ],
+    "reject": false,
+    "context_tokens": 627,
+    "matches": true,
+    "generation": {
+      "text": "FOX News - Entertainment",
+      "status": "stop",
+      "prompt_tokens": 828,
+      "completion_tokens": 4,
+      "total_tokens": 832,
+      "elapsed_ms": 358
+    },
+    "dense_generation": {
+      "text": "The Independent",
+      "status": "stop",
+      "prompt_tokens": 828,
+      "completion_tokens": 2,
+      "total_tokens": 830,
+      "elapsed_ms": 337
+    },
+    "dense_ids": [
+      159,
+      18,
+      36,
+      360,
+      19
+    ]
+  },
+  {
+    "qid": 1346,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      14,
+      170,
+      126,
+      248
+    ],
+    "reject": false,
+    "context_tokens": 725,
+    "matches": true
+  },
+  {
+    "qid": 1347,
+    "type": "comparison_query",
+    "ids": [
+      51,
+      52,
+      358,
+      582,
+      20
+    ],
+    "reject": false,
+    "context_tokens": 782,
+    "matches": true
+  },
+  {
+    "qid": 1348,
+    "type": "comparison_query",
+    "ids": [
+      19,
+      36,
+      159,
+      18,
+      360
+    ],
+    "reject": false,
+    "context_tokens": 601,
+    "matches": true
+  },
+  {
+    "qid": 1349,
+    "type": "comparison_query",
+    "ids": [
+      47,
+      126,
+      334,
+      48,
+      365
+    ],
+    "reject": false,
+    "context_tokens": 754,
+    "matches": true,
+    "generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 915,
+      "completion_tokens": 2,
+      "total_tokens": 917,
+      "elapsed_ms": 374
+    },
+    "dense_generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 956,
+      "completion_tokens": 2,
+      "total_tokens": 958,
+      "elapsed_ms": 407
+    },
+    "dense_ids": [
+      126,
+      47,
+      334,
+      48,
+      11
+    ]
+  },
+  {
+    "qid": 1359,
+    "type": "temporal_query",
+    "ids": [
+      332,
+      333,
+      415,
+      48,
+      516
+    ],
+    "reject": false,
+    "context_tokens": 698,
+    "matches": true
+  },
+  {
+    "qid": 1364,
+    "type": "null_query",
+    "ids": [
+      49,
+      536,
+      496,
+      85,
+      138
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1375,
+    "type": "comparison_query",
+    "ids": [
+      176,
+      22,
+      23,
+      493,
+      167
+    ],
+    "reject": false,
+    "context_tokens": 928,
+    "matches": true,
+    "generation": {
+      "text": "Yes/No.",
+      "status": "stop",
+      "prompt_tokens": 1110,
+      "completion_tokens": 4,
+      "total_tokens": 1114,
+      "elapsed_ms": 496
+    },
+    "dense_generation": {
+      "text": "Yes/No.",
+      "status": "stop",
+      "prompt_tokens": 1010,
+      "completion_tokens": 4,
+      "total_tokens": 1014,
+      "elapsed_ms": 225
+    },
+    "dense_ids": [
+      176,
+      22,
+      23,
+      407,
+      492
+    ]
+  },
+  {
+    "qid": 1380,
+    "type": "inference_query",
+    "ids": [
+      11,
+      226,
+      30,
+      10,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 925,
+    "matches": true
+  },
+  {
+    "qid": 1384,
+    "type": "null_query",
+    "ids": [
+      108,
+      537,
+      536,
+      516,
+      332
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1408,
+    "type": "null_query",
+    "ids": [
+      49,
+      536,
+      29,
+      162,
+      28
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1420,
+    "type": "comparison_query",
+    "ids": [
+      105,
+      534,
+      41,
+      203,
+      88
+    ],
+    "reject": false,
+    "context_tokens": 771,
+    "matches": true
+  },
+  {
+    "qid": 1429,
+    "type": "inference_query",
+    "ids": [
+      170,
+      14,
+      287,
+      15,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 681,
+    "matches": true
+  },
+  {
+    "qid": 1431,
+    "type": "inference_query",
+    "ids": [
+      33,
+      126,
+      334,
+      48,
+      365
+    ],
+    "reject": false,
+    "context_tokens": 805,
+    "matches": true
+  },
+  {
+    "qid": 1437,
+    "type": "inference_query",
+    "ids": [
+      146,
+      197,
+      145,
+      149,
+      317
+    ],
+    "reject": false,
+    "context_tokens": 751,
+    "matches": true
+  },
+  {
+    "qid": 1446,
+    "type": "inference_query",
+    "ids": [
+      33,
+      334,
+      126,
+      48,
+      43
+    ],
+    "reject": false,
+    "context_tokens": 729,
+    "matches": true
+  },
+  {
+    "qid": 1447,
+    "type": "temporal_query",
+    "ids": [
+      11,
+      30,
+      9,
+      293,
+      226
+    ],
+    "reject": false,
+    "context_tokens": 936,
+    "matches": true
+  },
+  {
+    "qid": 1449,
+    "type": "inference_query",
+    "ids": [
+      21,
+      59,
+      295,
+      174,
+      46
+    ],
+    "reject": false,
+    "context_tokens": 694,
+    "matches": true
+  },
+  {
+    "qid": 1460,
+    "type": "inference_query",
+    "ids": [
+      2,
+      520,
+      528,
+      48,
+      301
+    ],
+    "reject": false,
+    "context_tokens": 688,
+    "matches": true
+  },
+  {
+    "qid": 1462,
+    "type": "comparison_query",
+    "ids": [
+      98,
+      271,
+      272,
+      455,
+      365
+    ],
+    "reject": false,
+    "context_tokens": 903,
+    "matches": true
+  },
+  {
+    "qid": 1472,
+    "type": "inference_query",
+    "ids": [
+      464,
+      263,
+      212,
+      516,
+      361
+    ],
+    "reject": false,
+    "context_tokens": 848,
+    "matches": true
+  },
+  {
+    "qid": 1473,
+    "type": "temporal_query",
+    "ids": [
+      534,
+      231,
+      588,
+      105,
+      88
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1478,
+    "type": "comparison_query",
+    "ids": [
+      203,
+      204,
+      88,
+      535,
+      554
+    ],
+    "reject": false,
+    "context_tokens": 464,
+    "matches": true
+  },
+  {
+    "qid": 1479,
+    "type": "null_query",
+    "ids": [
+      532,
+      456,
+      85,
+      125,
+      410
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true,
+    "generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_ids": [
+      532,
+      125,
+      85,
+      410,
+      218
+    ]
+  },
+  {
+    "qid": 1482,
+    "type": "comparison_query",
+    "ids": [
+      51,
+      52,
+      358,
+      582,
+      255
+    ],
+    "reject": false,
+    "context_tokens": 687,
+    "matches": true
+  },
+  {
+    "qid": 1486,
+    "type": "comparison_query",
+    "ids": [
+      10,
+      31,
+      9,
+      30,
+      53
+    ],
+    "reject": false,
+    "context_tokens": 875,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 1023,
+      "completion_tokens": 1,
+      "total_tokens": 1024,
+      "elapsed_ms": 413
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 892,
+      "completion_tokens": 1,
+      "total_tokens": 893,
+      "elapsed_ms": 233
+    },
+    "dense_ids": [
+      10,
+      31,
+      53,
+      9,
+      175
+    ]
+  },
+  {
+    "qid": 1492,
+    "type": "comparison_query",
+    "ids": [
+      341,
+      342,
+      422,
+      244,
+      493
+    ],
+    "reject": false,
+    "context_tokens": 464,
+    "matches": true
+  },
+  {
+    "qid": 1496,
+    "type": "comparison_query",
+    "ids": [
+      252,
+      162,
+      175,
+      418,
+      601
+    ],
+    "reject": false,
+    "context_tokens": 838,
+    "matches": true
+  },
+  {
+    "qid": 1499,
+    "type": "inference_query",
+    "ids": [
+      11,
+      31,
+      9,
+      86,
+      53
+    ],
+    "reject": false,
+    "context_tokens": 878,
+    "matches": true
+  },
+  {
+    "qid": 1506,
+    "type": "null_query",
+    "ids": [
+      410,
+      532,
+      191,
+      216,
+      253
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1508,
+    "type": "inference_query",
+    "ids": [
+      11,
+      31,
+      10,
+      30,
+      175
+    ],
+    "reject": false,
+    "context_tokens": 894,
+    "matches": true
+  },
+  {
+    "qid": 1523,
+    "type": "comparison_query",
+    "ids": [
+      243,
+      242,
+      330,
+      89,
+      370
+    ],
+    "reject": false,
+    "context_tokens": 704,
+    "matches": true
+  },
+  {
+    "qid": 1528,
+    "type": "temporal_query",
+    "ids": [
+      48,
+      47,
+      525,
+      126,
+      54
+    ],
+    "reject": false,
+    "context_tokens": 937,
+    "matches": true
+  },
+  {
+    "qid": 1531,
+    "type": "null_query",
+    "ids": [
+      85,
+      218,
+      49,
+      536,
+      298
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1537,
+    "type": "inference_query",
+    "ids": [
+      11,
+      53,
+      121,
+      9,
+      83
+    ],
+    "reject": false,
+    "context_tokens": 755,
+    "matches": true
+  },
+  {
+    "qid": 1538,
+    "type": "inference_query",
+    "ids": [
+      31,
+      11,
+      175,
+      10,
+      30
+    ],
+    "reject": false,
+    "context_tokens": 1052,
+    "matches": true
+  },
+  {
+    "qid": 1544,
+    "type": "inference_query",
+    "ids": [
+      11,
+      31,
+      30,
+      121,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 947,
+    "matches": true
+  },
+  {
+    "qid": 1555,
+    "type": "inference_query",
+    "ids": [
+      30,
+      175,
+      31,
+      9,
+      374
+    ],
+    "reject": false,
+    "context_tokens": 806,
+    "matches": true
+  },
+  {
+    "qid": 1572,
+    "type": "comparison_query",
+    "ids": [
+      108,
+      110,
+      101,
+      109,
+      366
+    ],
+    "reject": false,
+    "context_tokens": 915,
+    "matches": true
+  },
+  {
+    "qid": 1579,
+    "type": "inference_query",
+    "ids": [
+      33,
+      32,
+      42,
+      237,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 742,
+    "matches": true
+  },
+  {
+    "qid": 1581,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      42,
+      15,
+      237,
+      299
+    ],
+    "reject": false,
+    "context_tokens": 872,
+    "matches": true
+  },
+  {
+    "qid": 1582,
+    "type": "comparison_query",
+    "ids": [
+      359,
+      71,
+      61,
+      368,
+      554
+    ],
+    "reject": false,
+    "context_tokens": 629,
+    "matches": true
+  },
+  {
+    "qid": 1588,
+    "type": "temporal_query",
+    "ids": [
+      52,
+      51,
+      579,
+      255,
+      358
+    ],
+    "reject": false,
+    "context_tokens": 705,
+    "matches": true
+  },
+  {
+    "qid": 1594,
+    "type": "inference_query",
+    "ids": [
+      33,
+      14,
+      11,
+      237,
+      115
+    ],
+    "reject": false,
+    "context_tokens": 880,
+    "matches": true
+  },
+  {
+    "qid": 1595,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      121,
+      30,
+      53,
+      305
+    ],
+    "reject": false,
+    "context_tokens": 990,
+    "matches": true
+  },
+  {
+    "qid": 1599,
+    "type": "inference_query",
+    "ids": [
+      226,
+      30,
+      31,
+      375,
+      10
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1602,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      30,
+      175,
+      86,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 1056,
+    "matches": true,
+    "generation": {
+      "text": "Yes/No. Yes.",
+      "status": "stop",
+      "prompt_tokens": 1220,
+      "completion_tokens": 6,
+      "total_tokens": 1226,
+      "elapsed_ms": 533
+    },
+    "dense_generation": {
+      "text": "Yes/No.",
+      "status": "stop",
+      "prompt_tokens": 952,
+      "completion_tokens": 4,
+      "total_tokens": 956,
+      "elapsed_ms": 423
+    },
+    "dense_ids": [
+      86,
+      31,
+      162,
+      83,
+      53
+    ]
+  },
+  {
+    "qid": 1608,
+    "type": "inference_query",
+    "ids": [
+      33,
+      42,
+      237,
+      15,
+      49
+    ],
+    "reject": false,
+    "context_tokens": 733,
+    "matches": true
+  },
+  {
+    "qid": 1609,
+    "type": "comparison_query",
+    "ids": [
+      177,
+      178,
+      255,
+      539,
+      358
+    ],
+    "reject": false,
+    "context_tokens": 679,
+    "matches": true
+  },
+  {
+    "qid": 1611,
+    "type": "inference_query",
+    "ids": [
+      170,
+      14,
+      287,
+      241,
+      355
+    ],
+    "reject": false,
+    "context_tokens": 680,
+    "matches": true,
+    "generation": {
+      "text": "Apple",
+      "status": "stop",
+      "prompt_tokens": 845,
+      "completion_tokens": 1,
+      "total_tokens": 846,
+      "elapsed_ms": 350
+    },
+    "dense_generation": {
+      "text": "Apple",
+      "status": "stop",
+      "prompt_tokens": 883,
+      "completion_tokens": 1,
+      "total_tokens": 884,
+      "elapsed_ms": 352
+    },
+    "dense_ids": [
+      14,
+      170,
+      15,
+      355,
+      237
+    ]
+  },
+  {
+    "qid": 1614,
+    "type": "inference_query",
+    "ids": [
+      33,
+      32,
+      42,
+      15,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 753,
+    "matches": true
+  },
+  {
+    "qid": 1615,
+    "type": "inference_query",
+    "ids": [
+      536,
+      49,
+      537,
+      11,
+      514
+    ],
+    "reject": false,
+    "context_tokens": 744,
+    "matches": true
+  },
+  {
+    "qid": 1617,
+    "type": "comparison_query",
+    "ids": [
+      359,
+      71,
+      61,
+      368,
+      201
+    ],
+    "reject": false,
+    "context_tokens": 596,
+    "matches": true
+  },
+  {
+    "qid": 1623,
+    "type": "temporal_query",
+    "ids": [
+      140,
+      39,
+      153,
+      25,
+      457
+    ],
+    "reject": false,
+    "context_tokens": 1262,
+    "matches": true
+  },
+  {
+    "qid": 1627,
+    "type": "inference_query",
+    "ids": [
+      10,
+      11,
+      31,
+      226,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 891,
+    "matches": true
+  },
+  {
+    "qid": 1630,
+    "type": "temporal_query",
+    "ids": [
+      60,
+      368,
+      497,
+      201,
+      359
+    ],
+    "reject": false,
+    "context_tokens": 530,
+    "matches": true,
+    "generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 688,
+      "completion_tokens": 2,
+      "total_tokens": 690,
+      "elapsed_ms": 288
+    },
+    "dense_generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 565,
+      "completion_tokens": 2,
+      "total_tokens": 567,
+      "elapsed_ms": 228
+    },
+    "dense_ids": [
+      368,
+      60,
+      71,
+      264,
+      72
+    ]
+  },
+  {
+    "qid": 1636,
+    "type": "comparison_query",
+    "ids": [
+      340,
+      102,
+      483,
+      356,
+      515
+    ],
+    "reject": false,
+    "context_tokens": 636,
+    "matches": true
+  },
+  {
+    "qid": 1645,
+    "type": "temporal_query",
+    "ids": [
+      556,
+      555,
+      325,
+      326,
+      573
+    ],
+    "reject": false,
+    "context_tokens": 664,
+    "matches": true
+  },
+  {
+    "qid": 1653,
+    "type": "inference_query",
+    "ids": [
+      31,
+      86,
+      9,
+      175,
+      53
+    ],
+    "reject": false,
+    "context_tokens": 895,
+    "matches": true
+  },
+  {
+    "qid": 1654,
+    "type": "inference_query",
+    "ids": [
+      30,
+      27,
+      170,
+      31,
+      97
+    ],
+    "reject": false,
+    "context_tokens": 809,
+    "matches": true
+  },
+  {
+    "qid": 1656,
+    "type": "comparison_query",
+    "ids": [
+      234,
+      442,
+      385,
+      248,
+      396
+    ],
+    "reject": false,
+    "context_tokens": 1160,
+    "matches": true
+  },
+  {
+    "qid": 1657,
+    "type": "inference_query",
+    "ids": [
+      11,
+      10,
+      31,
+      30,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 904,
+    "matches": true
+  },
+  {
+    "qid": 1673,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      237,
+      42,
+      15,
+      301
+    ],
+    "reject": false,
+    "context_tokens": 755,
+    "matches": true
+  },
+  {
+    "qid": 1683,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      33,
+      199,
+      248,
+      496
+    ],
+    "reject": false,
+    "context_tokens": 809,
+    "matches": true
+  },
+  {
+    "qid": 1692,
+    "type": "temporal_query",
+    "ids": [
+      332,
+      333,
+      415,
+      11,
+      48
+    ],
+    "reject": false,
+    "context_tokens": 662,
+    "matches": true
+  },
+  {
+    "qid": 1697,
+    "type": "temporal_query",
+    "ids": [
+      72,
+      71,
+      202,
+      432,
+      264
+    ],
+    "reject": false,
+    "context_tokens": 826,
+    "matches": true
+  },
+  {
+    "qid": 1698,
+    "type": "temporal_query",
+    "ids": [
+      176,
+      23,
+      22,
+      132,
+      493
+    ],
+    "reject": false,
+    "context_tokens": 703,
+    "matches": true
+  },
+  {
+    "qid": 1700,
+    "type": "comparison_query",
+    "ids": [
+      29,
+      223,
+      377,
+      468,
+      27
+    ],
+    "reject": false,
+    "context_tokens": 742,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 882,
+      "completion_tokens": 1,
+      "total_tokens": 883,
+      "elapsed_ms": 349
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 870,
+      "completion_tokens": 1,
+      "total_tokens": 871,
+      "elapsed_ms": 347
+    },
+    "dense_ids": [
+      223,
+      377,
+      29,
+      233,
+      468
+    ]
+  },
+  {
+    "qid": 1701,
+    "type": "temporal_query",
+    "ids": [
+      226,
+      11,
+      293,
+      83,
+      121
+    ],
+    "reject": false,
+    "context_tokens": 871,
+    "matches": true
+  },
+  {
+    "qid": 1710,
+    "type": "temporal_query",
+    "ids": [
+      606,
+      77,
+      428,
+      213,
+      235
+    ],
+    "reject": false,
+    "context_tokens": 573,
+    "matches": true
+  },
+  {
+    "qid": 1715,
+    "type": "comparison_query",
+    "ids": [
+      176,
+      22,
+      23,
+      493,
+      538
+    ],
+    "reject": false,
+    "context_tokens": 828,
+    "matches": true
+  },
+  {
+    "qid": 1723,
+    "type": "comparison_query",
+    "ids": [
+      105,
+      534,
+      535,
+      88,
+      41
+    ],
+    "reject": false,
+    "context_tokens": 750,
+    "matches": true
+  },
+  {
+    "qid": 1728,
+    "type": "inference_query",
+    "ids": [
+      226,
+      374,
+      10,
+      30,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 938,
+    "matches": true
+  },
+  {
+    "qid": 1735,
+    "type": "comparison_query",
+    "ids": [
+      405,
+      358,
+      51,
+      33,
+      608
+    ],
+    "reject": false,
+    "context_tokens": 786,
+    "matches": true
+  },
+  {
+    "qid": 1738,
+    "type": "null_query",
+    "ids": [
+      132,
+      180,
+      409,
+      151,
+      133
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1746,
+    "type": "inference_query",
+    "ids": [
+      121,
+      31,
+      11,
+      10,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 722,
+    "matches": true
+  },
+  {
+    "qid": 1749,
+    "type": "temporal_query",
+    "ids": [
+      360,
+      18,
+      36,
+      159,
+      523
+    ],
+    "reject": false,
+    "context_tokens": 727,
+    "matches": true
+  },
+  {
+    "qid": 1750,
+    "type": "comparison_query",
+    "ids": [
+      31,
+      305,
+      175,
+      53,
+      121
+    ],
+    "reject": false,
+    "context_tokens": 749,
+    "matches": true
+  },
+  {
+    "qid": 1754,
+    "type": "comparison_query",
+    "ids": [
+      3,
+      4,
+      311,
+      198,
+      494
+    ],
+    "reject": false,
+    "context_tokens": 571,
+    "matches": true
+  },
+  {
+    "qid": 1756,
+    "type": "inference_query",
+    "ids": [
+      11,
+      30,
+      53,
+      175,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 909,
+    "matches": true,
+    "generation": {
+      "text": "Sam Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 1086,
+      "completion_tokens": 5,
+      "total_tokens": 1091,
+      "elapsed_ms": 746
+    },
+    "dense_generation": {
+      "text": "Alameda",
+      "status": "stop",
+      "prompt_tokens": 1045,
+      "completion_tokens": 2,
+      "total_tokens": 1047,
+      "elapsed_ms": 449
+    },
+    "dense_ids": [
+      53,
+      162,
+      31,
+      86,
+      305
+    ]
+  },
+  {
+    "qid": 1763,
+    "type": "inference_query",
+    "ids": [
+      10,
+      11,
+      226,
+      86,
+      175
+    ],
+    "reject": false,
+    "context_tokens": 973,
+    "matches": true
+  },
+  {
+    "qid": 1765,
+    "type": "comparison_query",
+    "ids": [
+      358,
+      52,
+      51,
+      189,
+      255
+    ],
+    "reject": false,
+    "context_tokens": 673,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 837,
+      "completion_tokens": 1,
+      "total_tokens": 838,
+      "elapsed_ms": 348
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 903,
+      "completion_tokens": 1,
+      "total_tokens": 904,
+      "elapsed_ms": 294
+    },
+    "dense_ids": [
+      358,
+      51,
+      52,
+      255,
+      46
+    ]
+  },
+  {
+    "qid": 1768,
+    "type": "null_query",
+    "ids": [
+      49,
+      536,
+      108,
+      33,
+      75
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1776,
+    "type": "temporal_query",
+    "ids": [
+      570,
+      569,
+      270,
+      562,
+      501
+    ],
+    "reject": false,
+    "context_tokens": 686,
+    "matches": true
+  },
+  {
+    "qid": 1777,
+    "type": "inference_query",
+    "ids": [
+      33,
+      14,
+      237,
+      170,
+      355
+    ],
+    "reject": false,
+    "context_tokens": 782,
+    "matches": true
+  },
+  {
+    "qid": 1781,
+    "type": "comparison_query",
+    "ids": [
+      431,
+      188,
+      90,
+      369,
+      205
+    ],
+    "reject": false,
+    "context_tokens": 876,
+    "matches": true
+  },
+  {
+    "qid": 1791,
+    "type": "temporal_query",
+    "ids": [
+      534,
+      231,
+      588,
+      105,
+      88
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1798,
+    "type": "temporal_query",
+    "ids": [
+      60,
+      368,
+      201,
+      497,
+      61
+    ],
+    "reject": false,
+    "context_tokens": 521,
+    "matches": true,
+    "generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 678,
+      "completion_tokens": 2,
+      "total_tokens": 680,
+      "elapsed_ms": 270
+    },
+    "dense_generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 567,
+      "completion_tokens": 2,
+      "total_tokens": 569,
+      "elapsed_ms": 230
+    },
+    "dense_ids": [
+      368,
+      60,
+      264,
+      71,
+      72
+    ]
+  },
+  {
+    "qid": 1805,
+    "type": "inference_query",
+    "ids": [
+      145,
+      197,
+      198,
+      317,
+      331
+    ],
+    "reject": false,
+    "context_tokens": 356,
+    "matches": true
+  },
+  {
+    "qid": 1808,
+    "type": "temporal_query",
+    "ids": [
+      382,
+      383,
+      94,
+      453,
+      279
+    ],
+    "reject": false,
+    "context_tokens": 598,
+    "matches": true
+  },
+  {
+    "qid": 1809,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      237,
+      42,
+      15,
+      14
+    ],
+    "reject": false,
+    "context_tokens": 815,
+    "matches": true
+  },
+  {
+    "qid": 1813,
+    "type": "inference_query",
+    "ids": [
+      30,
+      226,
+      11,
+      86,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 952,
+    "matches": true
+  },
+  {
+    "qid": 1814,
+    "type": "inference_query",
+    "ids": [
+      170,
+      237,
+      14,
+      299,
+      42
+    ],
+    "reject": false,
+    "context_tokens": 671,
+    "matches": true
+  },
+  {
+    "qid": 1817,
+    "type": "inference_query",
+    "ids": [
+      540,
+      402,
+      48,
+      116,
+      199
+    ],
+    "reject": false,
+    "context_tokens": 646,
+    "matches": true
+  },
+  {
+    "qid": 1823,
+    "type": "inference_query",
+    "ids": [
+      30,
+      86,
+      31,
+      374,
+      175
+    ],
+    "reject": false,
+    "context_tokens": 860,
+    "matches": true
+  },
+  {
+    "qid": 1826,
+    "type": "temporal_query",
+    "ids": [
+      559,
+      128,
+      295,
+      46,
+      21
+    ],
+    "reject": false,
+    "context_tokens": 710,
+    "matches": true
+  },
+  {
+    "qid": 1839,
+    "type": "inference_query",
+    "ids": [
+      332,
+      333,
+      415,
+      27,
+      516
+    ],
+    "reject": false,
+    "context_tokens": 778,
+    "matches": true
+  },
+  {
+    "qid": 1840,
+    "type": "inference_query",
+    "ids": [
+      207,
+      201,
+      61,
+      359,
+      368
+    ],
+    "reject": false,
+    "context_tokens": 585,
+    "matches": true,
+    "generation": {
+      "text": "Cowboys, team props, and point spread betting.",
+      "status": "stop",
+      "prompt_tokens": 748,
+      "completion_tokens": 10,
+      "total_tokens": 758,
+      "elapsed_ms": 369
+    },
+    "dense_generation": {
+      "text": "Cowboys, leader, quarter, total, events, specific events",
+      "status": "stop",
+      "prompt_tokens": 740,
+      "completion_tokens": 12,
+      "total_tokens": 752,
+      "elapsed_ms": 294
+    },
+    "dense_ids": [
+      207,
+      201,
+      359,
+      554,
+      61
+    ]
+  },
+  {
+    "qid": 1846,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      199,
+      33,
+      248,
+      496
+    ],
+    "reject": false,
+    "context_tokens": 806,
+    "matches": true
+  },
+  {
+    "qid": 1857,
+    "type": "comparison_query",
+    "ids": [
+      382,
+      383,
+      94,
+      453,
+      279
+    ],
+    "reject": false,
+    "context_tokens": 638,
+    "matches": true
+  },
+  {
+    "qid": 1862,
+    "type": "comparison_query",
+    "ids": [
+      345,
+      156,
+      124,
+      508,
+      518
+    ],
+    "reject": false,
+    "context_tokens": 842,
+    "matches": true
+  },
+  {
+    "qid": 1871,
+    "type": "comparison_query",
+    "ids": [
+      253,
+      252,
+      418,
+      601,
+      111
+    ],
+    "reject": false,
+    "context_tokens": 734,
+    "matches": true
+  },
+  {
+    "qid": 1878,
+    "type": "null_query",
+    "ids": [
+      316,
+      322,
+      536,
+      108,
+      49
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1880,
+    "type": "comparison_query",
+    "ids": [
+      91,
+      104,
+      222,
+      116,
+      26
+    ],
+    "reject": false,
+    "context_tokens": 555,
+    "matches": true
+  },
+  {
+    "qid": 1885,
+    "type": "comparison_query",
+    "ids": [
+      15,
+      33,
+      127,
+      42,
+      299
+    ],
+    "reject": false,
+    "context_tokens": 817,
+    "matches": true
+  },
+  {
+    "qid": 1886,
+    "type": "inference_query",
+    "ids": [
+      14,
+      115,
+      33,
+      237,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 827,
+    "matches": true
+  },
+  {
+    "qid": 1889,
+    "type": "comparison_query",
+    "ids": [
+      450,
+      104,
+      222,
+      91,
+      404
+    ],
+    "reject": false,
+    "context_tokens": 537,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 673,
+      "completion_tokens": 1,
+      "total_tokens": 674,
+      "elapsed_ms": 269
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 745,
+      "completion_tokens": 1,
+      "total_tokens": 746,
+      "elapsed_ms": 293
+    },
+    "dense_ids": [
+      104,
+      222,
+      91,
+      576,
+      90
+    ]
+  },
+  {
+    "qid": 1897,
+    "type": "inference_query",
+    "ids": [
+      492,
+      493,
+      407,
+      168,
+      23
+    ],
+    "reject": false,
+    "context_tokens": 909,
+    "matches": true
+  },
+  {
+    "qid": 1907,
+    "type": "inference_query",
+    "ids": [
+      33,
+      237,
+      11,
+      42,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 677,
+    "matches": true
+  },
+  {
+    "qid": 1910,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      11,
+      15,
+      237,
+      42
+    ],
+    "reject": false,
+    "context_tokens": 691,
+    "matches": true,
+    "generation": {
+      "text": "Inconsistent",
+      "status": "stop",
+      "prompt_tokens": 896,
+      "completion_tokens": 2,
+      "total_tokens": 898,
+      "elapsed_ms": 388
+    },
+    "dense_generation": {
+      "text": "Inconsistent",
+      "status": "stop",
+      "prompt_tokens": 928,
+      "completion_tokens": 2,
+      "total_tokens": 930,
+      "elapsed_ms": 327
+    },
+    "dense_ids": [
+      33,
+      237,
+      15,
+      514,
+      98
+    ]
+  },
+  {
+    "qid": 1921,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      15,
+      237,
+      42,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 788,
+    "matches": true
+  },
+  {
+    "qid": 1928,
+    "type": "null_query",
+    "ids": [
+      410,
+      182,
+      298,
+      532,
+      336
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 1931,
+    "type": "comparison_query",
+    "ids": [
+      42,
+      33,
+      15,
+      237,
+      355
+    ],
+    "reject": false,
+    "context_tokens": 751,
+    "matches": true
+  },
+  {
+    "qid": 1932,
+    "type": "inference_query",
+    "ids": [
+      27,
+      332,
+      181,
+      598,
+      415
+    ],
+    "reject": false,
+    "context_tokens": 762,
+    "matches": true
+  },
+  {
+    "qid": 1939,
+    "type": "inference_query",
+    "ids": [
+      116,
+      595,
+      404,
+      26,
+      235
+    ],
+    "reject": false,
+    "context_tokens": 630,
+    "matches": true
+  },
+  {
+    "qid": 1947,
+    "type": "inference_query",
+    "ids": [
+      226,
+      530,
+      9,
+      10,
+      11
+    ],
+    "reject": false,
+    "context_tokens": 785,
+    "matches": true
+  },
+  {
+    "qid": 1955,
+    "type": "inference_query",
+    "ids": [
+      126,
+      170,
+      15,
+      33,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 787,
+    "matches": true
+  },
+  {
+    "qid": 1958,
+    "type": "comparison_query",
+    "ids": [
+      31,
+      53,
+      305,
+      86,
+      175
+    ],
+    "reject": false,
+    "context_tokens": 851,
+    "matches": true
+  },
+  {
+    "qid": 1963,
+    "type": "temporal_query",
+    "ids": [
+      9,
+      305,
+      11,
+      30,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 937,
+    "matches": true
+  },
+  {
+    "qid": 1965,
+    "type": "comparison_query",
+    "ids": [
+      503,
+      111,
+      479,
+      112,
+      321
+    ],
+    "reject": false,
+    "context_tokens": 767,
+    "matches": true
+  },
+  {
+    "qid": 1967,
+    "type": "inference_query",
+    "ids": [
+      62,
+      368,
+      61,
+      497,
+      359
+    ],
+    "reject": false,
+    "context_tokens": 543,
+    "matches": true
+  },
+  {
+    "qid": 1969,
+    "type": "temporal_query",
+    "ids": [
+      534,
+      88,
+      105,
+      535,
+      41
+    ],
+    "reject": false,
+    "context_tokens": 755,
+    "matches": true
+  },
+  {
+    "qid": 1973,
+    "type": "temporal_query",
+    "ids": [
+      72,
+      71,
+      202,
+      432,
+      207
+    ],
+    "reject": false,
+    "context_tokens": 845,
+    "matches": true
+  },
+  {
+    "qid": 1986,
+    "type": "temporal_query",
+    "ids": [
+      9,
+      305,
+      11,
+      30,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 971,
+    "matches": true
+  },
+  {
+    "qid": 1988,
+    "type": "comparison_query",
+    "ids": [
+      3,
+      4,
+      198,
+      439,
+      311
+    ],
+    "reject": false,
+    "context_tokens": 699,
+    "matches": true
+  },
+  {
+    "qid": 1995,
+    "type": "comparison_query",
+    "ids": [
+      160,
+      161,
+      268,
+      528,
+      365
+    ],
+    "reject": false,
+    "context_tokens": 799,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 957,
+      "completion_tokens": 1,
+      "total_tokens": 958,
+      "elapsed_ms": 373
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 1040,
+      "completion_tokens": 1,
+      "total_tokens": 1041,
+      "elapsed_ms": 356
+    },
+    "dense_ids": [
+      160,
+      272,
+      161,
+      420,
+      98
+    ]
+  },
+  {
+    "qid": 2002,
+    "type": "temporal_query",
+    "ids": [
+      332,
+      333,
+      415,
+      48,
+      11
+    ],
+    "reject": false,
+    "context_tokens": 662,
+    "matches": true
+  },
+  {
+    "qid": 2003,
+    "type": "temporal_query",
+    "ids": [
+      403,
+      574,
+      584,
+      354,
+      308
+    ],
+    "reject": false,
+    "context_tokens": 589,
+    "matches": true
+  },
+  {
+    "qid": 2005,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      248,
+      15,
+      237,
+      42
+    ],
+    "reject": false,
+    "context_tokens": 836,
+    "matches": true
+  },
+  {
+    "qid": 2011,
+    "type": "temporal_query",
+    "ids": [
+      257,
+      295,
+      46,
+      45,
+      128
+    ],
+    "reject": false,
+    "context_tokens": 675,
+    "matches": true
+  },
+  {
+    "qid": 2016,
+    "type": "comparison_query",
+    "ids": [
+      320,
+      576,
+      112,
+      520,
+      600
+    ],
+    "reject": false,
+    "context_tokens": 559,
+    "matches": true
+  },
+  {
+    "qid": 2023,
+    "type": "inference_query",
+    "ids": [
+      10,
+      31,
+      11,
+      30,
+      9
+    ],
+    "reject": false,
+    "context_tokens": 794,
+    "matches": true
+  },
+  {
+    "qid": 2024,
+    "type": "inference_query",
+    "ids": [
+      33,
+      42,
+      15,
+      237,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 849,
+    "matches": true
+  },
+  {
+    "qid": 2030,
+    "type": "temporal_query",
+    "ids": [
+      534,
+      88,
+      105,
+      535,
+      41
+    ],
+    "reject": false,
+    "context_tokens": 755,
+    "matches": true
+  },
+  {
+    "qid": 2034,
+    "type": "temporal_query",
+    "ids": [
+      570,
+      569,
+      270,
+      501,
+      191
+    ],
+    "reject": false,
+    "context_tokens": 702,
+    "matches": true
+  },
+  {
+    "qid": 2041,
+    "type": "inference_query",
+    "ids": [
+      30,
+      11,
+      175,
+      121,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 987,
+    "matches": true
+  },
+  {
+    "qid": 2042,
+    "type": "temporal_query",
+    "ids": [
+      112,
+      479,
+      503,
+      28,
+      87
+    ],
+    "reject": false,
+    "context_tokens": 816,
+    "matches": true
+  },
+  {
+    "qid": 2043,
+    "type": "temporal_query",
+    "ids": [
+      381,
+      48,
+      455,
+      525,
+      271
+    ],
+    "reject": false,
+    "context_tokens": 1020,
+    "matches": true
+  },
+  {
+    "qid": 2051,
+    "type": "comparison_query",
+    "ids": [
+      151,
+      352,
+      370,
+      93,
+      277
+    ],
+    "reject": false,
+    "context_tokens": 705,
+    "matches": true
+  },
+  {
+    "qid": 2060,
+    "type": "temporal_query",
+    "ids": [
+      264,
+      201,
+      60,
+      72,
+      497
+    ],
+    "reject": false,
+    "context_tokens": 436,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 589,
+      "completion_tokens": 1,
+      "total_tokens": 590,
+      "elapsed_ms": 239
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 564,
+      "completion_tokens": 1,
+      "total_tokens": 565,
+      "elapsed_ms": 176
+    },
+    "dense_ids": [
+      264,
+      201,
+      207,
+      497,
+      368
+    ]
+  },
+  {
+    "qid": 2061,
+    "type": "comparison_query",
+    "ids": [
+      341,
+      342,
+      244,
+      407,
+      493
+    ],
+    "reject": false,
+    "context_tokens": 559,
+    "matches": true
+  },
+  {
+    "qid": 2067,
+    "type": "null_query",
+    "ids": [
+      108,
+      536,
+      526,
+      400,
+      180
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true,
+    "generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_ids": [
+      334,
+      156,
+      581,
+      116,
+      181
+    ]
+  },
+  {
+    "qid": 2068,
+    "type": "comparison_query",
+    "ids": [
+      467,
+      466,
+      390,
+      309,
+      66
+    ],
+    "reject": false,
+    "context_tokens": 716,
+    "matches": true
+  },
+  {
+    "qid": 2074,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      32,
+      42,
+      237,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 862,
+    "matches": true
+  },
+  {
+    "qid": 2078,
+    "type": "inference_query",
+    "ids": [
+      10,
+      31,
+      30,
+      9,
+      11
+    ],
+    "reject": false,
+    "context_tokens": 765,
+    "matches": true,
+    "generation": {
+      "text": "Sam Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 906,
+      "completion_tokens": 5,
+      "total_tokens": 911,
+      "elapsed_ms": 392
+    },
+    "dense_generation": {
+      "text": "Sam Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 941,
+      "completion_tokens": 5,
+      "total_tokens": 946,
+      "elapsed_ms": 398
+    },
+    "dense_ids": [
+      86,
+      31,
+      175,
+      10,
+      374
+    ]
+  },
+  {
+    "qid": 2092,
+    "type": "comparison_query",
+    "ids": [
+      33,
+      32,
+      15,
+      42,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 801,
+    "matches": true
+  },
+  {
+    "qid": 2094,
+    "type": "inference_query",
+    "ids": [
+      11,
+      9,
+      31,
+      53,
+      175
+    ],
+    "reject": false,
+    "context_tokens": 927,
+    "matches": true
+  },
+  {
+    "qid": 2105,
+    "type": "inference_query",
+    "ids": [
+      33,
+      127,
+      14,
+      115,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 792,
+    "matches": true,
+    "generation": {
+      "text": "Spotify",
+      "status": "stop",
+      "prompt_tokens": 968,
+      "completion_tokens": 2,
+      "total_tokens": 970,
+      "elapsed_ms": 398
+    },
+    "dense_generation": {
+      "text": "DuckDuckGo",
+      "status": "stop",
+      "prompt_tokens": 921,
+      "completion_tokens": 5,
+      "total_tokens": 926,
+      "elapsed_ms": 333
+    },
+    "dense_ids": [
+      33,
+      15,
+      301,
+      237,
+      115
+    ]
+  },
+  {
+    "qid": 2106,
+    "type": "inference_query",
+    "ids": [
+      33,
+      355,
+      32,
+      115,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 976,
+    "matches": true
+  },
+  {
+    "qid": 2109,
+    "type": "comparison_query",
+    "ids": [
+      265,
+      266,
+      468,
+      140,
+      256
+    ],
+    "reject": false,
+    "context_tokens": 799,
+    "matches": true
+  },
+  {
+    "qid": 2110,
+    "type": "temporal_query",
+    "ids": [
+      9,
+      11,
+      86,
+      10,
+      30
+    ],
+    "reject": false,
+    "context_tokens": 813,
+    "matches": true
+  },
+  {
+    "qid": 2118,
+    "type": "inference_query",
+    "ids": [
+      226,
+      11,
+      53,
+      9,
+      121
+    ],
+    "reject": false,
+    "context_tokens": 879,
+    "matches": true,
+    "generation": {
+      "text": "Nishad Singh",
+      "status": "stop",
+      "prompt_tokens": 1057,
+      "completion_tokens": 4,
+      "total_tokens": 1061,
+      "elapsed_ms": 447
+    },
+    "dense_generation": {
+      "text": "Nishad Singh",
+      "status": "stop",
+      "prompt_tokens": 1018,
+      "completion_tokens": 4,
+      "total_tokens": 1022,
+      "elapsed_ms": 355
+    },
+    "dense_ids": [
+      226,
+      175,
+      10,
+      9,
+      121
+    ]
+  },
+  {
+    "qid": 2122,
+    "type": "inference_query",
+    "ids": [
+      33,
+      237,
+      48,
+      15,
+      42
+    ],
+    "reject": false,
+    "context_tokens": 691,
+    "matches": true
+  },
+  {
+    "qid": 2141,
+    "type": "comparison_query",
+    "ids": [
+      469,
+      468,
+      272,
+      248,
+      11
+    ],
+    "reject": false,
+    "context_tokens": 943,
+    "matches": true
+  },
+  {
+    "qid": 2142,
+    "type": "inference_query",
+    "ids": [
+      127,
+      42,
+      33,
+      170,
+      237
+    ],
+    "reject": false,
+    "context_tokens": 799,
+    "matches": true
+  },
+  {
+    "qid": 2143,
+    "type": "comparison_query",
+    "ids": [
+      31,
+      11,
+      30,
+      9,
+      226
+    ],
+    "reject": false,
+    "context_tokens": 979,
+    "matches": true
+  },
+  {
+    "qid": 2145,
+    "type": "null_query",
+    "ids": [
+      536,
+      48,
+      33,
+      237,
+      11
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2147,
+    "type": "inference_query",
+    "ids": [
+      534,
+      535,
+      88,
+      105,
+      203
+    ],
+    "reject": false,
+    "context_tokens": 726,
+    "matches": true
+  },
+  {
+    "qid": 2148,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      14,
+      237,
+      299,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 809,
+    "matches": true
+  },
+  {
+    "qid": 2152,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      42,
+      170,
+      237,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 733,
+    "matches": true
+  },
+  {
+    "qid": 2153,
+    "type": "comparison_query",
+    "ids": [
+      492,
+      493,
+      407,
+      244,
+      168
+    ],
+    "reject": false,
+    "context_tokens": 694,
+    "matches": true
+  },
+  {
+    "qid": 2154,
+    "type": "null_query",
+    "ids": [
+      536,
+      410,
+      108,
+      263,
+      49
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2155,
+    "type": "temporal_query",
+    "ids": [
+      382,
+      383,
+      453,
+      94,
+      279
+    ],
+    "reject": false,
+    "context_tokens": 577,
+    "matches": true
+  },
+  {
+    "qid": 2165,
+    "type": "inference_query",
+    "ids": [
+      332,
+      181,
+      333,
+      516,
+      415
+    ],
+    "reject": false,
+    "context_tokens": 891,
+    "matches": true
+  },
+  {
+    "qid": 2170,
+    "type": "comparison_query",
+    "ids": [
+      151,
+      352,
+      370,
+      184,
+      206
+    ],
+    "reject": false,
+    "context_tokens": 762,
+    "matches": true
+  },
+  {
+    "qid": 2173,
+    "type": "inference_query",
+    "ids": [
+      33,
+      14,
+      237,
+      15,
+      115
+    ],
+    "reject": false,
+    "context_tokens": 829,
+    "matches": true
+  },
+  {
+    "qid": 2175,
+    "type": "inference_query",
+    "ids": [
+      11,
+      31,
+      30,
+      10,
+      175
+    ],
+    "reject": false,
+    "context_tokens": 879,
+    "matches": true
+  },
+  {
+    "qid": 2180,
+    "type": "comparison_query",
+    "ids": [
+      176,
+      22,
+      23,
+      493,
+      538
+    ],
+    "reject": false,
+    "context_tokens": 829,
+    "matches": true
+  },
+  {
+    "qid": 2183,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      42,
+      170,
+      237,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 733,
+    "matches": true
+  },
+  {
+    "qid": 2189,
+    "type": "temporal_query",
+    "ids": [
+      37,
+      34,
+      198,
+      489,
+      317
+    ],
+    "reject": false,
+    "context_tokens": 546,
+    "matches": true
+  },
+  {
+    "qid": 2194,
+    "type": "inference_query",
+    "ids": [
+      31,
+      53,
+      10,
+      374,
+      305
+    ],
+    "reject": false,
+    "context_tokens": 775,
+    "matches": true
+  },
+  {
+    "qid": 2199,
+    "type": "inference_query",
+    "ids": [
+      11,
+      10,
+      31,
+      9,
+      30
+    ],
+    "reject": false,
+    "context_tokens": 750,
+    "matches": true
+  },
+  {
+    "qid": 2202,
+    "type": "inference_query",
+    "ids": [
+      11,
+      83,
+      9,
+      53,
+      30
+    ],
+    "reject": false,
+    "context_tokens": 923,
+    "matches": true
+  },
+  {
+    "qid": 2210,
+    "type": "comparison_query",
+    "ids": [
+      108,
+      110,
+      101,
+      109,
+      554
+    ],
+    "reject": false,
+    "context_tokens": 825,
+    "matches": true,
+    "generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 993,
+      "completion_tokens": 2,
+      "total_tokens": 995,
+      "elapsed_ms": 407
+    },
+    "dense_generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 1049,
+      "completion_tokens": 2,
+      "total_tokens": 1051,
+      "elapsed_ms": 359
+    },
+    "dense_ids": [
+      108,
+      445,
+      366,
+      344,
+      13
+    ]
+  },
+  {
+    "qid": 2220,
+    "type": "comparison_query",
+    "ids": [
+      11,
+      31,
+      30,
+      9,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 887,
+    "matches": true
+  },
+  {
+    "qid": 2225,
+    "type": "inference_query",
+    "ids": [
+      33,
+      170,
+      15,
+      237,
+      115
+    ],
+    "reject": false,
+    "context_tokens": 787,
+    "matches": true
+  },
+  {
+    "qid": 2236,
+    "type": "inference_query",
+    "ids": [
+      10,
+      11,
+      9,
+      30,
+      31
+    ],
+    "reject": false,
+    "context_tokens": 845,
+    "matches": true
+  },
+  {
+    "qid": 2241,
+    "type": "null_query",
+    "ids": [
+      539,
+      191,
+      415,
+      170,
+      49
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2244,
+    "type": "temporal_query",
+    "ids": [
+      559,
+      128,
+      295,
+      46,
+      21
+    ],
+    "reject": false,
+    "context_tokens": 722,
+    "matches": true
+  },
+  {
+    "qid": 2252,
+    "type": "comparison_query",
+    "ids": [
+      390,
+      391,
+      309,
+      467,
+      466
+    ],
+    "reject": false,
+    "context_tokens": 716,
+    "matches": true
+  },
+  {
+    "qid": 2253,
+    "type": "comparison_query",
+    "ids": [
+      62,
+      359,
+      60,
+      61,
+      368
+    ],
+    "reject": false,
+    "context_tokens": 525,
+    "matches": true
+  },
+  {
+    "qid": 2259,
+    "type": "comparison_query",
+    "ids": [
+      62,
+      264,
+      60,
+      497,
+      368
+    ],
+    "reject": false,
+    "context_tokens": 429,
+    "matches": true
+  },
+  {
+    "qid": 2270,
+    "type": "comparison_query",
+    "ids": [
+      153,
+      24,
+      361,
+      25,
+      335
+    ],
+    "reject": false,
+    "context_tokens": 997,
+    "matches": true
+  },
+  {
+    "qid": 2276,
+    "type": "comparison_query",
+    "ids": [
+      129,
+      41,
+      554,
+      315,
+      204
+    ],
+    "reject": false,
+    "context_tokens": 641,
+    "matches": true
+  },
+  {
+    "qid": 2280,
+    "type": "inference_query",
+    "ids": [
+      226,
+      11,
+      375,
+      31,
+      305
+    ],
+    "reject": false,
+    "context_tokens": 915,
+    "matches": true
+  },
+  {
+    "qid": 2281,
+    "type": "temporal_query",
+    "ids": [
+      37,
+      34,
+      198,
+      311,
+      317
+    ],
+    "reject": false,
+    "context_tokens": 481,
+    "matches": true
+  },
+  {
+    "qid": 2286,
+    "type": "comparison_query",
+    "ids": [
+      48,
+      116,
+      415,
+      54,
+      333
+    ],
+    "reject": false,
+    "context_tokens": 705,
+    "matches": true
+  },
+  {
+    "qid": 2288,
+    "type": "null_query",
+    "ids": [
+      27,
+      49,
+      332,
+      316,
+      511
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2298,
+    "type": "comparison_query",
+    "ids": [
+      170,
+      33,
+      42,
+      355,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 795,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 940,
+      "completion_tokens": 1,
+      "total_tokens": 941,
+      "elapsed_ms": 361
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 962,
+      "completion_tokens": 1,
+      "total_tokens": 963,
+      "elapsed_ms": 394
+    },
+    "dense_ids": [
+      33,
+      170,
+      299,
+      15,
+      42
+    ]
+  },
+  {
+    "qid": 2300,
+    "type": "null_query",
+    "ids": [
+      78,
+      313,
+      336,
+      316,
+      328
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2303,
+    "type": "comparison_query",
+    "ids": [
+      48,
+      47,
+      525,
+      126,
+      99
+    ],
+    "reject": false,
+    "context_tokens": 1013,
+    "matches": true
+  },
+  {
+    "qid": 2308,
+    "type": "inference_query",
+    "ids": [
+      237,
+      33,
+      14,
+      299,
+      170
+    ],
+    "reject": false,
+    "context_tokens": 701,
+    "matches": true
+  },
+  {
+    "qid": 2311,
+    "type": "comparison_query",
+    "ids": [
+      37,
+      494,
+      317,
+      198,
+      34
+    ],
+    "reject": false,
+    "context_tokens": 315,
+    "matches": true
+  },
+  {
+    "qid": 2313,
+    "type": "null_query",
+    "ids": [
+      49,
+      338,
+      536,
+      33,
+      485
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2314,
+    "type": "inference_query",
+    "ids": [
+      31,
+      53,
+      175,
+      30,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 727,
+    "matches": true
+  },
+  {
+    "qid": 2315,
+    "type": "inference_query",
+    "ids": [
+      49,
+      536,
+      337,
+      11,
+      537
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2316,
+    "type": "inference_query",
+    "ids": [
+      123,
+      213,
+      533,
+      16,
+      122
+    ],
+    "reject": false,
+    "context_tokens": 572,
+    "matches": true
+  },
+  {
+    "qid": 2319,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      15,
+      237,
+      42,
+      301
+    ],
+    "reject": false,
+    "context_tokens": 710,
+    "matches": true
+  },
+  {
+    "qid": 2324,
+    "type": "temporal_query",
+    "ids": [
+      257,
+      295,
+      46,
+      45,
+      128
+    ],
+    "reject": false,
+    "context_tokens": 651,
+    "matches": true
+  },
+  {
+    "qid": 2328,
+    "type": "inference_query",
+    "ids": [
+      11,
+      10,
+      53,
+      9,
+      175
+    ],
+    "reject": false,
+    "context_tokens": 811,
+    "matches": true,
+    "generation": {
+      "text": "Gary Wang",
+      "status": "stop",
+      "prompt_tokens": 968,
+      "completion_tokens": 2,
+      "total_tokens": 970,
+      "elapsed_ms": 391
+    },
+    "dense_generation": {
+      "text": "Sam Bankman-Fried",
+      "status": "stop",
+      "prompt_tokens": 909,
+      "completion_tokens": 5,
+      "total_tokens": 914,
+      "elapsed_ms": 393
+    },
+    "dense_ids": [
+      10,
+      121,
+      175,
+      53,
+      83
+    ]
+  },
+  {
+    "qid": 2335,
+    "type": "inference_query",
+    "ids": [
+      9,
+      31,
+      11,
+      175,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 977,
+    "matches": true
+  },
+  {
+    "qid": 2339,
+    "type": "temporal_query",
+    "ids": [
+      492,
+      493,
+      407,
+      168,
+      23
+    ],
+    "reject": false,
+    "context_tokens": 881,
+    "matches": true
+  },
+  {
+    "qid": 2344,
+    "type": "comparison_query",
+    "ids": [
+      48,
+      47,
+      525,
+      126,
+      99
+    ],
+    "reject": false,
+    "context_tokens": 1036,
+    "matches": true
+  },
+  {
+    "qid": 2353,
+    "type": "null_query",
+    "ids": [
+      139,
+      322,
+      325,
+      460,
+      459
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2355,
+    "type": "inference_query",
+    "ids": [
+      105,
+      534,
+      535,
+      167,
+      157
+    ],
+    "reject": false,
+    "context_tokens": 736,
+    "matches": true
+  },
+  {
+    "qid": 2371,
+    "type": "temporal_query",
+    "ids": [
+      45,
+      3,
+      46,
+      21,
+      295
+    ],
+    "reject": false,
+    "context_tokens": 695,
+    "matches": true
+  },
+  {
+    "qid": 2378,
+    "type": "comparison_query",
+    "ids": [
+      48,
+      47,
+      525,
+      564,
+      126
+    ],
+    "reject": false,
+    "context_tokens": 929,
+    "matches": true
+  },
+  {
+    "qid": 2382,
+    "type": "temporal_query",
+    "ids": [
+      405,
+      358,
+      51,
+      33,
+      52
+    ],
+    "reject": false,
+    "context_tokens": 694,
+    "matches": true
+  },
+  {
+    "qid": 2384,
+    "type": "inference_query",
+    "ids": [
+      11,
+      31,
+      53,
+      9,
+      10
+    ],
+    "reject": false,
+    "context_tokens": 794,
+    "matches": true
+  },
+  {
+    "qid": 2386,
+    "type": "null_query",
+    "ids": [
+      257,
+      108,
+      214,
+      30,
+      76
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2387,
+    "type": "comparison_query",
+    "ids": [
+      37,
+      317,
+      494,
+      34,
+      198
+    ],
+    "reject": false,
+    "context_tokens": 315,
+    "matches": true
+  },
+  {
+    "qid": 2390,
+    "type": "inference_query",
+    "ids": [
+      331,
+      276,
+      553,
+      197,
+      146
+    ],
+    "reject": false,
+    "context_tokens": 483,
+    "matches": true
+  },
+  {
+    "qid": 2393,
+    "type": "temporal_query",
+    "ids": [
+      11,
+      226,
+      121,
+      175,
+      53
+    ],
+    "reject": false,
+    "context_tokens": 911,
+    "matches": true
+  },
+  {
+    "qid": 2410,
+    "type": "temporal_query",
+    "ids": [
+      32,
+      33,
+      237,
+      42,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 798,
+    "matches": true
+  },
+  {
+    "qid": 2412,
+    "type": "inference_query",
+    "ids": [
+      27,
+      332,
+      48,
+      333,
+      47
+    ],
+    "reject": false,
+    "context_tokens": 862,
+    "matches": true
+  },
+  {
+    "qid": 2417,
+    "type": "inference_query",
+    "ids": [
+      584,
+      2,
+      0,
+      520,
+      235
+    ],
+    "reject": false,
+    "context_tokens": 586,
+    "matches": true
+  },
+  {
+    "qid": 2418,
+    "type": "comparison_query",
+    "ids": [
+      31,
+      121,
+      53,
+      175,
+      305
+    ],
+    "reject": false,
+    "context_tokens": 725,
+    "matches": true
+  },
+  {
+    "qid": 2420,
+    "type": "temporal_query",
+    "ids": [
+      126,
+      334,
+      48,
+      47,
+      248
+    ],
+    "reject": false,
+    "context_tokens": 771,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 909,
+      "completion_tokens": 1,
+      "total_tokens": 910,
+      "elapsed_ms": 360
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 965,
+      "completion_tokens": 1,
+      "total_tokens": 966,
+      "elapsed_ms": 397
+    },
+    "dense_ids": [
+      47,
+      126,
+      48,
+      334,
+      38
+    ]
+  },
+  {
+    "qid": 2421,
+    "type": "inference_query",
+    "ids": [
+      33,
+      14,
+      334,
+      237,
+      15
+    ],
+    "reject": false,
+    "context_tokens": 714,
+    "matches": true
+  },
+  {
+    "qid": 2429,
+    "type": "inference_query",
+    "ids": [
+      39,
+      140,
+      153,
+      25,
+      396
+    ],
+    "reject": false,
+    "context_tokens": 998,
+    "matches": true
+  },
+  {
+    "qid": 2431,
+    "type": "temporal_query",
+    "ids": [
+      341,
+      342,
+      535,
+      422,
+      437
+    ],
+    "reject": false,
+    "context_tokens": 553,
+    "matches": true
+  },
+  {
+    "qid": 2434,
+    "type": "inference_query",
+    "ids": [
+      31,
+      11,
+      9,
+      175,
+      86
+    ],
+    "reject": false,
+    "context_tokens": 952,
+    "matches": true
+  },
+  {
+    "qid": 2448,
+    "type": "comparison_query",
+    "ids": [
+      71,
+      72,
+      202,
+      432,
+      62
+    ],
+    "reject": false,
+    "context_tokens": 805,
+    "matches": true
+  },
+  {
+    "qid": 2450,
+    "type": "null_query",
+    "ids": [
+      127,
+      539,
+      99,
+      607,
+      115
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true,
+    "generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_generation": {
+      "text": "Недостаточно данных",
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "elapsed_ms": 0,
+      "status": "skipped"
+    },
+    "dense_ids": [
+      127,
+      115,
+      607,
+      334,
+      508
+    ]
+  },
+  {
+    "qid": 2453,
+    "type": "null_query",
+    "ids": [
+      440,
+      484,
+      132,
+      244,
+      409
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2454,
+    "type": "comparison_query",
+    "ids": [
+      453,
+      501,
+      569,
+      570,
+      392
+    ],
+    "reject": false,
+    "context_tokens": 723,
+    "matches": true
+  },
+  {
+    "qid": 2461,
+    "type": "temporal_query",
+    "ids": [
+      23,
+      176,
+      22,
+      493,
+      406
+    ],
+    "reject": false,
+    "context_tokens": 838,
+    "matches": true
+  },
+  {
+    "qid": 2500,
+    "type": "temporal_query",
+    "ids": [
+      187,
+      571,
+      546,
+      204,
+      129
+    ],
+    "reject": false,
+    "context_tokens": 542,
+    "matches": true
+  },
+  {
+    "qid": 2509,
+    "type": "temporal_query",
+    "ids": [
+      564,
+      38,
+      525,
+      248,
+      164
+    ],
+    "reject": false,
+    "context_tokens": 1255,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 1420,
+      "completion_tokens": 1,
+      "total_tokens": 1421,
+      "elapsed_ms": 598
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 1213,
+      "completion_tokens": 1,
+      "total_tokens": 1214,
+      "elapsed_ms": 515
+    },
+    "dense_ids": [
+      525,
+      564,
+      365,
+      248,
+      38
+    ]
+  },
+  {
+    "qid": 2512,
+    "type": "inference_query",
+    "ids": [
+      27,
+      332,
+      415,
+      333,
+      516
+    ],
+    "reject": false,
+    "context_tokens": 878,
+    "matches": true
+  },
+  {
+    "qid": 2523,
+    "type": "null_query",
+    "ids": [
+      400,
+      284,
+      108,
+      8,
+      322
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2525,
+    "type": "comparison_query",
+    "ids": [
+      36,
+      18,
+      159,
+      360,
+      358
+    ],
+    "reject": false,
+    "context_tokens": 685,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 845,
+      "completion_tokens": 1,
+      "total_tokens": 846,
+      "elapsed_ms": 342
+    },
+    "dense_generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 845,
+      "completion_tokens": 1,
+      "total_tokens": 846,
+      "elapsed_ms": 249
+    },
+    "dense_ids": [
+      36,
+      18,
+      360,
+      159,
+      358
+    ]
+  },
+  {
+    "qid": 2529,
+    "type": "temporal_query",
+    "ids": [
+      33,
+      14,
+      170,
+      126,
+      248
+    ],
+    "reject": false,
+    "context_tokens": 812,
+    "matches": true,
+    "generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 993,
+      "completion_tokens": 2,
+      "total_tokens": 995,
+      "elapsed_ms": 417
+    },
+    "dense_generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 1041,
+      "completion_tokens": 2,
+      "total_tokens": 1043,
+      "elapsed_ms": 303
+    },
+    "dense_ids": [
+      33,
+      14,
+      237,
+      15,
+      299
+    ]
+  },
+  {
+    "qid": 2540,
+    "type": "comparison_query",
+    "ids": [
+      95,
+      94,
+      46,
+      563,
+      397
+    ],
+    "reject": false,
+    "context_tokens": 899,
+    "matches": true
+  },
+  {
+    "qid": 2546,
+    "type": "null_query",
+    "ids": [
+      49,
+      536,
+      162,
+      108,
+      75
+    ],
+    "reject": true,
+    "context_tokens": 0,
+    "matches": true
+  },
+  {
+    "qid": 2548,
+    "type": "inference_query",
+    "ids": [
+      72,
+      71,
+      432,
+      202,
+      589
+    ],
+    "reject": false,
+    "context_tokens": 835,
+    "matches": true,
+    "generation": {
+      "text": "BetMGM",
+      "status": "stop",
+      "prompt_tokens": 1039,
+      "completion_tokens": 3,
+      "total_tokens": 1042,
+      "elapsed_ms": 461
+    },
+    "dense_generation": {
+      "text": "BetMGM",
+      "status": "stop",
+      "prompt_tokens": 1040,
+      "completion_tokens": 3,
+      "total_tokens": 1043,
+      "elapsed_ms": 104
+    },
+    "dense_ids": [
+      72,
+      71,
+      432,
+      202,
+      207
+    ]
+  },
+  {
+    "qid": 2550,
+    "type": "comparison_query",
+    "ids": [
+      39,
+      153,
+      140,
+      24,
+      457
+    ],
+    "reject": false,
+    "context_tokens": 1091,
+    "matches": true,
+    "generation": {
+      "text": "Yes",
+      "status": "stop",
+      "prompt_tokens": 1241,
+      "completion_tokens": 1,
+      "total_tokens": 1242,
+      "elapsed_ms": 560
+    },
+    "dense_generation": {
+      "text": "No.",
+      "status": "stop",
+      "prompt_tokens": 1145,
+      "completion_tokens": 2,
+      "total_tokens": 1147,
+      "elapsed_ms": 535
+    },
+    "dense_ids": [
+      153,
+      140,
+      39,
+      608,
+      24
+    ]
+  }
+]

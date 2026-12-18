@@ -238,3 +238,12 @@ footer { margin: 18px 0 26px; max-width: 110ch }
   h1 { font-size: 23px }
   .dataset { font-size: 14px }
 }
+#llm-option { display: block; width: fit-content; cursor: pointer; color: var(--blue); font-size: 14px; margin-top: 12px }
+#generate { accent-color: var(--blue); vertical-align: middle }
+#generation { background: white; border: 1px solid var(--rule); border-left: 4px solid var(--entity); margin-bottom: 18px; padding: 15px 20px; border-radius: 12px }
+#generation .section-head { flex-wrap: wrap; gap: 8px }
+#generation small, #usage { color: var(--quiet); font-size: 13px }
+#generated-text { margin: 8px 0; overflow-wrap: anywhere }
+#gateway-option { margin-top: 14px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; color: var(--quiet) }
+#bonsai { background: var(--entity); color: white; padding: 8px 15px; border-radius: 9px }
+#bonsai:hover { background: #006451 }

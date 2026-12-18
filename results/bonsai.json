@@ -1,0 +1,1158 @@
+{
+  "model": "bonsai2-27b",
+  "fingerprint": "b07df89cbf490f775467ee85ddba328c6e04f7e542dc5e9e8fafa28043e337fa",
+  "answers": {
+    "100": {
+      "generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 784,
+        "completion_tokens": 2,
+        "total_tokens": 786,
+        "elapsed_ms": 1403
+      },
+      "dense_generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 984,
+        "completion_tokens": 2,
+        "total_tokens": 986,
+        "elapsed_ms": 1245
+      }
+    },
+    "106": {
+      "generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      },
+      "dense_generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      }
+    },
+    "126": {
+      "generation": {
+        "text": "Taylor Swift",
+        "status": "stop",
+        "prompt_tokens": 901,
+        "completion_tokens": 3,
+        "total_tokens": 904,
+        "elapsed_ms": 1180
+      },
+      "dense_generation": {
+        "text": "Taylor Swift",
+        "status": "stop",
+        "prompt_tokens": 826,
+        "completion_tokens": 3,
+        "total_tokens": 829,
+        "elapsed_ms": 1124
+      }
+    },
+    "144": {
+      "generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 700,
+        "completion_tokens": 3,
+        "total_tokens": 703,
+        "elapsed_ms": 1199
+      },
+      "dense_generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 703,
+        "completion_tokens": 3,
+        "total_tokens": 706,
+        "elapsed_ms": 1096
+      }
+    },
+    "281": {
+      "generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      },
+      "dense_generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      }
+    },
+    "327": {
+      "generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 987,
+        "completion_tokens": 6,
+        "total_tokens": 993,
+        "elapsed_ms": 1220
+      },
+      "dense_generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 934,
+        "completion_tokens": 6,
+        "total_tokens": 940,
+        "elapsed_ms": 1181
+      }
+    },
+    "344": {
+      "generation": {
+        "text": "No, they address different topics.",
+        "status": "stop",
+        "prompt_tokens": 961,
+        "completion_tokens": 8,
+        "total_tokens": 969,
+        "elapsed_ms": 1222
+      },
+      "dense_generation": {
+        "text": "No, they address different topics.",
+        "status": "stop",
+        "prompt_tokens": 917,
+        "completion_tokens": 8,
+        "total_tokens": 925,
+        "elapsed_ms": 1134
+      }
+    },
+    "391": {
+      "generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 845,
+        "completion_tokens": 2,
+        "total_tokens": 847,
+        "elapsed_ms": 1169
+      },
+      "dense_generation": {
+        "text": "No, it is not explained.",
+        "status": "stop",
+        "prompt_tokens": 770,
+        "completion_tokens": 8,
+        "total_tokens": 778,
+        "elapsed_ms": 1156
+      }
+    },
+    "429": {
+      "generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 788,
+        "completion_tokens": 3,
+        "total_tokens": 791,
+        "elapsed_ms": 1178
+      },
+      "dense_generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 788,
+        "completion_tokens": 3,
+        "total_tokens": 791,
+        "elapsed_ms": 1176
+      }
+    },
+    "451": {
+      "generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 944,
+        "completion_tokens": 3,
+        "total_tokens": 947,
+        "elapsed_ms": 1212
+      },
+      "dense_generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 944,
+        "completion_tokens": 3,
+        "total_tokens": 947,
+        "elapsed_ms": 1766
+      }
+    },
+    "486": {
+      "generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      },
+      "dense_generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      }
+    },
+    "525": {
+      "generation": {
+        "text": "No. Fortune states he persuaded Yedidia to join.",
+        "status": "stop",
+        "prompt_tokens": 1170,
+        "completion_tokens": 13,
+        "total_tokens": 1183,
+        "elapsed_ms": 1313
+      },
+      "dense_generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 1137,
+        "completion_tokens": 3,
+        "total_tokens": 1140,
+        "elapsed_ms": 1177
+      }
+    },
+    "556": {
+      "generation": {
+        "text": "Neither; Business Today lacks severity details.",
+        "status": "stop",
+        "prompt_tokens": 917,
+        "completion_tokens": 9,
+        "total_tokens": 926,
+        "elapsed_ms": 1378
+      },
+      "dense_generation": {
+        "text": "Unknown",
+        "status": "stop",
+        "prompt_tokens": 976,
+        "completion_tokens": 2,
+        "total_tokens": 978,
+        "elapsed_ms": 1103
+      }
+    },
+    "587": {
+      "generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      },
+      "dense_generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      }
+    },
+    "619": {
+      "generation": {
+        "text": "Both mention fraud and conspiracy.",
+        "status": "stop",
+        "prompt_tokens": 955,
+        "completion_tokens": 7,
+        "total_tokens": 962,
+        "elapsed_ms": 1380
+      },
+      "dense_generation": {
+        "text": "They present different charges.",
+        "status": "stop",
+        "prompt_tokens": 977,
+        "completion_tokens": 6,
+        "total_tokens": 983,
+        "elapsed_ms": 1232
+      }
+    },
+    "767": {
+      "generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 1015,
+        "completion_tokens": 3,
+        "total_tokens": 1018,
+        "elapsed_ms": 1074
+      },
+      "dense_generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 998,
+        "completion_tokens": 3,
+        "total_tokens": 1001,
+        "elapsed_ms": 1067
+      }
+    },
+    "785": {
+      "generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 995,
+        "completion_tokens": 2,
+        "total_tokens": 997,
+        "elapsed_ms": 1249
+      },
+      "dense_generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 1181,
+        "completion_tokens": 2,
+        "total_tokens": 1183,
+        "elapsed_ms": 1206
+      }
+    },
+    "797": {
+      "generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 1066,
+        "completion_tokens": 3,
+        "total_tokens": 1069,
+        "elapsed_ms": 1269
+      },
+      "dense_generation": {
+        "text": "No",
+        "status": "stop",
+        "prompt_tokens": 960,
+        "completion_tokens": 2,
+        "total_tokens": 962,
+        "elapsed_ms": 1104
+      }
+    },
+    "870": {
+      "generation": {
+        "text": "ChatGPT",
+        "status": "stop",
+        "prompt_tokens": 1001,
+        "completion_tokens": 4,
+        "total_tokens": 1005,
+        "elapsed_ms": 1379
+      },
+      "dense_generation": {
+        "text": "ChatGPT",
+        "status": "stop",
+        "prompt_tokens": 943,
+        "completion_tokens": 4,
+        "total_tokens": 947,
+        "elapsed_ms": 462
+      }
+    },
+    "889": {
+      "generation": {
+        "text": "Google",
+        "status": "stop",
+        "prompt_tokens": 1106,
+        "completion_tokens": 2,
+        "total_tokens": 1108,
+        "elapsed_ms": 1485
+      },
+      "dense_generation": {
+        "text": "Google",
+        "status": "stop",
+        "prompt_tokens": 996,
+        "completion_tokens": 2,
+        "total_tokens": 998,
+        "elapsed_ms": 1151
+      }
+    },
+    "962": {
+      "generation": {
+        "text": "Yes.",
+        "status": "stop",
+        "prompt_tokens": 837,
+        "completion_tokens": 3,
+        "total_tokens": 840,
+        "elapsed_ms": 1254
+      },
+      "dense_generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 824,
+        "completion_tokens": 2,
+        "total_tokens": 826,
+        "elapsed_ms": 1100
+      }
+    },
+    "979": {
+      "generation": {
+        "text": "New Zealand All Blacks",
+        "status": "stop",
+        "prompt_tokens": 1008,
+        "completion_tokens": 5,
+        "total_tokens": 1013,
+        "elapsed_ms": 1195
+      },
+      "dense_generation": {
+        "text": "New Zealand's All Blacks",
+        "status": "stop",
+        "prompt_tokens": 1027,
+        "completion_tokens": 6,
+        "total_tokens": 1033,
+        "elapsed_ms": 1193
+      }
+    },
+    "998": {
+      "generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1021,
+        "completion_tokens": 6,
+        "total_tokens": 1027,
+        "elapsed_ms": 1223
+      },
+      "dense_generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1005,
+        "completion_tokens": 6,
+        "total_tokens": 1011,
+        "elapsed_ms": 1245
+      }
+    },
+    "1008": {
+      "generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1249,
+        "completion_tokens": 6,
+        "total_tokens": 1255,
+        "elapsed_ms": 1424
+      },
+      "dense_generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1046,
+        "completion_tokens": 6,
+        "total_tokens": 1052,
+        "elapsed_ms": 1296
+      }
+    },
+    "1105": {
+      "generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 953,
+        "completion_tokens": 6,
+        "total_tokens": 959,
+        "elapsed_ms": 1169
+      },
+      "dense_generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 925,
+        "completion_tokens": 6,
+        "total_tokens": 931,
+        "elapsed_ms": 1252
+      }
+    },
+    "1115": {
+      "generation": {
+        "text": "ChatGPT",
+        "status": "stop",
+        "prompt_tokens": 935,
+        "completion_tokens": 4,
+        "total_tokens": 939,
+        "elapsed_ms": 1094
+      },
+      "dense_generation": {
+        "text": "ChatGPT",
+        "status": "stop",
+        "prompt_tokens": 1009,
+        "completion_tokens": 4,
+        "total_tokens": 1013,
+        "elapsed_ms": 1394
+      }
+    },
+    "1178": {
+      "generation": {
+        "text": "Yes, it suggests a different development.",
+        "status": "stop",
+        "prompt_tokens": 1068,
+        "completion_tokens": 9,
+        "total_tokens": 1077,
+        "elapsed_ms": 1245
+      },
+      "dense_generation": {
+        "text": "Yes, it suggests a different development.",
+        "status": "stop",
+        "prompt_tokens": 1004,
+        "completion_tokens": 9,
+        "total_tokens": 1013,
+        "elapsed_ms": 1253
+      }
+    },
+    "1257": {
+      "generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      },
+      "dense_generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      }
+    },
+    "1259": {
+      "generation": {
+        "text": "Both articles suggest a common trend.",
+        "status": "stop",
+        "prompt_tokens": 781,
+        "completion_tokens": 8,
+        "total_tokens": 789,
+        "elapsed_ms": 1111
+      },
+      "dense_generation": {
+        "text": "Unknown",
+        "status": "stop",
+        "prompt_tokens": 929,
+        "completion_tokens": 2,
+        "total_tokens": 931,
+        "elapsed_ms": 1160
+      }
+    },
+    "1264": {
+      "generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1044,
+        "completion_tokens": 6,
+        "total_tokens": 1050,
+        "elapsed_ms": 1374
+      },
+      "dense_generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1246,
+        "completion_tokens": 6,
+        "total_tokens": 1252,
+        "elapsed_ms": 1357
+      }
+    },
+    "1304": {
+      "generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1065,
+        "completion_tokens": 6,
+        "total_tokens": 1071,
+        "elapsed_ms": 1200
+      },
+      "dense_generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1031,
+        "completion_tokens": 6,
+        "total_tokens": 1037,
+        "elapsed_ms": 1123
+      }
+    },
+    "1337": {
+      "generation": {
+        "text": "Sportsbooks",
+        "status": "stop",
+        "prompt_tokens": 674,
+        "completion_tokens": 3,
+        "total_tokens": 677,
+        "elapsed_ms": 1058
+      },
+      "dense_generation": {
+        "text": "Online sportsbooks",
+        "status": "stop",
+        "prompt_tokens": 697,
+        "completion_tokens": 4,
+        "total_tokens": 701,
+        "elapsed_ms": 1099
+      }
+    },
+    "1339": {
+      "generation": {
+        "text": "Yes.",
+        "status": "stop",
+        "prompt_tokens": 986,
+        "completion_tokens": 3,
+        "total_tokens": 989,
+        "elapsed_ms": 1309
+      },
+      "dense_generation": {
+        "text": "Yes.",
+        "status": "stop",
+        "prompt_tokens": 965,
+        "completion_tokens": 3,
+        "total_tokens": 968,
+        "elapsed_ms": 428
+      }
+    },
+    "1345": {
+      "generation": {
+        "text": "The Independent - Life and Style",
+        "status": "stop",
+        "prompt_tokens": 854,
+        "completion_tokens": 7,
+        "total_tokens": 861,
+        "elapsed_ms": 1184
+      },
+      "dense_generation": {
+        "text": "The Independent - Life and Style",
+        "status": "stop",
+        "prompt_tokens": 854,
+        "completion_tokens": 7,
+        "total_tokens": 861,
+        "elapsed_ms": 1364
+      }
+    },
+    "1349": {
+      "generation": {
+        "text": "They refer to different stages.",
+        "status": "stop",
+        "prompt_tokens": 945,
+        "completion_tokens": 7,
+        "total_tokens": 952,
+        "elapsed_ms": 1299
+      },
+      "dense_generation": {
+        "text": "They refer to different stages.",
+        "status": "stop",
+        "prompt_tokens": 986,
+        "completion_tokens": 7,
+        "total_tokens": 993,
+        "elapsed_ms": 1111
+      }
+    },
+    "1375": {
+      "generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 1149,
+        "completion_tokens": 3,
+        "total_tokens": 1152,
+        "elapsed_ms": 1318
+      },
+      "dense_generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 1040,
+        "completion_tokens": 3,
+        "total_tokens": 1043,
+        "elapsed_ms": 756
+      }
+    },
+    "1479": {
+      "generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      },
+      "dense_generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      }
+    },
+    "1486": {
+      "generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 1052,
+        "completion_tokens": 3,
+        "total_tokens": 1055,
+        "elapsed_ms": 1228
+      },
+      "dense_generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 923,
+        "completion_tokens": 3,
+        "total_tokens": 926,
+        "elapsed_ms": 1138
+      }
+    },
+    "1602": {
+      "generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 1248,
+        "completion_tokens": 3,
+        "total_tokens": 1251,
+        "elapsed_ms": 1374
+      },
+      "dense_generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 982,
+        "completion_tokens": 3,
+        "total_tokens": 985,
+        "elapsed_ms": 1154
+      }
+    },
+    "1611": {
+      "generation": {
+        "text": "Apple",
+        "status": "stop",
+        "prompt_tokens": 876,
+        "completion_tokens": 2,
+        "total_tokens": 878,
+        "elapsed_ms": 1120
+      },
+      "dense_generation": {
+        "text": "Apple",
+        "status": "stop",
+        "prompt_tokens": 912,
+        "completion_tokens": 2,
+        "total_tokens": 914,
+        "elapsed_ms": 1081
+      }
+    },
+    "1630": {
+      "generation": {
+        "text": "Unknown",
+        "status": "stop",
+        "prompt_tokens": 714,
+        "completion_tokens": 2,
+        "total_tokens": 716,
+        "elapsed_ms": 1055
+      },
+      "dense_generation": {
+        "text": "Unknown",
+        "status": "stop",
+        "prompt_tokens": 587,
+        "completion_tokens": 2,
+        "total_tokens": 589,
+        "elapsed_ms": 1069
+      }
+    },
+    "1700": {
+      "generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 912,
+        "completion_tokens": 2,
+        "total_tokens": 914,
+        "elapsed_ms": 1268
+      },
+      "dense_generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 899,
+        "completion_tokens": 2,
+        "total_tokens": 901,
+        "elapsed_ms": 1168
+      }
+    },
+    "1756": {
+      "generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1116,
+        "completion_tokens": 6,
+        "total_tokens": 1122,
+        "elapsed_ms": 1292
+      },
+      "dense_generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1076,
+        "completion_tokens": 6,
+        "total_tokens": 1082,
+        "elapsed_ms": 1206
+      }
+    },
+    "1765": {
+      "generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 864,
+        "completion_tokens": 2,
+        "total_tokens": 866,
+        "elapsed_ms": 1086
+      },
+      "dense_generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 931,
+        "completion_tokens": 2,
+        "total_tokens": 933,
+        "elapsed_ms": 1128
+      }
+    },
+    "1798": {
+      "generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 704,
+        "completion_tokens": 3,
+        "total_tokens": 707,
+        "elapsed_ms": 1237
+      },
+      "dense_generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 589,
+        "completion_tokens": 3,
+        "total_tokens": 592,
+        "elapsed_ms": 1003
+      }
+    },
+    "1840": {
+      "generation": {
+        "text": "Bettors",
+        "status": "stop",
+        "prompt_tokens": 777,
+        "completion_tokens": 4,
+        "total_tokens": 781,
+        "elapsed_ms": 1082
+      },
+      "dense_generation": {
+        "text": "Bettors",
+        "status": "stop",
+        "prompt_tokens": 769,
+        "completion_tokens": 4,
+        "total_tokens": 773,
+        "elapsed_ms": 892
+      }
+    },
+    "1889": {
+      "generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 702,
+        "completion_tokens": 2,
+        "total_tokens": 704,
+        "elapsed_ms": 1133
+      },
+      "dense_generation": {
+        "text": "Unknown",
+        "status": "stop",
+        "prompt_tokens": 771,
+        "completion_tokens": 2,
+        "total_tokens": 773,
+        "elapsed_ms": 1218
+      }
+    },
+    "1910": {
+      "generation": {
+        "text": "Consistent.",
+        "status": "stop",
+        "prompt_tokens": 922,
+        "completion_tokens": 4,
+        "total_tokens": 926,
+        "elapsed_ms": 1120
+      },
+      "dense_generation": {
+        "text": "Inconsistent",
+        "status": "stop",
+        "prompt_tokens": 955,
+        "completion_tokens": 3,
+        "total_tokens": 958,
+        "elapsed_ms": 1155
+      }
+    },
+    "1995": {
+      "generation": {
+        "text": "Yes.",
+        "status": "stop",
+        "prompt_tokens": 988,
+        "completion_tokens": 3,
+        "total_tokens": 991,
+        "elapsed_ms": 1224
+      },
+      "dense_generation": {
+        "text": "Yes.",
+        "status": "stop",
+        "prompt_tokens": 1071,
+        "completion_tokens": 3,
+        "total_tokens": 1074,
+        "elapsed_ms": 1206
+      }
+    },
+    "2060": {
+      "generation": {
+        "text": "No change reported.",
+        "status": "stop",
+        "prompt_tokens": 616,
+        "completion_tokens": 5,
+        "total_tokens": 621,
+        "elapsed_ms": 1209
+      },
+      "dense_generation": {
+        "text": "Unknown",
+        "status": "stop",
+        "prompt_tokens": 587,
+        "completion_tokens": 2,
+        "total_tokens": 589,
+        "elapsed_ms": 846
+      }
+    },
+    "2067": {
+      "generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      },
+      "dense_generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      }
+    },
+    "2078": {
+      "generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 937,
+        "completion_tokens": 6,
+        "total_tokens": 943,
+        "elapsed_ms": 1216
+      },
+      "dense_generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 972,
+        "completion_tokens": 6,
+        "total_tokens": 978,
+        "elapsed_ms": 1212
+      }
+    },
+    "2105": {
+      "generation": {
+        "text": "Google",
+        "status": "stop",
+        "prompt_tokens": 998,
+        "completion_tokens": 2,
+        "total_tokens": 1000,
+        "elapsed_ms": 1155
+      },
+      "dense_generation": {
+        "text": "Google",
+        "status": "stop",
+        "prompt_tokens": 950,
+        "completion_tokens": 2,
+        "total_tokens": 952,
+        "elapsed_ms": 1121
+      }
+    },
+    "2118": {
+      "generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1088,
+        "completion_tokens": 6,
+        "total_tokens": 1094,
+        "elapsed_ms": 1462
+      },
+      "dense_generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 1049,
+        "completion_tokens": 6,
+        "total_tokens": 1055,
+        "elapsed_ms": 1143
+      }
+    },
+    "2210": {
+      "generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 1011,
+        "completion_tokens": 3,
+        "total_tokens": 1014,
+        "elapsed_ms": 1286
+      },
+      "dense_generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 1073,
+        "completion_tokens": 3,
+        "total_tokens": 1076,
+        "elapsed_ms": 1313
+      }
+    },
+    "2298": {
+      "generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 966,
+        "completion_tokens": 2,
+        "total_tokens": 968,
+        "elapsed_ms": 1327
+      },
+      "dense_generation": {
+        "text": "Yes.",
+        "status": "stop",
+        "prompt_tokens": 988,
+        "completion_tokens": 3,
+        "total_tokens": 991,
+        "elapsed_ms": 1155
+      }
+    },
+    "2328": {
+      "generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 999,
+        "completion_tokens": 6,
+        "total_tokens": 1005,
+        "elapsed_ms": 1154
+      },
+      "dense_generation": {
+        "text": "Sam Bankman-Fried",
+        "status": "stop",
+        "prompt_tokens": 940,
+        "completion_tokens": 6,
+        "total_tokens": 946,
+        "elapsed_ms": 1246
+      }
+    },
+    "2420": {
+      "generation": {
+        "text": "No",
+        "status": "stop",
+        "prompt_tokens": 939,
+        "completion_tokens": 2,
+        "total_tokens": 941,
+        "elapsed_ms": 1219
+      },
+      "dense_generation": {
+        "text": "No",
+        "status": "stop",
+        "prompt_tokens": 994,
+        "completion_tokens": 2,
+        "total_tokens": 996,
+        "elapsed_ms": 1194
+      }
+    },
+    "2450": {
+      "generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      },
+      "dense_generation": {
+        "text": "Недостаточно данных",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "elapsed_ms": 0,
+        "status": "skipped"
+      }
+    },
+    "2509": {
+      "generation": {
+        "text": "No change; focus remained consistent.",
+        "status": "stop",
+        "prompt_tokens": 1447,
+        "completion_tokens": 8,
+        "total_tokens": 1455,
+        "elapsed_ms": 1376
+      },
+      "dense_generation": {
+        "text": "No change indicated.",
+        "status": "stop",
+        "prompt_tokens": 1240,
+        "completion_tokens": 5,
+        "total_tokens": 1245,
+        "elapsed_ms": 1343
+      }
+    },
+    "2525": {
+      "generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 872,
+        "completion_tokens": 2,
+        "total_tokens": 874,
+        "elapsed_ms": 1080
+      },
+      "dense_generation": {
+        "text": "Yes",
+        "status": "stop",
+        "prompt_tokens": 872,
+        "completion_tokens": 2,
+        "total_tokens": 874,
+        "elapsed_ms": 1189
+      }
+    },
+    "2529": {
+      "generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 1019,
+        "completion_tokens": 3,
+        "total_tokens": 1022,
+        "elapsed_ms": 1274
+      },
+      "dense_generation": {
+        "text": "No.",
+        "status": "stop",
+        "prompt_tokens": 1068,
+        "completion_tokens": 3,
+        "total_tokens": 1071,
+        "elapsed_ms": 1234
+      }
+    },
+    "2548": {
+      "generation": {
+        "text": "Caesars",
+        "status": "stop",
+        "prompt_tokens": 1065,
+        "completion_tokens": 4,
+        "total_tokens": 1069,
+        "elapsed_ms": 1322
+      },
+      "dense_generation": {
+        "text": "Caesars Sportsbook",
+        "status": "stop",
+        "prompt_tokens": 1068,
+        "completion_tokens": 6,
+        "total_tokens": 1074,
+        "elapsed_ms": 492
+      }
+    },
+    "2550": {
+      "generation": {
+        "text": "Yes.",
+        "status": "stop",
+        "prompt_tokens": 1268,
+        "completion_tokens": 3,
+        "total_tokens": 1271,
+        "elapsed_ms": 1303
+      },
+      "dense_generation": {
+        "text": "Yes.",
+        "status": "stop",
+        "prompt_tokens": 1175,
+        "completion_tokens": 3,
+        "total_tokens": 1178,
+        "elapsed_ms": 1270
+      }
+    }
+  }
+}
